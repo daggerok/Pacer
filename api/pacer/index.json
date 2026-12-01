@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T05:04:47Z",
+  "generatedAt": "2026-12-01T06:23:14Z",
   "source": {
     "provider": "Pacer ETFs (Pacer Advisors, Inc.; Pacer Funds Trust, SEC CIK 0001616668), U.S.-listed ETFs",
     "market": "us",
@@ -2075,7 +2075,7 @@
         "beta1yQqq": 0.01,
         "corr1yQqq": 0.02,
         "upCapture3yQqq": 25.48,
-        "downCapture3yQqq": -62.46,
+        "downCapture3yQqq": -62.47,
         "relStrength3mQqq": 6.99,
         "stressReturnQqq": 1.88,
         "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
@@ -4824,7 +4824,7 @@
         "beta1ySpy": 1.01,
         "corr1ySpy": 0.77,
         "upCapture3ySpy": 94.94,
-        "downCapture3ySpy": 170.22,
+        "downCapture3ySpy": 170.23,
         "relStrength3mSpy": -7.14,
         "stressReturnSpy": -14.84,
         "stressBasisSpy": "SPY -11% 2026-10-06 to 2026-11-20",
