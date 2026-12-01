@@ -2,7 +2,7 @@
   "ticker": "PIEL",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 231,
+  "totalRows": 232,
   "headers": [
     "Date",
     "Close",
@@ -1394,6 +1394,12 @@
       "Date": "Nov 27 2026",
       "Close": "27.198999404907227",
       "Adj Close": "27.2",
+      "Volume": "100"
+    },
+    {
+      "Date": "Nov 30 2026",
+      "Close": "27.290000915527344",
+      "Adj Close": "27.29",
       "Volume": "100"
     }
   ]

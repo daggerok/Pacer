@@ -2,7 +2,7 @@
   "ticker": "WDAI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 142,
+  "totalRows": 143,
   "headers": [
     "Date",
     "Close",
@@ -860,6 +860,12 @@
       "Date": "Nov 27 2026",
       "Close": "27.389999389648438",
       "Adj Close": "27.39",
+      "Volume": "100"
+    },
+    {
+      "Date": "Nov 30 2026",
+      "Close": "27.459999084472656",
+      "Adj Close": "27.46",
       "Volume": "100"
     }
   ]

@@ -2,7 +2,7 @@
   "ticker": "PSMR",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1422,
+  "totalRows": 1423,
   "headers": [
     "Date",
     "Close",
@@ -2541,6 +2541,12 @@
       "Close": "32.650001525878906",
       "Adj Close": "32.65",
       "Volume": "1500"
+    },
+    {
+      "Date": "Nov 30 2026",
+      "Close": "32.81700134277344",
+      "Adj Close": "32.82",
+      "Volume": "100"
     }
   ]
 }
