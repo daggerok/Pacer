@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/BULD",
     "officialProductPage": "https://www.paceretfs.com/products/BULD",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Nov 27 2026",
+    "productPageAsOf": "Nov 30 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029027/0000894189-26-029027.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/BULD",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$28.94",
-    "value": 28.94,
-    "asOfDate": "Nov 27 2026"
+    "display": "$29.12",
+    "value": 29.12,
+    "asOfDate": "Nov 30 2026"
   },
   "marketPrice": {
-    "display": "$28.92",
-    "value": 28.92,
-    "asOfDate": "Nov 27 2026",
+    "display": "$29.15",
+    "value": 29.15,
+    "asOfDate": "Nov 30 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.06%",
-    "value": -0.06,
-    "asOfDate": "Nov 27 2026",
+    "display": "0.12%",
+    "value": 0.12,
+    "asOfDate": "Nov 30 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$7.52 M",
-    "value": 7524692.49,
-    "asOfDate": "Nov 27 2026",
+    "display": "$7.57 M",
+    "value": 7569912.05,
+    "asOfDate": "Nov 30 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 260000,
     "publishedTotalHoldings": 65,
-    "medianBidAskSpread": 0.00472
+    "medianBidAskSpread": 0.004723
   },
   "yields": {
     "dividendYield": 0.63,

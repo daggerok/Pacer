@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/HERD",
     "officialProductPage": "https://www.paceretfs.com/products/HERD",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Nov 27 2026",
+    "productPageAsOf": "Nov 30 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029035/0000894189-26-029035.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/HERD",
@@ -33,36 +33,36 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$50.56",
-    "value": 50.56,
-    "asOfDate": "Nov 27 2026"
+    "display": "$50.32",
+    "value": 50.32,
+    "asOfDate": "Nov 30 2026"
   },
   "marketPrice": {
-    "display": "$50.53",
-    "value": 50.53,
-    "asOfDate": "Nov 27 2026",
+    "display": "$50.35",
+    "value": 50.35,
+    "asOfDate": "Nov 30 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.04%",
-    "value": -0.04,
-    "asOfDate": "Nov 27 2026",
+    "display": "0.05%",
+    "value": 0.05,
+    "asOfDate": "Nov 30 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$103.64 M",
-    "value": 103637786.44,
-    "asOfDate": "Nov 27 2026",
+    "display": "$103.16 M",
+    "value": 103156561.92,
+    "asOfDate": "Nov 30 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 2050000,
     "publishedTotalHoldings": 7,
-    "medianBidAskSpread": 0.002515
+    "medianBidAskSpread": 0.002489
   },
   "yields": {
-    "dividendYield": 9.29,
-    "dividendYieldText": "9.29%",
+    "dividendYield": 9.34,
+    "dividendYieldText": "9.34%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV; Pacer publishes no distribution yield)",
     "secYield": null,
@@ -281,8 +281,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1903,
-    "asOf": "Nov 30 2026",
+    "totalRows": 1904,
+    "asOf": "Dec 01 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

@@ -2,7 +2,7 @@
   "ticker": "LCOW",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 393,
+  "totalRows": 394,
   "headers": [
     "Date",
     "Close",
@@ -2367,6 +2367,12 @@
       "Close": "26.538000106811523",
       "Adj Close": "26.54",
       "Volume": "28600"
+    },
+    {
+      "Date": "Dec 01 2026",
+      "Close": "26.567100524902344",
+      "Adj Close": "26.57",
+      "Volume": "5610"
     }
   ]
 }

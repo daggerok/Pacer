@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/TRND",
     "officialProductPage": "https://www.paceretfs.com/products/TRND",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Nov 27 2026",
+    "productPageAsOf": "Nov 30 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029026/0000894189-26-029026.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/TRND",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$34.64",
-    "value": 34.64,
-    "asOfDate": "Nov 27 2026"
+    "display": "$34.75",
+    "value": 34.75,
+    "asOfDate": "Nov 30 2026"
   },
   "marketPrice": {
-    "display": "$34.59",
-    "value": 34.59,
-    "asOfDate": "Nov 27 2026",
+    "display": "$34.73",
+    "value": 34.73,
+    "asOfDate": "Nov 30 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.14%",
-    "value": -0.14,
-    "asOfDate": "Nov 27 2026",
+    "display": "-0.06%",
+    "value": -0.06,
+    "asOfDate": "Nov 30 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$58.88 M",
-    "value": 58884744.43,
-    "asOfDate": "Nov 27 2026",
+    "display": "$59.08 M",
+    "value": 59077618.61,
+    "asOfDate": "Nov 30 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 1700000,
     "publishedTotalHoldings": 7,
-    "medianBidAskSpread": 0.002322
+    "medianBidAskSpread": 0.002331
   },
   "yields": {
     "dividendYield": 2.25,
@@ -201,8 +201,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1904,
-    "asOf": "Nov 30 2026",
+    "totalRows": 1905,
+    "asOf": "Dec 01 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
