@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/structured-outcome-strategies/PSCQ",
     "officialProductPage": "https://www.paceretfs.com/products/structured-outcome-strategies/PSCQ",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Nov 30 2026",
+    "productPageAsOf": "Dec 01 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029049/0000894189-26-029049.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/PSCQ",
@@ -33,26 +33,26 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$31.60",
-    "value": 31.6,
-    "asOfDate": "Nov 30 2026"
+    "display": "$31.76",
+    "value": 31.76,
+    "asOfDate": "Dec 01 2026"
   },
   "marketPrice": {
-    "display": "$31.64",
-    "value": 31.64,
-    "asOfDate": "Nov 30 2026",
+    "display": "$31.77",
+    "value": 31.77,
+    "asOfDate": "Dec 01 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "0.12%",
-    "value": 0.12,
-    "asOfDate": "Nov 30 2026",
+    "display": "0.04%",
+    "value": 0.04,
+    "asOfDate": "Dec 01 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$52.14 M",
-    "value": 52142817.11,
-    "asOfDate": "Nov 30 2026",
+    "display": "$52.40 M",
+    "value": 52402099.43,
+    "asOfDate": "Dec 01 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
@@ -105,13 +105,13 @@
   },
   "officialMarketPriceReturns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -0.24,
-      "mo1Text": "-0.24%",
-      "mo3": 2.15,
-      "mo3Text": "2.15%",
-      "ytd": 8.87,
-      "ytdText": "8.87%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -1.53,
+      "mo1Text": "-1.53%",
+      "mo3": -1.02,
+      "mo3Text": "-1.02%",
+      "ytd": 7.2,
+      "ytdText": "7.20%",
       "yr1": null,
       "yr1Text": "—",
       "yr3": null,

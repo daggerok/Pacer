@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/structured-outcome-strategies/PSMR",
     "officialProductPage": "https://www.paceretfs.com/products/structured-outcome-strategies/PSMR",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Nov 30 2026",
+    "productPageAsOf": "Dec 01 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029000/0000894189-26-029000.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/PSMR",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$32.79",
-    "value": 32.79,
-    "asOfDate": "Nov 30 2026"
+    "display": "$32.96",
+    "value": 32.96,
+    "asOfDate": "Dec 01 2026"
   },
   "marketPrice": {
-    "display": "$32.82",
-    "value": 32.82,
-    "asOfDate": "Nov 30 2026",
+    "display": "$32.95",
+    "value": 32.95,
+    "asOfDate": "Dec 01 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "0.07%",
-    "value": 0.07,
-    "asOfDate": "Nov 30 2026",
+    "display": "-0.04%",
+    "value": -0.04,
+    "asOfDate": "Dec 01 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$90.18 M",
-    "value": 90180918.02,
-    "asOfDate": "Nov 30 2026",
+    "display": "$90.64 M",
+    "value": 90635215.35,
+    "asOfDate": "Dec 01 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 2750000,
     "publishedTotalHoldings": 6,
-    "medianBidAskSpread": 0.001824
+    "medianBidAskSpread": 0.001837
   },
   "yields": {
     "dividendYield": null,
@@ -105,13 +105,13 @@
   },
   "officialMarketPriceReturns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": 0.12,
-      "mo1Text": "0.12%",
-      "mo3": 1.7,
-      "mo3Text": "1.70%",
-      "ytd": 10.62,
-      "ytdText": "10.62%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -0.45,
+      "mo1Text": "-0.45%",
+      "mo3": 0.08,
+      "mo3Text": "0.08%",
+      "ytd": 10.12,
+      "ytdText": "10.12%",
       "yr1": null,
       "yr1Text": "—",
       "yr3": null,

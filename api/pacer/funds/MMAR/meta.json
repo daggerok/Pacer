@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/structured-outcome-strategies/MMAR",
     "officialProductPage": "https://www.paceretfs.com/products/structured-outcome-strategies/MMAR",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Nov 30 2026",
+    "productPageAsOf": "Dec 01 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029057/0000894189-26-029057.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/MMAR",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$32.36",
-    "value": 32.36,
-    "asOfDate": "Nov 30 2026"
+    "display": "$32.50",
+    "value": 32.5,
+    "asOfDate": "Dec 01 2026"
   },
   "marketPrice": {
-    "display": "$32.40",
-    "value": 32.4,
-    "asOfDate": "Nov 30 2026",
+    "display": "$32.50",
+    "value": 32.5,
+    "asOfDate": "Dec 01 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "0.13%",
-    "value": 0.13,
-    "asOfDate": "Nov 30 2026",
+    "display": "0.00%",
+    "value": 0,
+    "asOfDate": "Dec 01 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$1.62 M",
-    "value": 1617936.13,
-    "asOfDate": "Nov 30 2026",
+    "display": "$1.63 M",
+    "value": 1625228.43,
+    "asOfDate": "Dec 01 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 50000,
     "publishedTotalHoldings": 6,
-    "medianBidAskSpread": 0.00336
+    "medianBidAskSpread": 0.003366
   },
   "yields": {
     "dividendYield": null,
@@ -105,11 +105,11 @@
   },
   "officialMarketPriceReturns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -0.28,
-      "mo1Text": "-0.28%",
-      "mo3": 1.32,
-      "mo3Text": "1.32%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -1.45,
+      "mo1Text": "-1.45%",
+      "mo3": -1.5,
+      "mo3Text": "-1.50%",
       "ytd": null,
       "ytdText": "—",
       "yr1": null,
@@ -171,8 +171,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 118,
-    "asOf": "Nov 30 2026",
+    "totalRows": 119,
+    "asOf": "Dec 01 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

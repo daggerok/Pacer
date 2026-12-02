@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/SHPP",
     "officialProductPage": "https://www.paceretfs.com/products/SHPP",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Nov 27 2026",
+    "productPageAsOf": "Dec 01 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029001/0000894189-26-029001.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/SHPP",
@@ -33,36 +33,36 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$33.46",
-    "value": 33.46,
-    "asOfDate": "Nov 27 2026"
+    "display": "$34.05",
+    "value": 34.05,
+    "asOfDate": "Dec 01 2026"
   },
   "marketPrice": {
-    "display": "$33.43",
-    "value": 33.43,
-    "asOfDate": "Nov 27 2026",
+    "display": "$34.01",
+    "value": 34.01,
+    "asOfDate": "Dec 01 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.08%",
-    "value": -0.08,
-    "asOfDate": "Nov 27 2026",
+    "display": "-0.11%",
+    "value": -0.11,
+    "asOfDate": "Dec 01 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$2.01 M",
-    "value": 2007590.17,
-    "asOfDate": "Nov 27 2026",
+    "display": "$2.04 M",
+    "value": 2043173.33,
+    "asOfDate": "Dec 01 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 60000,
-    "publishedTotalHoldings": 120,
-    "medianBidAskSpread": 0.002381
+    "publishedTotalHoldings": 121,
+    "medianBidAskSpread": 0.002387
   },
   "yields": {
-    "dividendYield": 6.46,
-    "dividendYieldText": "6.46%",
+    "dividendYield": 6.35,
+    "dividendYieldText": "6.35%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV; Pacer publishes no distribution yield)",
     "secYield": null,
@@ -105,13 +105,13 @@
   },
   "officialMarketPriceReturns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": 4.43,
-      "mo1Text": "4.43%",
-      "mo3": 1.81,
-      "mo3Text": "1.81%",
-      "ytd": 20.22,
-      "ytdText": "20.22%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -2.97,
+      "mo1Text": "-2.97%",
+      "mo3": -4.26,
+      "mo3Text": "-4.26%",
+      "ytd": 16.66,
+      "ytdText": "16.66%",
       "yr1": null,
       "yr1Text": "—",
       "yr3": null,
@@ -229,7 +229,7 @@
     "asOf": "Jul 31 2026",
     "source": "SEC EDGAR Form N-PORT-P (accession 0000894189-26-029001, report period 2026-07-31)",
     "marketValueBasis": "SEC Form N-PORT-P reported value (valUSD)",
-    "publishedTotalHoldings": 120
+    "publishedTotalHoldings": 121
   },
   "history": {
     "pages": [
@@ -237,8 +237,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1122,
-    "asOf": "Nov 30 2026",
+    "totalRows": 1123,
+    "asOf": "Dec 01 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

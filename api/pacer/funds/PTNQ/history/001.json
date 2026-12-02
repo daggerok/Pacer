@@ -2,7 +2,7 @@
   "ticker": "PTNQ",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 2884,
+  "totalRows": 2885,
   "headers": [
     "Date",
     "Close",

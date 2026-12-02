@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/ALTL",
     "officialProductPage": "https://www.paceretfs.com/products/ALTL",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Nov 30 2026",
+    "productPageAsOf": "Dec 01 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029025/0000894189-26-029025.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/ALTL",
@@ -33,26 +33,26 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$38.75",
-    "value": 38.75,
-    "asOfDate": "Nov 30 2026"
+    "display": "$38.62",
+    "value": 38.62,
+    "asOfDate": "Dec 01 2026"
   },
   "marketPrice": {
-    "display": "$38.73",
-    "value": 38.73,
-    "asOfDate": "Nov 30 2026",
+    "display": "$38.61",
+    "value": 38.61,
+    "asOfDate": "Dec 01 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.05%",
-    "value": -0.05,
-    "asOfDate": "Nov 30 2026",
+    "display": "-0.03%",
+    "value": -0.03,
+    "asOfDate": "Dec 01 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$69.75 M",
-    "value": 69746080.81,
-    "asOfDate": "Nov 30 2026",
+    "display": "$69.52 M",
+    "value": 69516861.56,
+    "asOfDate": "Dec 01 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
@@ -61,13 +61,13 @@
     "medianBidAskSpread": null
   },
   "yields": {
-    "dividendYield": 2.07,
-    "dividendYieldText": "2.07%",
+    "dividendYield": 2.08,
+    "dividendYieldText": "2.08%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV; Pacer publishes no distribution yield)",
-    "secYield": 1.88,
-    "secYieldText": "1.88%",
-    "secYieldKind": "30 Day SEC Yield published on the official fund page as of Nov 30 2026"
+    "secYield": 1.95,
+    "secYieldText": "1.95%",
+    "secYieldKind": "30 Day SEC Yield published on the official fund page as of Dec 01 2026"
   },
   "returns": {
     "derivedFrom": "official Pacer ETFs NAV total returns as of the month end (product listing and fund page); null where Pacer publishes none",
@@ -105,13 +105,13 @@
   },
   "officialMarketPriceReturns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -10.25,
-      "mo1Text": "-10.25%",
-      "mo3": -14.48,
-      "mo3Text": "-14.48%",
-      "ytd": -8.02,
-      "ytdText": "-8.02%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -1.25,
+      "mo1Text": "-1.25%",
+      "mo3": -16.11,
+      "mo3Text": "-16.11%",
+      "ytd": -9.18,
+      "ytdText": "-9.18%",
       "yr1": null,
       "yr1Text": "—",
       "yr3": null,
