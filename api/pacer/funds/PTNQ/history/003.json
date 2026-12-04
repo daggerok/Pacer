@@ -2,7 +2,7 @@
   "ticker": "PTNQ",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2885,
+  "totalRows": 2886,
   "headers": [
     "Date",
     "Close",
@@ -5319,6 +5319,12 @@
       "Close": "77.07499694824219",
       "Adj Close": "77.07",
       "Volume": "38300"
+    },
+    {
+      "Date": "Dec 02 2026",
+      "Close": "76.87999725341797",
+      "Adj Close": "76.88",
+      "Volume": "42500"
     }
   ]
 }

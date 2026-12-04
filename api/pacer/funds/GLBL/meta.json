@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/GLBL",
     "officialProductPage": "https://www.paceretfs.com/products/GLBL",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 01 2026",
+    "productPageAsOf": "Dec 02 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029009/0000894189-26-029009.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/GLBL",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$26.92",
-    "value": 26.92,
-    "asOfDate": "Dec 01 2026"
+    "display": "$26.84",
+    "value": 26.84,
+    "asOfDate": "Dec 02 2026"
   },
   "marketPrice": {
-    "display": "$26.94",
-    "value": 26.94,
-    "asOfDate": "Dec 01 2026",
+    "display": "$26.89",
+    "value": 26.89,
+    "asOfDate": "Dec 02 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "0.08%",
-    "value": 0.08,
-    "asOfDate": "Dec 01 2026",
+    "display": "0.19%",
+    "value": 0.19,
+    "asOfDate": "Dec 02 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$1.08 M",
-    "value": 1076612.84,
-    "asOfDate": "Dec 01 2026",
+    "display": "$1.07 M",
+    "value": 1073581.72,
+    "asOfDate": "Dec 02 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 40000,
     "publishedTotalHoldings": 344,
-    "medianBidAskSpread": 0.002197
+    "medianBidAskSpread": 0.002243
   },
   "yields": {
     "dividendYield": 0.13,
@@ -197,8 +197,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 404,
-    "asOf": "Dec 01 2026",
+    "totalRows": 406,
+    "asOf": "Dec 03 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
