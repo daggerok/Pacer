@@ -2,7 +2,7 @@
   "ticker": "INDS",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 2150,
+  "totalRows": 2152,
   "headers": [
     "Date",
     "Close",

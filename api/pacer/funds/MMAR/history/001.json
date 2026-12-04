@@ -2,7 +2,7 @@
   "ticker": "MMAR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 120,
+  "totalRows": 121,
   "headers": [
     "Date",
     "Close",
@@ -728,6 +728,12 @@
       "Date": "Dec 02 2026",
       "Close": "32.4900016784668",
       "Adj Close": "32.49",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "32.47999954223633",
+      "Adj Close": "32.48",
       "Volume": "100"
     }
   ]

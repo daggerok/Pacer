@@ -2,7 +2,7 @@
   "ticker": "QQQG",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 573,
+  "totalRows": 575,
   "headers": [
     "Date",
     "Close",
@@ -3447,6 +3447,18 @@
       "Close": "26.729999542236328",
       "Adj Close": "26.73",
       "Volume": "13800"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "27.363000869750977",
+      "Adj Close": "27.36",
+      "Volume": "33000"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "27.113399505615234",
+      "Adj Close": "27.11",
+      "Volume": "17449"
     }
   ]
 }

@@ -200,8 +200,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 491,
-    "asOf": "Dec 03 2026",
+    "totalRows": 492,
+    "asOf": "Dec 04 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

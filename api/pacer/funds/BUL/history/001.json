@@ -2,7 +2,7 @@
   "ticker": "BUL",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1906,
+  "totalRows": 1908,
   "headers": [
     "Date",
     "Close",

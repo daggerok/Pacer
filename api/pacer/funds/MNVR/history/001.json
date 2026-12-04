@@ -2,7 +2,7 @@
   "ticker": "MNVR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 150,
+  "totalRows": 151,
   "headers": [
     "Date",
     "Close",
@@ -906,9 +906,15 @@
     },
     {
       "Date": "Dec 03 2026",
-      "Close": "33.22890090942383",
+      "Close": "33.22999954223633",
       "Adj Close": "33.23",
-      "Volume": "210"
+      "Volume": "200"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "32.97560119628906",
+      "Adj Close": "32.98",
+      "Volume": "110"
     }
   ]
 }

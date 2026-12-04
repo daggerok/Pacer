@@ -2,7 +2,7 @@
   "ticker": "GCOW",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2711,
+  "totalRows": 2713,
   "headers": [
     "Date",
     "Close",
@@ -4275,6 +4275,18 @@
       "Close": "47.310001373291016",
       "Adj Close": "47.31",
       "Volume": "398100"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "47.040000915527344",
+      "Adj Close": "47.04",
+      "Volume": "313800"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "47.36000061035156",
+      "Adj Close": "47.36",
+      "Volume": "207878"
     }
   ]
 }
