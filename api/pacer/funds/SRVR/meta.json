@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/SRVR",
     "officialProductPage": "https://www.paceretfs.com/products/SRVR",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 03 2026",
+    "productPageAsOf": "Dec 04 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926028996/0000894189-26-028996.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/SRVR",
@@ -33,36 +33,36 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$27.14",
-    "value": 27.14,
-    "asOfDate": "Dec 03 2026"
+    "display": "$27.09",
+    "value": 27.09,
+    "asOfDate": "Dec 04 2026"
   },
   "marketPrice": {
-    "display": "$27.10",
-    "value": 27.1,
-    "asOfDate": "Dec 03 2026",
+    "display": "$27.03",
+    "value": 27.03,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.16%",
-    "value": -0.16,
-    "asOfDate": "Dec 03 2026",
+    "display": "-0.23%",
+    "value": -0.23,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$263.29 M",
-    "value": 263288230.12,
-    "asOfDate": "Dec 03 2026",
+    "display": "$262.79 M",
+    "value": 262789677.76,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 9700000,
-    "publishedTotalHoldings": 76,
-    "medianBidAskSpread": 0.001813
+    "publishedTotalHoldings": 75,
+    "medianBidAskSpread": 0.001831
   },
   "yields": {
-    "dividendYield": 9.39,
-    "dividendYieldText": "9.39%",
+    "dividendYield": 9.41,
+    "dividendYieldText": "9.41%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV; Pacer publishes no distribution yield)",
     "secYield": null,
@@ -293,7 +293,7 @@
     "asOf": "Jul 31 2026",
     "source": "SEC EDGAR Form N-PORT-P (accession 0000894189-26-028996, report period 2026-07-31)",
     "marketValueBasis": "SEC Form N-PORT-P reported value (valUSD)",
-    "publishedTotalHoldings": 76
+    "publishedTotalHoldings": 75
   },
   "history": {
     "pages": [

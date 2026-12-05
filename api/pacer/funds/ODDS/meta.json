@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/ODDS",
     "officialProductPage": "https://www.paceretfs.com/products/ODDS",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 03 2026",
+    "productPageAsOf": "Dec 04 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926028991/0000894189-26-028991.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/ODDS",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$23.28",
-    "value": 23.28,
-    "asOfDate": "Dec 03 2026"
+    "display": "$23.37",
+    "value": 23.37,
+    "asOfDate": "Dec 04 2026"
   },
   "marketPrice": {
-    "display": "$23.22",
-    "value": 23.22,
-    "asOfDate": "Dec 03 2026",
+    "display": "$23.39",
+    "value": 23.39,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.27%",
-    "value": -0.27,
-    "asOfDate": "Dec 03 2026",
+    "display": "0.10%",
+    "value": 0.1,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$3.26 M",
-    "value": 3259357.84,
-    "asOfDate": "Dec 03 2026",
+    "display": "$3.27 M",
+    "value": 3271711.83,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 140000,
-    "publishedTotalHoldings": 47,
-    "medianBidAskSpread": 0.003331
+    "publishedTotalHoldings": 48,
+    "medianBidAskSpread": 0.003302
   },
   "yields": {
     "dividendYield": 0.39,
@@ -225,7 +225,7 @@
     "asOf": "Jul 31 2026",
     "source": "SEC EDGAR Form N-PORT-P (accession 0000894189-26-028991, report period 2026-07-31)",
     "marketValueBasis": "SEC Form N-PORT-P reported value (valUSD)",
-    "publishedTotalHoldings": 47
+    "publishedTotalHoldings": 48
   },
   "history": {
     "pages": [

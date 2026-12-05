@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/structured-outcome-strategies/PSCQ",
     "officialProductPage": "https://www.paceretfs.com/products/structured-outcome-strategies/PSCQ",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 03 2026",
+    "productPageAsOf": "Dec 04 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029049/0000894189-26-029049.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/PSCQ",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$31.76",
-    "value": 31.76,
-    "asOfDate": "Dec 03 2026"
+    "display": "$31.47",
+    "value": 31.47,
+    "asOfDate": "Dec 04 2026"
   },
   "marketPrice": {
-    "display": "$31.76",
-    "value": 31.76,
-    "asOfDate": "Dec 03 2026",
+    "display": "$31.45",
+    "value": 31.45,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "0.01%",
-    "value": 0.01,
-    "asOfDate": "Dec 03 2026",
+    "display": "-0.08%",
+    "value": -0.08,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$52.40 M",
-    "value": 52397161.89,
-    "asOfDate": "Dec 03 2026",
+    "display": "$51.93 M",
+    "value": 51931739.34,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 1650000,
     "publishedTotalHoldings": 6,
-    "medianBidAskSpread": 0.001901
+    "medianBidAskSpread": 0.001898
   },
   "yields": {
     "dividendYield": null,

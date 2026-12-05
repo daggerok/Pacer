@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/PAMC",
     "officialProductPage": "https://www.paceretfs.com/products/PAMC",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 03 2026",
+    "productPageAsOf": "Dec 04 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029018/0000894189-26-029018.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/PAMC",
@@ -33,36 +33,36 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$48.67",
-    "value": 48.67,
-    "asOfDate": "Dec 03 2026"
+    "display": "$48.91",
+    "value": 48.91,
+    "asOfDate": "Dec 04 2026"
   },
   "marketPrice": {
-    "display": "$48.68",
-    "value": 48.68,
-    "asOfDate": "Dec 03 2026",
+    "display": "$48.93",
+    "value": 48.93,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
     "display": "0.03%",
     "value": 0.03,
-    "asOfDate": "Dec 03 2026",
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$48.67 M",
-    "value": 48665860.23,
-    "asOfDate": "Dec 03 2026",
+    "display": "$51.36 M",
+    "value": 51360023.51,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
-    "sharesOutstanding": 1000000,
+    "sharesOutstanding": 1050000,
     "publishedTotalHoldings": 135,
     "medianBidAskSpread": null
   },
   "yields": {
-    "dividendYield": 1.3,
-    "dividendYieldText": "1.30%",
+    "dividendYield": 1.29,
+    "dividendYieldText": "1.29%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV; Pacer publishes no distribution yield)",
     "secYield": null,
@@ -269,8 +269,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1619,
-    "asOf": "Dec 03 2026",
+    "totalRows": 1620,
+    "asOf": "Dec 04 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/structured-outcome-strategies/PSMR",
     "officialProductPage": "https://www.paceretfs.com/products/structured-outcome-strategies/PSMR",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 03 2026",
+    "productPageAsOf": "Dec 04 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029000/0000894189-26-029000.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/PSMR",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$33.01",
-    "value": 33.01,
-    "asOfDate": "Dec 03 2026"
+    "display": "$32.80",
+    "value": 32.8,
+    "asOfDate": "Dec 04 2026"
   },
   "marketPrice": {
-    "display": "$32.98",
-    "value": 32.98,
-    "asOfDate": "Dec 03 2026",
+    "display": "$32.77",
+    "value": 32.77,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
     "display": "-0.09%",
     "value": -0.09,
-    "asOfDate": "Dec 03 2026",
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$90.78 M",
-    "value": 90778244.85,
-    "asOfDate": "Dec 03 2026",
+    "display": "$90.20 M",
+    "value": 90195515.52,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 2750000,
     "publishedTotalHoldings": 6,
-    "medianBidAskSpread": 0.00184
+    "medianBidAskSpread": 0.001852
   },
   "yields": {
     "dividendYield": null,
