@@ -24,6 +24,7 @@ import {
   historyPeriodStart,
   historyRows,
   holdingsFallback,
+  priceRangeStart,
   freshHoldingsProblem,
   holdingsGuard,
   holdingsWeightCount,
@@ -922,6 +923,18 @@ describe('pipeline', () => {
       const chartRequests = feed.calls().filter((url) => /chart\/[^?]+\?/.test(url)).map((url) => /chart\/([^?]+)/.exec(url)?.[1]).sort();
       // one chart request per updated fund feeds history, dividends and benchmark; SPY and QQQ are read once as the benchmarks
       expect(chartRequests).toEqual(['COWZ', 'PSFF', 'QFHD', 'QQQ', 'SPY']);
+      // the mock gives COWZ 400 daily bars ending yesterday, rising 0.01 a day to 13.99 (the clock moves the dates and the calendar months, so both are derived): 1W to 1Y are covered, 2Y to 10Y are null; QFHD has 20 bars, only 1W is covered
+      const ranges = JSON.parse(feed.read('ranges.json'));
+      expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 3 }, ['COWZ', 'PSFF', 'QFHD']]);
+      const lastDay = new Date((Math.floor(Date.now() / 1000 / 86400) * 86400 - 86400) * 1000).toISOString().slice(0, 10);
+      const daysBack = (window: string): number => Math.round((Date.parse(`${lastDay}T00:00:00Z`) - Date.parse(`${priceRangeStart(lastDay, window)}T00:00:00Z`)) / 86400000);
+      const lowOf = (window: string): number => Math.round((13.99 - 0.01 * daysBack(window)) * 100) / 100;
+      expect(ranges.ranges.COWZ).toEqual({
+        asOf: lastDay, close: 13.99, since: new Date((Date.parse(`${lastDay}T00:00:00Z`)) - 399 * 86400000).toISOString().slice(0, 10),
+        low: [...['1W', '1M', '1Q', '6M', '1Y'].map(lowOf), null, null, null, null],
+        high: [13.99, 13.99, 13.99, 13.99, 13.99, null, null, null, null],
+      });
+      expect(ranges.ranges.QFHD.low.map((low: number | null) => low !== null)).toEqual([true, false, false, false, false, false, false, false, false]);
       // the mock gives every ticker the same daily bars (counted back from yesterday), so the fund equals the benchmarks: beta and correlation 1, no gap
       expect([typeof cowz.perf1y, cowz.vsSpy1y, cowz.beta1ySpy, cowz.corr1ySpy, cowz.relStrength3mQqq, cowz.stressReturnSpy, cowz.benchmarkAsOf]).toEqual(['number', 0, 1, 1, 0, null, expect.stringMatching(/^\d{4}-\d{2}-\d{2}$/)]);
     });
@@ -1009,12 +1022,14 @@ describe('pipeline 2', () => {
     withFeed((feed) => {
       feed.run();
       const meta = feed.read('funds/COWZ/meta.json');
+      const rangesBefore = JSON.parse(feed.read('ranges.json')).ranges.COWZ;
       const row = feed.index().funds.find((fund) => fund.ticker === 'COWZ');
       for (const fail of ['COWZ:chart', 'COWZ:page']) {
         const result = feed.run({ TICKERS: 'COWZ', MOCK_FAIL: fail });
         expect(result.status).toBe(1);
         expect(result.out).toContain('required source failed');
         expect(feed.read('funds/COWZ/meta.json')).toBe(meta);
+        expect(JSON.parse(feed.read('ranges.json')).ranges.COWZ).toEqual(rangesBefore);
         expect(feed.index().funds.find((fund) => fund.ticker === 'COWZ')).toEqual(row);
         expect(tickers(feed)).toEqual(['COWZ', 'PSFF', 'QFHD']);
       }
@@ -1229,15 +1244,22 @@ describe('pipeline 4', () => {
   test('a HISTORY_RANGE run after a full run keeps the older history and writes nothing (Q25)', () => {
     withFeed((feed) => {
       expect(feed.run().status).toBe(0);
-      const first = feed.snapshot();
+      let first = feed.snapshot();
       const windowed = feed.run({ HISTORY_RANGE: '1y', MOCK_CHART_DAYS: '300' });
       expect(windowed.status).toBe(0);
       expect(feed.snapshot()).toEqual(first);
       expect(JSON.parse(feed.read('funds/COWZ/meta.json')).history.totalRows).toBe(400);
       // a truncated `max` answer (Yahoo served 2 bars for some funds on 2026-10-29) never shrinks the history either:
       // one that joins the published days keeps them all, one that does not join keeps the fund as published
-      expect(feed.run({ MOCK_CHART_DAYS: '2' }).status).toBe(0);
-      expect(feed.snapshot()).toEqual(first);
+      // ranges.json: the 400-bar funds keep their entries (the answer starts more than 31 days after meta.firstTradeDate); QFHD is 20 days old, its 2-bar answer is inside that margin and moves its entry
+      const rangesFirst = JSON.parse(feed.read('ranges.json')).ranges;
+      const truncated = feed.run({ MOCK_CHART_DAYS: '2' });
+      expect(truncated.status).toBe(0);
+      const rangesAfter = JSON.parse(feed.read('ranges.json')).ranges;
+      expect([rangesAfter.COWZ, rangesAfter.PSFF]).toEqual([rangesFirst.COWZ, rangesFirst.PSFF]);
+      const withoutRanges = (snapshot: ReturnType<Feed['snapshot']>) => new Map([...snapshot].filter(([path]) => path !== '/ranges.json'));
+      expect(withoutRanges(feed.snapshot())).toEqual(withoutRanges(first));
+      first = feed.snapshot();
       const lone = feed.run({ MOCK_CHART_LONE: '1' });
       expect(lone.status).toBe(1);
       expect(lone.out).toContain('kept the previous complete data');
