@@ -2,7 +2,7 @@
   "ticker": "AAAP",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 116,
+  "totalRows": 117,
   "headers": [
     "Date",
     "Close",
@@ -705,6 +705,12 @@
       "Close": "25.260000228881836",
       "Adj Close": "25.26",
       "Volume": "9000"
+    },
+    {
+      "Date": "Dec 07 2026",
+      "Close": "25.2549991607666",
+      "Adj Close": "25.25",
+      "Volume": "14624"
     }
   ]
 }

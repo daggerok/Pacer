@@ -2,7 +2,7 @@
   "ticker": "PTIN",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1908,
+  "totalRows": 1909,
   "headers": [
     "Date",
     "Close",

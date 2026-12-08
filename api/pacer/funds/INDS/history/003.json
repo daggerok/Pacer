@@ -2,7 +2,7 @@
   "ticker": "INDS",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2152,
+  "totalRows": 2153,
   "headers": [
     "Date",
     "Close",
@@ -902,13 +902,13 @@
       "Date": "Dec 01 2026",
       "Close": "39.55419921875",
       "Adj Close": "39.55",
-      "Volume": "51565"
+      "Volume": "51566"
     },
     {
       "Date": "Dec 02 2026",
       "Close": "39.7942008972168",
       "Adj Close": "39.79",
-      "Volume": "3541"
+      "Volume": "3542"
     },
     {
       "Date": "Dec 03 2026",
@@ -920,7 +920,13 @@
       "Date": "Dec 04 2026",
       "Close": "40.25",
       "Adj Close": "40.25",
-      "Volume": "2834"
+      "Volume": "2835"
+    },
+    {
+      "Date": "Dec 07 2026",
+      "Close": "40.06340026855469",
+      "Adj Close": "40.06",
+      "Volume": "3963"
     }
   ]
 }

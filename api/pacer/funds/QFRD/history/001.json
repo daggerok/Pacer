@@ -2,7 +2,7 @@
   "ticker": "QFRD",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 225,
+  "totalRows": 226,
   "headers": [
     "Date",
     "Close",
@@ -1359,6 +1359,12 @@
       "Close": "29.37700080871582",
       "Adj Close": "29.38",
       "Volume": "100"
+    },
+    {
+      "Date": "Dec 07 2026",
+      "Close": "29.032499313354492",
+      "Adj Close": "29.03",
+      "Volume": "594"
     }
   ]
 }
