@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/PAMC",
     "officialProductPage": "https://www.paceretfs.com/products/PAMC",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 04 2026",
+    "productPageAsOf": "Dec 07 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029018/0000894189-26-029018.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/PAMC",
@@ -33,26 +33,26 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$48.91",
-    "value": 48.91,
-    "asOfDate": "Dec 04 2026"
+    "display": "$48.26",
+    "value": 48.26,
+    "asOfDate": "Dec 07 2026"
   },
   "marketPrice": {
-    "display": "$48.93",
-    "value": 48.93,
-    "asOfDate": "Dec 04 2026",
+    "display": "$48.25",
+    "value": 48.25,
+    "asOfDate": "Dec 07 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "0.03%",
-    "value": 0.03,
-    "asOfDate": "Dec 04 2026",
+    "display": "-0.02%",
+    "value": -0.02,
+    "asOfDate": "Dec 07 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$51.36 M",
-    "value": 51360023.51,
-    "asOfDate": "Dec 04 2026",
+    "display": "$50.68 M",
+    "value": 50675277.49,
+    "asOfDate": "Dec 07 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
@@ -61,8 +61,8 @@
     "medianBidAskSpread": null
   },
   "yields": {
-    "dividendYield": 1.29,
-    "dividendYieldText": "1.29%",
+    "dividendYield": 1.31,
+    "dividendYieldText": "1.31%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV; Pacer publishes no distribution yield)",
     "secYield": null,

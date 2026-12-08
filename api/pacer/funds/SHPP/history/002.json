@@ -2,7 +2,7 @@
   "ticker": "SHPP",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1127,
+  "totalRows": 1128,
   "headers": [
     "Date",
     "Close",
@@ -771,6 +771,12 @@
       "Close": "33.922000885009766",
       "Adj Close": "33.92",
       "Volume": "100"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "33.922298431396484",
+      "Adj Close": "33.92",
+      "Volume": "5"
     }
   ]
 }

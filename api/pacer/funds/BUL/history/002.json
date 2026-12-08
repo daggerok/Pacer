@@ -2,7 +2,7 @@
   "ticker": "BUL",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1909,
+  "totalRows": 1910,
   "headers": [
     "Date",
     "Close",
@@ -5463,6 +5463,12 @@
       "Close": "60.17900085449219",
       "Adj Close": "60.18",
       "Volume": "8800"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "60.27000045776367",
+      "Adj Close": "60.27",
+      "Volume": "710"
     }
   ]
 }

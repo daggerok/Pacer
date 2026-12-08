@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/structured-outcome-strategies/PSFD",
     "officialProductPage": "https://www.paceretfs.com/products/structured-outcome-strategies/PSFD",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 04 2026",
+    "productPageAsOf": "Dec 07 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029045/0000894189-26-029045.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/PSFD",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$39.75",
-    "value": 39.75,
-    "asOfDate": "Dec 04 2026"
+    "display": "$39.45",
+    "value": 39.45,
+    "asOfDate": "Dec 07 2026"
   },
   "marketPrice": {
-    "display": "$39.76",
-    "value": 39.76,
-    "asOfDate": "Dec 04 2026",
+    "display": "$39.44",
+    "value": 39.44,
+    "asOfDate": "Dec 07 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "0.01%",
-    "value": 0.01,
-    "asOfDate": "Dec 04 2026",
+    "display": "-0.05%",
+    "value": -0.05,
+    "asOfDate": "Dec 07 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$60.63 M",
-    "value": 60625745.86,
-    "asOfDate": "Dec 04 2026",
+    "display": "$60.17 M",
+    "value": 60168518.42,
+    "asOfDate": "Dec 07 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 1525000,
     "publishedTotalHoldings": 7,
-    "medianBidAskSpread": 0.001741
+    "medianBidAskSpread": 0.001769
   },
   "yields": {
     "dividendYield": null,

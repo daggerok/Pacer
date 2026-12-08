@@ -2,7 +2,7 @@
   "ticker": "PWS",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2258,
+  "totalRows": 2259,
   "headers": [
     "Date",
     "Close",
@@ -1557,6 +1557,12 @@
       "Close": "30.975000381469727",
       "Adj Close": "30.98",
       "Volume": "13800"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "30.975000381469727",
+      "Adj Close": "30.98",
+      "Volume": "5"
     }
   ]
 }

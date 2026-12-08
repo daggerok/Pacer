@@ -2,7 +2,7 @@
   "ticker": "FLRT",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2968,
+  "totalRows": 2969,
   "headers": [
     "Date",
     "Close",
@@ -5817,6 +5817,12 @@
       "Close": "46.27000045776367",
       "Adj Close": "46.27",
       "Volume": "188500"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "46.310001373291016",
+      "Adj Close": "46.31",
+      "Volume": "11224"
     }
   ]
 }
