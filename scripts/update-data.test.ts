@@ -25,6 +25,7 @@ import {
   historyRows,
   holdingsFallback,
   priceRangeStart,
+  candlePeriodStart,
   freshHoldingsProblem,
   holdingsGuard,
   holdingsWeightCount,
@@ -935,6 +936,22 @@ describe('pipeline', () => {
         high: [13.99, 13.99, 13.99, 13.99, 13.99, null, null, null, null],
       });
       expect(ranges.ranges.QFHD.low.map((low: number | null) => low !== null)).toEqual([true, false, false, false, false, false, false, false, false]);
+      // candles.json (shared candles block) from the same chart request: the same 400 bars of COWZ, so D is the last three bars, the current W, M, Q and Y candle
+      // starts where candlePeriodStart puts it and holds the bars from there (its low the first of them, its high and close the last), the one before it ends on the bar before that start
+      const candles = JSON.parse(feed.read('candles.json'));
+      expect([candles.timeframes, candles.counts, Object.keys(candles.candles)]).toEqual([['D', 'W', 'M', 'Q', 'Y'], { symbols: 3 }, ['COWZ', 'PSFF', 'QFHD']]);
+      const dayAt = (back: number): string => new Date(Date.parse(`${lastDay}T00:00:00Z`) - back * 86400000).toISOString().slice(0, 10);
+      const barAt = (day: string): number => Math.round((13.99 - 0.01 * Math.round((Date.parse(`${lastDay}T00:00:00Z`) - Date.parse(`${day}T00:00:00Z`)) / 86400000)) * 100) / 100;
+      const entry = candles.candles.COWZ;
+      expect([entry.asOf, entry.close, entry.since]).toEqual([lastDay, 13.99, dayAt(399)]);
+      expect(entry.D).toEqual([2, 1, 0].map((back) => [dayAt(back), barAt(dayAt(back)), barAt(dayAt(back)), barAt(dayAt(back))]));
+      for (const timeframe of ['W', 'M', 'Q', 'Y']) {
+        const start = candlePeriodStart(timeframe, lastDay);
+        expect(entry[timeframe][2]).toEqual([start, barAt(start > entry.since ? start : entry.since), 13.99, 13.99]);
+        if (entry[timeframe][1]) expect(entry[timeframe][1][3]).toBe(barAt(new Date(Date.parse(`${start}T00:00:00Z`) - 86400000).toISOString().slice(0, 10)));
+      }
+      expect(entry.W[2][0] <= lastDay && new Date(`${entry.W[2][0]}T00:00:00Z`).getUTCDay() === 1).toBe(true);
+      expect(candles.candles.QFHD.D.filter((candle: unknown) => candle !== null).length).toBe(3);
       // the mock gives every ticker the same daily bars (counted back from yesterday), so the fund equals the benchmarks: beta and correlation 1, no gap
       expect([typeof cowz.perf1y, cowz.vsSpy1y, cowz.beta1ySpy, cowz.corr1ySpy, cowz.relStrength3mQqq, cowz.stressReturnSpy, cowz.benchmarkAsOf]).toEqual(['number', 0, 1, 1, 0, null, expect.stringMatching(/^\d{4}-\d{2}-\d{2}$/)]);
     });
@@ -1023,6 +1040,7 @@ describe('pipeline 2', () => {
       feed.run();
       const meta = feed.read('funds/COWZ/meta.json');
       const rangesBefore = JSON.parse(feed.read('ranges.json')).ranges.COWZ;
+      const candlesBefore = JSON.parse(feed.read('candles.json')).candles.COWZ;
       const row = feed.index().funds.find((fund) => fund.ticker === 'COWZ');
       for (const fail of ['COWZ:chart', 'COWZ:page']) {
         const result = feed.run({ TICKERS: 'COWZ', MOCK_FAIL: fail });
@@ -1030,6 +1048,7 @@ describe('pipeline 2', () => {
         expect(result.out).toContain('required source failed');
         expect(feed.read('funds/COWZ/meta.json')).toBe(meta);
         expect(JSON.parse(feed.read('ranges.json')).ranges.COWZ).toEqual(rangesBefore);
+        expect(JSON.parse(feed.read('candles.json')).candles.COWZ).toEqual(candlesBefore);
         expect(feed.index().funds.find((fund) => fund.ticker === 'COWZ')).toEqual(row);
         expect(tickers(feed)).toEqual(['COWZ', 'PSFF', 'QFHD']);
       }
@@ -1253,11 +1272,15 @@ describe('pipeline 4', () => {
       // one that joins the published days keeps them all, one that does not join keeps the fund as published
       // ranges.json: the 400-bar funds keep their entries (the answer starts more than 31 days after meta.firstTradeDate); QFHD is 20 days old, its 2-bar answer is inside that margin and moves its entry
       const rangesFirst = JSON.parse(feed.read('ranges.json')).ranges;
+      const candlesFirst = JSON.parse(feed.read('candles.json')).candles;
       const truncated = feed.run({ MOCK_CHART_DAYS: '2' });
       expect(truncated.status).toBe(0);
       const rangesAfter = JSON.parse(feed.read('ranges.json')).ranges;
       expect([rangesAfter.COWZ, rangesAfter.PSFF]).toEqual([rangesFirst.COWZ, rangesFirst.PSFF]);
-      const withoutRanges = (snapshot: ReturnType<Feed['snapshot']>) => new Map([...snapshot].filter(([path]) => path !== '/ranges.json'));
+      // candles.json follows the same rule: the 400-bar funds keep their candles, QFHD (listed 20 days ago) takes the 2-bar answer
+      const candlesAfter = JSON.parse(feed.read('candles.json')).candles;
+      expect([candlesAfter.COWZ, candlesAfter.PSFF]).toEqual([candlesFirst.COWZ, candlesFirst.PSFF]);
+      const withoutRanges = (snapshot: ReturnType<Feed['snapshot']>) => new Map([...snapshot].filter(([path]) => path !== '/ranges.json' && path !== '/candles.json'));
       expect(withoutRanges(feed.snapshot())).toEqual(withoutRanges(first));
       first = feed.snapshot();
       const lone = feed.run({ MOCK_CHART_LONE: '1' });
