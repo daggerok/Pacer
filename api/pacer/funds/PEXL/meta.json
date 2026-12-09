@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/PEXL",
     "officialProductPage": "https://www.paceretfs.com/products/PEXL",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 07 2026",
+    "productPageAsOf": "Dec 08 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029023/0000894189-26-029023.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/PEXL",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$66.71",
-    "value": 66.71,
-    "asOfDate": "Dec 07 2026"
+    "display": "$67.34",
+    "value": 67.34,
+    "asOfDate": "Dec 08 2026"
   },
   "marketPrice": {
-    "display": "$66.68",
-    "value": 66.68,
-    "asOfDate": "Dec 07 2026",
+    "display": "$67.34",
+    "value": 67.34,
+    "asOfDate": "Dec 08 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.05%",
-    "value": -0.05,
-    "asOfDate": "Dec 07 2026",
+    "display": "0.00%",
+    "value": 0,
+    "asOfDate": "Dec 08 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$49.37 M",
-    "value": 49367409.5,
-    "asOfDate": "Dec 07 2026",
+    "display": "$49.83 M",
+    "value": 49831806.46,
+    "asOfDate": "Dec 08 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 740000,
     "publishedTotalHoldings": 102,
-    "medianBidAskSpread": 0.002291
+    "medianBidAskSpread": 0.00226
   },
   "yields": {
     "dividendYield": 0.5,
@@ -306,8 +306,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2045,
-    "asOf": "Dec 08 2026",
+    "totalRows": 2046,
+    "asOf": "Dec 09 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

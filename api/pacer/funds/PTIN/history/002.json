@@ -2,7 +2,7 @@
   "ticker": "PTIN",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1910,
+  "totalRows": 1911,
   "headers": [
     "Date",
     "Close",
@@ -5469,6 +5469,12 @@
       "Close": "34.03499984741211",
       "Adj Close": "34.03",
       "Volume": "4700"
+    },
+    {
+      "Date": "Dec 09 2026",
+      "Close": "34.04999923706055",
+      "Adj Close": "34.05",
+      "Volume": "4405"
     }
   ]
 }

@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/PWS",
     "officialProductPage": "https://www.paceretfs.com/products/PWS",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 07 2026",
+    "productPageAsOf": "Dec 08 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029039/0000894189-26-029039.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/PWS",
@@ -35,30 +35,30 @@
   "nav": {
     "display": "$30.97",
     "value": 30.97,
-    "asOfDate": "Dec 07 2026"
+    "asOfDate": "Dec 08 2026"
   },
   "marketPrice": {
-    "display": "$30.98",
-    "value": 30.98,
-    "asOfDate": "Dec 07 2026",
+    "display": "$30.90",
+    "value": 30.9,
+    "asOfDate": "Dec 08 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "0.00%",
-    "value": 0,
-    "asOfDate": "Dec 07 2026",
+    "display": "-0.22%",
+    "value": -0.22,
+    "asOfDate": "Dec 08 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
     "display": "$15.49 M",
-    "value": 15487353.6,
-    "asOfDate": "Dec 07 2026",
+    "value": 15486889.5,
+    "asOfDate": "Dec 08 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 500000,
     "publishedTotalHoldings": 45,
-    "medianBidAskSpread": 0.001894
+    "medianBidAskSpread": 0.001905
   },
   "yields": {
     "dividendYield": 4.35,
@@ -311,8 +311,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2259,
-    "asOf": "Dec 08 2026",
+    "totalRows": 2260,
+    "asOf": "Dec 09 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
