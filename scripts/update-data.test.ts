@@ -1284,8 +1284,8 @@ describe('pipeline 4', () => {
       expect(withoutRanges(feed.snapshot())).toEqual(withoutRanges(first));
       first = feed.snapshot();
       const lone = feed.run({ MOCK_CHART_LONE: '1' });
-      expect(lone.status).toBe(1);
-      expect(lone.out).toContain('kept the previous complete data');
+      expect(lone.status).toBe(0); // the history stays as published and the fund is no longer failed (joinWindowedChart)
+      expect(lone.out).toContain('kept the published history');
       expect(JSON.parse(feed.read('funds/COWZ/meta.json')).history.totalRows).toBe(400);
     });
   }, 60_000);
@@ -1352,6 +1352,26 @@ describe('pipeline 4', () => {
       expect([metrics.ytd, metrics.tr1y, metrics.cagr3y, metrics.cagr5y, metrics.siAnn, metrics.performanceAsOf]).toEqual([20.39, null, null, null, null, '2026-08-31']);
     });
   }, 90_000);
+});
+
+describe('pipeline 5', () => {
+  test('a chart that does not join is asked once more from the last published day minus 10 days: not joined twice keeps the history and updates the fund', () => {
+    withFeed((feed) => {
+      expect(feed.run({ TICKERS: 'COWZ' }).status).toBe(0);
+      const published = feed.read('funds/COWZ/history/001.json');
+      const meta = feed.read('funds/COWZ/meta.json');
+      // Yahoo answers ONE new day 20 days after the last published day, the retry too: no overlap twice; the issuer market price changes
+      const lone = feed.run({ TICKERS: 'COWZ', MOCK_CHART_LONE: '1', MOCK_PAGE: 'nosec' });
+      expect(lone.status).toBe(0);
+      expect(feed.read('funds/COWZ/history/001.json')).toBe(published);
+      expect(feed.read('funds/COWZ/meta.json')).not.toBe(meta);
+      const lastDay = Math.floor(Date.now() / 1000 / 86_400) * 86_400 - 86_400; // the last of the 400 published bars
+      expect(feed.calls().some((url) => url.includes('/v8/finance/chart/COWZ?') && url.includes(`period1=${lastDay - 10 * 86_400}&`))).toBe(true);
+      const lines = lone.out.split('\n').filter((line) => line.startsWith('[ chart    ] COWZ:'));
+      expect(lines).toHaveLength(1);
+      expect(lines[0]).toContain('kept the published history');
+    });
+  }, 60_000);
 });
 
 describe('network', () => {
