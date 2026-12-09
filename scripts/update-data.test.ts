@@ -361,9 +361,9 @@ describe('controls', () => {
     expect(config).toMatchObject({ maxFetches: 0, requestSleep: 1.5, concurrency: 3, holdingsPageSize: 250, historyPageSize: 1000, maxRetries: 2, historyRange: 'max', edgarFallback: true, skipPacer: false, skipYahoo: false, storeRawDownloads: false, tickers: null, performance: {}, totalReturn: {} });
     expect(config.secYield).toBeUndefined();
     expect(readConfig(resolveControls(file(), {}, {}, { SEC_YIELD: '3:' })).secYield).toEqual({ min: 3, max: undefined });
-    expect(file().SEC_UA).toBe('daggerok ETF feed daggerok@gmail.com');
-    expect(readConfig({}).secUa).toBe('daggerok ETF feed daggerok@gmail.com');
-    expect(readConfig(resolveControls(file(), { SEC_UA: 'My Feed me@example.org' })).secUa).toBe('My Feed me@example.org');
+    expect(file().SEC_UA).toBe('');
+    expect(readConfig({}).secUa).toBe('');
+    expect(readConfig(resolveControls(file(), { SEC_UA: 'My Feed test@invalid.test' })).secUa).toBe('My Feed test@invalid.test');
     expect(readConfig(resolveControls({ MAX_RETRIES: 1 })).maxRetries).toBe(1);
     expect((await runtimeControls({})).REQUEST_SLEEP).toBe(file().REQUEST_SLEEP);
     expect((await runtimeControls({ REQUEST_SLEEP: '0', TICKERS: 'COWZ CALF' })).TICKERS).toBe('COWZ CALF');
@@ -442,7 +442,7 @@ describe('parsing', () => {
     const forms = ['Oct 24, 2026', 'October 24 2026', '24 Oct 2026', 'Sept. 24, 2026', '10/24/2026', '10/24/26', '2026-10-24', '2026/10/24'];
     const script = `const m = await import(process.argv[1]); console.log(JSON.stringify([...${JSON.stringify(forms)}.map((raw) => m.toIsoDate(raw)), m.toIsoDate('not a date')]))`;
     for (const tz of ['Asia/Tokyo', 'America/Los_Angeles', 'UTC']) {
-      const run = spawnSync(process.execPath, ['-e', script, source], { env: { PATH: process.env.PATH ?? '', TZ: tz }, encoding: 'utf8' });
+      const run = spawnSync(process.execPath, ['-e', script, source], { env: { NODE_ENV: 'test', PATH: process.env.PATH ?? '', TZ: tz }, encoding: 'utf8' });
       expect([tz, JSON.parse(run.stdout)]).toEqual([tz, ['2026-10-24', '2026-10-24', '2026-10-24', '2026-09-24', '2026-10-24', '2026-10-24', '2026-10-24', '2026-10-24', 'not a date']]);
     }
   });
@@ -876,7 +876,7 @@ function withFeed(body: (feed: Feed) => void): void {
     body({
       run: (env = {}) => {
         const result = spawnSync(process.execPath, ['--preload', join(root, 'preload.ts'), join(root, 'scripts/update-data.ts')], {
-          env: { PATH: process.env.PATH ?? '', TZ: 'UTC', MOCK_CALLS: join(root, 'calls.txt'), REQUEST_SLEEP: '0', MAX_RETRIES: '1', CONCURRENCY: '1', EDGAR_FALLBACK: 'false', ...env },
+          env: { NODE_ENV: 'test', PATH: process.env.PATH ?? '', TZ: 'UTC', MOCK_CALLS: join(root, 'calls.txt'), REQUEST_SLEEP: '0', MAX_RETRIES: '1', CONCURRENCY: '1', EDGAR_FALLBACK: 'false', ...env },
           encoding: 'utf8',
         });
         return { status: result.status, out: result.stdout + result.stderr };
