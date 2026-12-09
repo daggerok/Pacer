@@ -2,7 +2,7 @@
   "ticker": "MSEP",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 127,
+  "totalRows": 128,
   "headers": [
     "Date",
     "Close",
@@ -771,6 +771,12 @@
       "Close": "31.90999984741211",
       "Adj Close": "31.91",
       "Volume": "500"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "32.01490020751953",
+      "Adj Close": "32.01",
+      "Volume": "112"
     }
   ]
 }

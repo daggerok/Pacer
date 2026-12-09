@@ -2,7 +2,7 @@
   "ticker": "ALTL",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1621,
+  "totalRows": 1622,
   "headers": [
     "Date",
     "Close",
@@ -3735,6 +3735,12 @@
       "Close": "38.7400016784668",
       "Adj Close": "38.74",
       "Volume": "6400"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "38.59000015258789",
+      "Adj Close": "38.59",
+      "Volume": "6882"
     }
   ]
 }
