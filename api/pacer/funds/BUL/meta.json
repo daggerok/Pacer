@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/BUL",
     "officialProductPage": "https://www.paceretfs.com/products/BUL",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 07 2026",
+    "productPageAsOf": "Dec 08 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029017/0000894189-26-029017.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/BUL",
@@ -33,26 +33,26 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$60.20",
-    "value": 60.2,
-    "asOfDate": "Dec 07 2026"
+    "display": "$60.63",
+    "value": 60.63,
+    "asOfDate": "Dec 08 2026"
   },
   "marketPrice": {
-    "display": "$60.18",
-    "value": 60.18,
-    "asOfDate": "Dec 07 2026",
+    "display": "$60.68",
+    "value": 60.68,
+    "asOfDate": "Dec 08 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.04%",
-    "value": -0.04,
-    "asOfDate": "Dec 07 2026",
+    "display": "0.09%",
+    "value": 0.09,
+    "asOfDate": "Dec 08 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$129.43 M",
-    "value": 129433617.36,
-    "asOfDate": "Dec 07 2026",
+    "display": "$130.35 M",
+    "value": 130352819.27,
+    "asOfDate": "Dec 08 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
