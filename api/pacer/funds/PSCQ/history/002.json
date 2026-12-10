@@ -2,7 +2,7 @@
   "ticker": "PSCQ",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1302,
+  "totalRows": 1303,
   "headers": [
     "Date",
     "Close",
@@ -1818,9 +1818,15 @@
     },
     {
       "Date": "Dec 09 2026",
-      "Close": "31.364700317382812",
+      "Close": "31.364999771118164",
       "Adj Close": "31.36",
-      "Volume": "8277"
+      "Volume": "8300"
+    },
+    {
+      "Date": "Dec 10 2026",
+      "Close": "30.969999313354492",
+      "Adj Close": "30.97",
+      "Volume": "6347"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "PATN",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 560,
+  "totalRows": 561,
   "headers": [
     "Date",
     "Close",
@@ -3369,6 +3369,12 @@
       "Close": "31.458999633789062",
       "Adj Close": "31.46",
       "Volume": "73400"
+    },
+    {
+      "Date": "Dec 10 2026",
+      "Close": "30.40999984741211",
+      "Adj Close": "30.41",
+      "Volume": "62736"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "PSFM",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1430,
+  "totalRows": 1431,
   "headers": [
     "Date",
     "Close",
@@ -2586,9 +2586,15 @@
     },
     {
       "Date": "Dec 09 2026",
+      "Close": "35.354000091552734",
+      "Adj Close": "35.35",
+      "Volume": "800"
+    },
+    {
+      "Date": "Dec 10 2026",
       "Close": "35.35350036621094",
       "Adj Close": "35.35",
-      "Volume": "826"
+      "Volume": "26"
     }
   ]
 }

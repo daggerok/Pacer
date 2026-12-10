@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/TRFK",
     "officialProductPage": "https://www.paceretfs.com/products/TRFK",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 08 2026",
+    "productPageAsOf": "Dec 09 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029019/0000894189-26-029019.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/TRFK",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$74.10",
-    "value": 74.1,
-    "asOfDate": "Dec 08 2026"
+    "display": "$75.69",
+    "value": 75.69,
+    "asOfDate": "Dec 09 2026"
   },
   "marketPrice": {
-    "display": "$74.28",
-    "value": 74.28,
-    "asOfDate": "Dec 08 2026",
+    "display": "$75.77",
+    "value": 75.77,
+    "asOfDate": "Dec 09 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "0.25%",
-    "value": 0.25,
-    "asOfDate": "Dec 08 2026",
+    "display": "0.11%",
+    "value": 0.11,
+    "asOfDate": "Dec 09 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$952.87 M",
-    "value": 952869845.01,
-    "asOfDate": "Dec 08 2026",
+    "display": "$980.91 M",
+    "value": 980910164.9,
+    "asOfDate": "Dec 09 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
-    "sharesOutstanding": 12860000,
-    "publishedTotalHoldings": 100,
-    "medianBidAskSpread": 0.001975
+    "sharesOutstanding": 12960000,
+    "publishedTotalHoldings": 101,
+    "medianBidAskSpread": 0.001976
   },
   "yields": {
     "dividendYield": 0.09,
@@ -209,7 +209,7 @@
     "asOf": "Jul 31 2026",
     "source": "SEC EDGAR Form N-PORT-P (accession 0000894189-26-029019, report period 2026-07-31)",
     "marketValueBasis": "SEC Form N-PORT-P reported value (valUSD)",
-    "publishedTotalHoldings": 100
+    "publishedTotalHoldings": 101
   },
   "history": {
     "pages": [
@@ -217,8 +217,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1129,
-    "asOf": "Dec 09 2026",
+    "totalRows": 1130,
+    "asOf": "Dec 10 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

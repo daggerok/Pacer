@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/pevc",
     "officialProductPage": "https://www.paceretfs.com/products/pevc",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 08 2026",
+    "productPageAsOf": "Dec 09 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926028994/0000894189-26-028994.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/PEVC",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$27.86",
-    "value": 27.86,
-    "asOfDate": "Dec 08 2026"
+    "display": "$27.82",
+    "value": 27.82,
+    "asOfDate": "Dec 09 2026"
   },
   "marketPrice": {
-    "display": "$27.74",
-    "value": 27.74,
-    "asOfDate": "Dec 08 2026",
+    "display": "$27.64",
+    "value": 27.64,
+    "asOfDate": "Dec 09 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.43%",
-    "value": -0.43,
-    "asOfDate": "Dec 08 2026",
+    "display": "-0.63%",
+    "value": -0.63,
+    "asOfDate": "Dec 09 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
     "display": "$2.23 M",
-    "value": 2229048.34,
-    "asOfDate": "Dec 08 2026",
+    "value": 2225587.6,
+    "asOfDate": "Dec 09 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 80000,
     "publishedTotalHoldings": 221,
-    "medianBidAskSpread": 0.002151
+    "medianBidAskSpread": 0.002156
   },
   "yields": {
     "dividendYield": 0.2,
@@ -67,7 +67,7 @@
     "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV; Pacer publishes no distribution yield)",
     "secYield": 0.4,
     "secYieldText": "0.40%",
-    "secYieldKind": "30 Day SEC Yield published on the official fund page as of Dec 08 2026"
+    "secYieldKind": "30 Day SEC Yield published on the official fund page as of Dec 09 2026"
   },
   "returns": {
     "derivedFrom": "official Pacer ETFs NAV total returns as of the month end (product listing and fund page); null where Pacer publishes none",
@@ -200,8 +200,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 465,
-    "asOf": "Dec 09 2026",
+    "totalRows": 466,
+    "asOf": "Dec 10 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

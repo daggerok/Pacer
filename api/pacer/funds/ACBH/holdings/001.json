@@ -17,8 +17,8 @@
       "Name": "METACBH-SWAP-MSCS-L",
       "Ticker": "-",
       "Identifier": "METACBH-TRS-09102029MS",
-      "Weight": "103.37",
-      "Market Value": "3477398.35",
+      "Weight": "103.38",
+      "Market Value": "3482447.32",
       "Shares Held": "-",
       "Asset Category": "-"
     },
@@ -26,8 +26,8 @@
       "Name": "U.S. Bank Money Market Deposit Account 06/01/2031",
       "Ticker": "-",
       "Identifier": "USBFS03",
-      "Weight": "84.41",
-      "Market Value": "2839578.16",
+      "Weight": "84.3",
+      "Market Value": "2839720.54",
       "Shares Held": "-",
       "Asset Category": "-"
     },
@@ -35,8 +35,8 @@
       "Name": "Cash & Other",
       "Ticker": "-",
       "Identifier": "CASH&OTHER",
-      "Weight": "-87.8",
-      "Market Value": "-2953618.8",
+      "Weight": "-87.69",
+      "Market Value": "-2953915.7",
       "Shares Held": "-",
       "Asset Category": "-"
     }
