@@ -2,7 +2,7 @@
   "ticker": "BULD",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1153,
+  "totalRows": 1154,
   "headers": [
     "Date",
     "Close",
@@ -927,6 +927,12 @@
       "Close": "28.992000579833984",
       "Adj Close": "28.99",
       "Volume": "1000"
+    },
+    {
+      "Date": "Dec 10 2026",
+      "Close": "27.812000274658203",
+      "Adj Close": "27.81",
+      "Volume": "100"
     }
   ]
 }
