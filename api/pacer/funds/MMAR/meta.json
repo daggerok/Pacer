@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/structured-outcome-strategies/MMAR",
     "officialProductPage": "https://www.paceretfs.com/products/structured-outcome-strategies/MMAR",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 09 2026",
+    "productPageAsOf": "Dec 10 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029057/0000894189-26-029057.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/MMAR",
@@ -33,26 +33,26 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$32.16",
-    "value": 32.16,
-    "asOfDate": "Dec 09 2026"
+    "display": "$31.73",
+    "value": 31.73,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$32.15",
-    "value": 32.15,
-    "asOfDate": "Dec 09 2026",
+    "display": "$31.76",
+    "value": 31.76,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.02%",
-    "value": -0.02,
-    "asOfDate": "Dec 09 2026",
+    "display": "0.10%",
+    "value": 0.1,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$1.61 M",
-    "value": 1607959.45,
-    "asOfDate": "Dec 09 2026",
+    "display": "$1.59 M",
+    "value": 1586266.38,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {

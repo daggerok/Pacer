@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/structured-outcome-strategies/PSCW",
     "officialProductPage": "https://www.paceretfs.com/products/structured-outcome-strategies/PSCW",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 09 2026",
+    "productPageAsOf": "Dec 10 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029020/0000894189-26-029020.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/PSCW",
@@ -33,26 +33,26 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$30.53",
-    "value": 30.53,
-    "asOfDate": "Dec 09 2026"
+    "display": "$30.06",
+    "value": 30.06,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$30.50",
-    "value": 30.5,
-    "asOfDate": "Dec 09 2026",
+    "display": "$30.08",
+    "value": 30.08,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.10%",
-    "value": -0.1,
-    "asOfDate": "Dec 09 2026",
+    "display": "0.04%",
+    "value": 0.04,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$61.05 M",
-    "value": 61053598.89,
-    "asOfDate": "Dec 09 2026",
+    "display": "$60.13 M",
+    "value": 60128966.05,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {

@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/structured-outcome-strategies/MJUN",
     "officialProductPage": "https://www.paceretfs.com/products/structured-outcome-strategies/MJUN",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 09 2026",
+    "productPageAsOf": "Dec 10 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029024/0000894189-26-029024.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/MJUN",
@@ -33,26 +33,26 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$32.16",
-    "value": 32.16,
-    "asOfDate": "Dec 09 2026"
+    "display": "$31.62",
+    "value": 31.62,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$32.13",
-    "value": 32.13,
-    "asOfDate": "Dec 09 2026",
+    "display": "$31.64",
+    "value": 31.64,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.08%",
-    "value": -0.08,
-    "asOfDate": "Dec 09 2026",
+    "display": "0.06%",
+    "value": 0.06,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$1.61 M",
-    "value": 1607956.73,
-    "asOfDate": "Dec 09 2026",
+    "display": "$1.58 M",
+    "value": 1581080.44,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {

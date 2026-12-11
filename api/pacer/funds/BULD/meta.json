@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/BULD",
     "officialProductPage": "https://www.paceretfs.com/products/BULD",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 09 2026",
+    "productPageAsOf": "Dec 10 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029027/0000894189-26-029027.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/BULD",
@@ -33,26 +33,26 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$29.00",
-    "value": 29,
-    "asOfDate": "Dec 09 2026"
+    "display": "$27.96",
+    "value": 27.96,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$28.99",
-    "value": 28.99,
-    "asOfDate": "Dec 09 2026",
+    "display": "$27.81",
+    "value": 27.81,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.03%",
-    "value": -0.03,
-    "asOfDate": "Dec 09 2026",
+    "display": "-0.53%",
+    "value": -0.53,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$7.54 M",
-    "value": 7540108.09,
-    "asOfDate": "Dec 09 2026",
+    "display": "$7.27 M",
+    "value": 7269809.64,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
@@ -61,8 +61,8 @@
     "medianBidAskSpread": 0.004722
   },
   "yields": {
-    "dividendYield": 0.63,
-    "dividendYieldText": "0.63%",
+    "dividendYield": 0.65,
+    "dividendYieldText": "0.65%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV; Pacer publishes no distribution yield)",
     "secYield": null,

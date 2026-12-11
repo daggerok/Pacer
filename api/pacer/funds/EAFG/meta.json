@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/EAFG",
     "officialProductPage": "https://www.paceretfs.com/products/EAFG",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 09 2026",
+    "productPageAsOf": "Dec 10 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029011/0000894189-26-029011.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/EAFG",
@@ -33,41 +33,41 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$24.94",
-    "value": 24.94,
-    "asOfDate": "Dec 09 2026"
+    "display": "$24.55",
+    "value": 24.55,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$25.01",
-    "value": 25.01,
-    "asOfDate": "Dec 09 2026",
+    "display": "$24.25",
+    "value": 24.25,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "0.30%",
-    "value": 0.3,
-    "asOfDate": "Dec 09 2026",
+    "display": "-1.21%",
+    "value": -1.21,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$1.87 M",
-    "value": 1870173.79,
-    "asOfDate": "Dec 09 2026",
+    "display": "$1.84 M",
+    "value": 1841128.35,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 75000,
-    "publishedTotalHoldings": 113,
+    "publishedTotalHoldings": 112,
     "medianBidAskSpread": 0.002819
   },
   "yields": {
-    "dividendYield": 0.47,
-    "dividendYieldText": "0.47%",
+    "dividendYield": 0.48,
+    "dividendYieldText": "0.48%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV; Pacer publishes no distribution yield)",
-    "secYield": 1.32,
-    "secYieldText": "1.32%",
-    "secYieldKind": "30 Day SEC Yield published on the official fund page as of Dec 09 2026"
+    "secYield": 1.34,
+    "secYieldText": "1.34%",
+    "secYieldKind": "30 Day SEC Yield published on the official fund page as of Dec 10 2026"
   },
   "returns": {
     "derivedFrom": "official Pacer ETFs NAV total returns as of the month end (product listing and fund page); null where Pacer publishes none",
@@ -201,7 +201,7 @@
     "asOf": "Jul 31 2026",
     "source": "SEC EDGAR Form N-PORT-P (accession 0000894189-26-029011, report period 2026-07-31)",
     "marketValueBasis": "SEC Form N-PORT-P reported value (valUSD)",
-    "publishedTotalHoldings": 113
+    "publishedTotalHoldings": 112
   },
   "history": {
     "pages": [

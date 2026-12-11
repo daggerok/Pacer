@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/structured-outcome-strategies/LADM",
     "officialProductPage": "https://www.paceretfs.com/products/structured-outcome-strategies/LADM",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 09 2026",
+    "productPageAsOf": "Dec 10 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029050/0000894189-26-029050.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/LADM",
@@ -33,26 +33,26 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$32.13",
-    "value": 32.13,
-    "asOfDate": "Dec 09 2026"
+    "display": "$31.63",
+    "value": 31.63,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$32.13",
-    "value": 32.13,
-    "asOfDate": "Dec 09 2026",
+    "display": "$31.63",
+    "value": 31.63,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
     "display": "0.00%",
     "value": 0,
-    "asOfDate": "Dec 09 2026",
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$2.41 M",
-    "value": 2409450.57,
-    "asOfDate": "Dec 09 2026",
+    "display": "$2.37 M",
+    "value": 2372607.28,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {

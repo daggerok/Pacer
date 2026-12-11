@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/HERD",
     "officialProductPage": "https://www.paceretfs.com/products/HERD",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 09 2026",
+    "productPageAsOf": "Dec 10 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029035/0000894189-26-029035.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/HERD",
@@ -33,26 +33,26 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$50.84",
-    "value": 50.84,
-    "asOfDate": "Dec 09 2026"
+    "display": "$49.59",
+    "value": 49.59,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$50.85",
-    "value": 50.85,
-    "asOfDate": "Dec 09 2026",
+    "display": "$49.60",
+    "value": 49.6,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
     "display": "0.03%",
     "value": 0.03,
-    "asOfDate": "Dec 09 2026",
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$104.22 M",
-    "value": 104215002.32,
-    "asOfDate": "Dec 09 2026",
+    "display": "$101.65 M",
+    "value": 101654811.89,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
@@ -61,8 +61,8 @@
     "medianBidAskSpread": 0.002477
   },
   "yields": {
-    "dividendYield": 9.24,
-    "dividendYieldText": "9.24%",
+    "dividendYield": 9.48,
+    "dividendYieldText": "9.48%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV; Pacer publishes no distribution yield)",
     "secYield": null,

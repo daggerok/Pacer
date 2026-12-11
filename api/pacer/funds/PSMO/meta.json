@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/structured-outcome-strategies/PSMO",
     "officialProductPage": "https://www.paceretfs.com/products/structured-outcome-strategies/PSMO",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 09 2026",
+    "productPageAsOf": "Dec 10 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029006/0000894189-26-029006.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/PSMO",
@@ -33,26 +33,26 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$32.78",
-    "value": 32.78,
-    "asOfDate": "Dec 09 2026"
+    "display": "$32.19",
+    "value": 32.19,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$32.73",
-    "value": 32.73,
-    "asOfDate": "Dec 09 2026",
+    "display": "$32.20",
+    "value": 32.2,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.14%",
-    "value": -0.14,
-    "asOfDate": "Dec 09 2026",
+    "display": "0.02%",
+    "value": 0.02,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$118.81 M",
-    "value": 118813144.57,
-    "asOfDate": "Dec 09 2026",
+    "display": "$116.70 M",
+    "value": 116700473.03,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
