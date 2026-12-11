@@ -2,7 +2,7 @@
   "ticker": "PBSC",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 120,
+  "totalRows": 121,
   "headers": [
     "Date",
     "Close",
@@ -729,6 +729,12 @@
       "Close": "24.600000381469727",
       "Adj Close": "24.6",
       "Volume": "12800"
+    },
+    {
+      "Date": "Dec 11 2026",
+      "Close": "24.58989906311035",
+      "Adj Close": "24.59",
+      "Volume": "3744"
     }
   ]
 }

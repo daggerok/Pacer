@@ -58,7 +58,7 @@
   "fundFacts": {
     "sharesOutstanding": 50000,
     "publishedTotalHoldings": 6,
-    "medianBidAskSpread": 0.00271
+    "medianBidAskSpread": 0.002727
   },
   "yields": {
     "dividendYield": null,

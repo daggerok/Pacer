@@ -58,7 +58,7 @@
   "fundFacts": {
     "sharesOutstanding": 150000,
     "publishedTotalHoldings": 3,
-    "medianBidAskSpread": 0.006382
+    "medianBidAskSpread": 0.006159
   },
   "yields": {
     "dividendYield": 16.26,
@@ -173,8 +173,8 @@
     ],
     "pageSize": 250,
     "totalRows": 3,
-    "asOfDate": "2026-12-10",
-    "asOf": "Dec 10 2026",
+    "asOfDate": "2026-12-11",
+    "asOf": "Dec 11 2026",
     "source": "paceretfs.com fund page Top 10 Holdings (partial: 3 positions only; the full Daily Holdings file is a protected download and no SEC N-PORT-P filing was available; read via the rendering proxy)",
     "marketValueBasis": "derived: weight x Total Net Assets (the fund page publishes weights, not values)",
     "publishedTotalHoldings": 3

@@ -2,7 +2,7 @@
   "ticker": "USAI",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2260,
+  "totalRows": 2261,
   "headers": [
     "Date",
     "Close",
@@ -1569,6 +1569,12 @@
       "Close": "45.5099983215332",
       "Adj Close": "45.51",
       "Volume": "9000"
+    },
+    {
+      "Date": "Dec 11 2026",
+      "Close": "43.97010040283203",
+      "Adj Close": "43.97",
+      "Volume": "4162"
     }
   ]
 }

@@ -58,7 +58,7 @@
   "fundFacts": {
     "sharesOutstanding": 400000,
     "publishedTotalHoldings": 45,
-    "medianBidAskSpread": 0.00191
+    "medianBidAskSpread": 0.001935
   },
   "yields": {
     "dividendYield": 4.3,
@@ -311,8 +311,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2261,
-    "asOf": "Dec 10 2026",
+    "totalRows": 2262,
+    "asOf": "Dec 11 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
