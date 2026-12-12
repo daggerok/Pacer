@@ -2,7 +2,7 @@
   "ticker": "MFEB",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 155,
+  "totalRows": 156,
   "headers": [
     "Date",
     "Close",
@@ -938,6 +938,12 @@
       "Date": "Dec 10 2026",
       "Close": "32.150001525878906",
       "Adj Close": "32.15",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 11 2026",
+      "Close": "32.209999084472656",
+      "Adj Close": "32.21",
       "Volume": "100"
     }
   ]
