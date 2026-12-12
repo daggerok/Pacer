@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/ACBH",
     "officialProductPage": "https://www.paceretfs.com/products/ACBH",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 10 2026",
+    "productPageAsOf": "Dec 11 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.paceretfs.com/products/ACBH",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/ACBH",
@@ -33,41 +33,41 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$21.66",
-    "value": 21.66,
-    "asOfDate": "Dec 10 2026"
-  },
-  "marketPrice": {
     "display": "$21.72",
     "value": 21.72,
-    "asOfDate": "Dec 10 2026",
+    "asOfDate": "Dec 11 2026"
+  },
+  "marketPrice": {
+    "display": "$21.75",
+    "value": 21.75,
+    "asOfDate": "Dec 11 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "0.30%",
-    "value": 0.3,
-    "asOfDate": "Dec 10 2026",
+    "display": "0.14%",
+    "value": 0.14,
+    "asOfDate": "Dec 11 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$3.25 M",
-    "value": 3248655.23,
-    "asOfDate": "Dec 10 2026",
+    "display": "$3.26 M",
+    "value": 3257642.95,
+    "asOfDate": "Dec 11 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 150000,
     "publishedTotalHoldings": 3,
-    "medianBidAskSpread": 0.006159
+    "medianBidAskSpread": 0.005932
   },
   "yields": {
-    "dividendYield": 16.26,
-    "dividendYieldText": "16.26%",
+    "dividendYield": 16.22,
+    "dividendYieldText": "16.22%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV; Pacer publishes no distribution yield)",
-    "secYield": 1.87,
-    "secYieldText": "1.87%",
-    "secYieldKind": "30 Day SEC Yield published on the official fund page as of Dec 10 2026"
+    "secYield": 1.85,
+    "secYieldText": "1.85%",
+    "secYieldKind": "30 Day SEC Yield published on the official fund page as of Dec 11 2026"
   },
   "returns": {
     "derivedFrom": "official Pacer ETFs NAV total returns as of the month end (product listing and fund page); null where Pacer publishes none",
@@ -173,8 +173,8 @@
     ],
     "pageSize": 250,
     "totalRows": 3,
-    "asOfDate": "2026-12-11",
-    "asOf": "Dec 11 2026",
+    "asOfDate": "2026-12-14",
+    "asOf": "Dec 14 2026",
     "source": "paceretfs.com fund page Top 10 Holdings (partial: 3 positions only; the full Daily Holdings file is a protected download and no SEC N-PORT-P filing was available; read via the rendering proxy)",
     "marketValueBasis": "derived: weight x Total Net Assets (the fund page publishes weights, not values)",
     "publishedTotalHoldings": 3

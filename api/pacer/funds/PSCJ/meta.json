@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/structured-outcome-strategies/PSCJ",
     "officialProductPage": "https://www.paceretfs.com/products/structured-outcome-strategies/PSCJ",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 10 2026",
+    "productPageAsOf": "Dec 11 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029030/0000894189-26-029030.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/PSCJ",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$30.76",
-    "value": 30.76,
-    "asOfDate": "Dec 10 2026"
+    "display": "$30.85",
+    "value": 30.85,
+    "asOfDate": "Dec 11 2026"
   },
   "marketPrice": {
-    "display": "$30.77",
-    "value": 30.77,
-    "asOfDate": "Dec 10 2026",
+    "display": "$30.81",
+    "value": 30.81,
+    "asOfDate": "Dec 11 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "0.03%",
-    "value": 0.03,
-    "asOfDate": "Dec 10 2026",
+    "display": "-0.12%",
+    "value": -0.12,
+    "asOfDate": "Dec 11 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$39.99 M",
-    "value": 39985802.2,
-    "asOfDate": "Dec 10 2026",
+    "display": "$40.10 M",
+    "value": 40100846.19,
+    "asOfDate": "Dec 11 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 1300000,
     "publishedTotalHoldings": 6,
-    "medianBidAskSpread": 0.001907
+    "medianBidAskSpread": 0.001913
   },
   "yields": {
     "dividendYield": null,

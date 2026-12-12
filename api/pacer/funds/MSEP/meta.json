@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/structured-outcome-strategies/MSEP",
     "officialProductPage": "https://www.paceretfs.com/products/structured-outcome-strategies/MSEP",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 10 2026",
+    "productPageAsOf": "Dec 11 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029015/0000894189-26-029015.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/MSEP",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$31.49",
-    "value": 31.49,
-    "asOfDate": "Dec 10 2026"
+    "display": "$31.60",
+    "value": 31.6,
+    "asOfDate": "Dec 11 2026"
   },
   "marketPrice": {
-    "display": "$31.51",
-    "value": 31.51,
-    "asOfDate": "Dec 10 2026",
+    "display": "$31.57",
+    "value": 31.57,
+    "asOfDate": "Dec 11 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "0.08%",
-    "value": 0.08,
-    "asOfDate": "Dec 10 2026",
+    "display": "-0.10%",
+    "value": -0.1,
+    "asOfDate": "Dec 11 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$2.36 M",
-    "value": 2361568.52,
-    "asOfDate": "Dec 10 2026",
+    "display": "$2.37 M",
+    "value": 2370086.27,
+    "asOfDate": "Dec 11 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 75000,
     "publishedTotalHoldings": 6,
-    "medianBidAskSpread": 0.002486
+    "medianBidAskSpread": 0.002502
   },
   "yields": {
     "dividendYield": null,

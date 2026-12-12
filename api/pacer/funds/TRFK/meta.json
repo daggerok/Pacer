@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/TRFK",
     "officialProductPage": "https://www.paceretfs.com/products/TRFK",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 10 2026",
+    "productPageAsOf": "Dec 11 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029019/0000894189-26-029019.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/TRFK",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$72.79",
-    "value": 72.79,
-    "asOfDate": "Dec 10 2026"
+    "display": "$73.84",
+    "value": 73.84,
+    "asOfDate": "Dec 11 2026"
   },
   "marketPrice": {
-    "display": "$72.64",
-    "value": 72.64,
-    "asOfDate": "Dec 10 2026",
+    "display": "$74.11",
+    "value": 74.11,
+    "asOfDate": "Dec 11 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.20%",
-    "value": -0.2,
-    "asOfDate": "Dec 10 2026",
+    "display": "0.37%",
+    "value": 0.37,
+    "asOfDate": "Dec 11 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$943.33 M",
-    "value": 943329300.01,
-    "asOfDate": "Dec 10 2026",
+    "display": "$959.91 M",
+    "value": 959906551.29,
+    "asOfDate": "Dec 11 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
-    "sharesOutstanding": 12960000,
+    "sharesOutstanding": 13000000,
     "publishedTotalHoldings": 100,
-    "medianBidAskSpread": 0.001979
+    "medianBidAskSpread": 0.001983
   },
   "yields": {
     "dividendYield": 0.09,

@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/PIEL",
     "officialProductPage": "https://www.paceretfs.com/products/PIEL",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 10 2026",
+    "productPageAsOf": "Dec 11 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029032/0000894189-26-029032.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/PIEL",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$26.97",
-    "value": 26.97,
-    "asOfDate": "Dec 10 2026"
+    "display": "$26.84",
+    "value": 26.84,
+    "asOfDate": "Dec 11 2026"
   },
   "marketPrice": {
-    "display": "$26.86",
-    "value": 26.86,
-    "asOfDate": "Dec 10 2026",
+    "display": "$27.12",
+    "value": 27.12,
+    "asOfDate": "Dec 11 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.39%",
-    "value": -0.39,
-    "asOfDate": "Dec 10 2026",
+    "display": "1.06%",
+    "value": 1.06,
+    "asOfDate": "Dec 11 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$1.08 M",
-    "value": 1078623.83,
-    "asOfDate": "Dec 10 2026",
+    "display": "$1.07 M",
+    "value": 1073474.99,
+    "asOfDate": "Dec 11 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 40000,
     "publishedTotalHoldings": 105,
-    "medianBidAskSpread": 0.002106
+    "medianBidAskSpread": 0.002095
   },
   "yields": {
     "dividendYield": null,
