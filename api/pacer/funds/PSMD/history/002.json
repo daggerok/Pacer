@@ -2,7 +2,7 @@
   "ticker": "PSMD",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1499,
+  "totalRows": 1500,
   "headers": [
     "Date",
     "Close",
@@ -3003,6 +3003,12 @@
       "Close": "33.652000427246094",
       "Adj Close": "33.65",
       "Volume": "5900"
+    },
+    {
+      "Date": "Dec 14 2026",
+      "Close": "33.37080001831055",
+      "Adj Close": "33.37",
+      "Volume": "45306"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "ECOW",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1913,
+  "totalRows": 1914,
   "headers": [
     "Date",
     "Close",
@@ -5487,6 +5487,12 @@
       "Close": "24.950000762939453",
       "Adj Close": "24.95",
       "Volume": "80300"
+    },
+    {
+      "Date": "Dec 14 2026",
+      "Close": "24.79490089416504",
+      "Adj Close": "24.79",
+      "Volume": "12106"
     }
   ]
 }

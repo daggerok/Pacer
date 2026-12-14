@@ -2,7 +2,7 @@
   "ticker": "HERD",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1912,
+  "totalRows": 1913,
   "headers": [
     "Date",
     "Close",
@@ -5481,6 +5481,12 @@
       "Close": "49.4630012512207",
       "Adj Close": "49.46",
       "Volume": "8300"
+    },
+    {
+      "Date": "Dec 14 2026",
+      "Close": "49.0791015625",
+      "Adj Close": "49.08",
+      "Volume": "5929"
     }
   ]
 }
