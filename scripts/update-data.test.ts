@@ -879,7 +879,8 @@ function withFeed(body: (feed: Feed) => void): void {
           env: { NODE_ENV: 'test', PATH: process.env.PATH ?? '', TZ: 'UTC', MOCK_CALLS: join(root, 'calls.txt'), REQUEST_SLEEP: '0', MAX_RETRIES: '1', CONCURRENCY: '1', EDGAR_FALLBACK: 'false', ...env },
           encoding: 'utf8',
         });
-        return { status: result.status, out: result.stdout + result.stderr };
+        // the updater runs as the main script here, so each line starts with the repo column (etf-std output block): drop it
+        return { status: result.status, out: (result.stdout + result.stderr).replace(/^\[[^ \]\n][^\]\n]*\] ?/gm, '') };
       },
       read: (relative) => readFileSync(join(api, relative), 'utf8'),
       write: (relative, text) => writeFileSync(join(api, relative), text),
@@ -961,20 +962,20 @@ describe('pipeline', () => {
     withFeed((feed) => {
       const first = feed.run().out;
       expect(first).toContain('TICKERS=all');
-      expect(first).toMatch(/^\[ done {5}\] 3 funds: 3 updated, 0 unchanged, 0 kept, 0 skipped, 0 failed in \d+\.\ds$/m);
-      expect(first).toMatch(/^\[ done {5}\] counts: 3 funds \/ [\d,]+ holdings rows \/ [\d,]+ history rows$/m);
-      expect(feed.run().out).toMatch(/^\[ done {5}\] 3 funds: 0 updated, 3 unchanged, 0 kept, 0 skipped, 0 failed in /m);
+      expect(first).toMatch(/^\[ done {6}\] 3 funds: 3 updated, 0 unchanged, 0 kept, 0 skipped, 0 failed in \d+\.\ds$/m);
+      expect(first).toMatch(/^\[ done {6}\] counts: 3 funds \/ [\d,]+ holdings rows \/ [\d,]+ history rows$/m);
+      expect(feed.run().out).toMatch(/^\[ done {6}\] 3 funds: 0 updated, 3 unchanged, 0 kept, 0 skipped, 0 failed in /m);
       const failed = feed.run({ MOCK_FAIL: 'catalog,COWZ:page', VERBOSE: 'true' }).out;
-      expect(failed).toMatch(/^\[ catalog {2}\] product listing: 500\b.*; 500\b.* — keeping the published feed$/m);
-      expect(failed).toMatch(/^\[ product {2}\] COWZ: 500\b/m);
+      expect(failed).toMatch(/^\[ catalog {3}\] product listing: 500\b.*; 500\b.* — keeping the published feed$/m);
+      expect(failed).toMatch(/^\[ product {3}\] COWZ: 500\b/m);
       expect(failed).not.toMatch(/\] +\[ (catalog|product) /);
     });
   }, 60_000);
 
   test('withoutLabel strips the label a request already put on its error message', () => {
-    expect(withoutLabel('[ catalog  ] product listing: 403 Forbidden', '[ catalog  ] product listing')).toBe('403 Forbidden');
-    expect(withoutLabel('[ catalog  ] product listing: 403 Forbidden')).toBe('product listing: 403 Forbidden');
-    expect(withoutLabel('proxy response did not contain the expected content', '[ product  ] AAAP (proxy)')).toBe('proxy response did not contain the expected content');
+    expect(withoutLabel('[ catalog   ] product listing: 403 Forbidden', '[ catalog   ] product listing')).toBe('403 Forbidden');
+    expect(withoutLabel('[ catalog   ] product listing: 403 Forbidden')).toBe('product listing: 403 Forbidden');
+    expect(withoutLabel('proxy response did not contain the expected content', '[ product   ] AAAP (proxy)')).toBe('proxy response did not contain the expected content');
   });
 
   test('filtered, bounded and catalog-less runs never shrink the feed; a fund with files but no row is listed again', () => {
@@ -1095,7 +1096,7 @@ describe('pipeline 2', () => {
         // the guard would reject COWZ's newer N-PORT-P schedule (no pctVal: no weight at all)
         const closed = feed.run({ TICKERS: 'COWZ', EDGAR_FALLBACK: 'true', MOCK_NPORT: 'nopct', MOCK_NPORT_PERIOD: '2026-07-31' });
         expect(closed.status).toBe(0);
-        expect(closed.out).toContain('[ closed   ] COWZ');
+        expect(closed.out).toContain('[ closed    ] COWZ');
         expect(closed.out).not.toContain('holdings guard');
         expect(closed.out).not.toMatch(/[1-9]\d* failed/);
         expect(feed.calls().slice(seen).filter((url) => /cowz/i.test(url))).toEqual([]);
@@ -1367,7 +1368,7 @@ describe('pipeline 5', () => {
       expect(feed.read('funds/COWZ/meta.json')).not.toBe(meta);
       const lastDay = Math.floor(Date.now() / 1000 / 86_400) * 86_400 - 86_400; // the last of the 400 published bars
       expect(feed.calls().some((url) => url.includes('/v8/finance/chart/COWZ?') && url.includes(`period1=${lastDay - 10 * 86_400}&`))).toBe(true);
-      const lines = lone.out.split('\n').filter((line) => line.startsWith('[ chart    ] COWZ:'));
+      const lines = lone.out.split('\n').filter((line) => line.startsWith('[ chart     ] COWZ:'));
       expect(lines).toHaveLength(1);
       expect(lines[0]).toContain('kept the published history');
     });
