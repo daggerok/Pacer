@@ -4,7 +4,7 @@ import { afterEach, beforeEach, describe, expect, test } from 'bun:test';
 import { spawnSync } from 'node:child_process';
 import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { basename, join } from 'node:path';
 import {
   ADJ_CLOSE_NOISE,
   CLOSED_FUNDS,
@@ -879,12 +879,13 @@ function withFeed(body: (feed: Feed) => void): void {
     };
     body({
       run: (env = {}) => {
+        const repoColumn = `${basename(root).padEnd(14)}  `;
         const result = spawnSync(process.execPath, ['--preload', join(root, 'preload.ts'), join(root, 'scripts/update-data.ts')], {
           env: { NODE_ENV: 'test', PATH: process.env.PATH ?? '', TZ: 'UTC', MOCK_CALLS: join(root, 'calls.txt'), REQUEST_SLEEP: '0', MAX_RETRIES: '1', CONCURRENCY: '1', EDGAR_FALLBACK: 'false', ...env },
           encoding: 'utf8',
         });
         // the updater runs as the main script here, so each line starts with the repo column (etf-std output block): drop it
-        return { status: result.status, out: (result.stdout + result.stderr).replace(/^\[[^ \]\n][^\]\n]*\] ?/gm, '') };
+        return { status: result.status, out: (result.stdout + result.stderr).replace(/^.*$/gm, (line) => (line.startsWith(repoColumn) ? line.slice(repoColumn.length) : line)) };
       },
       read: (relative) => readFileSync(join(api, relative), 'utf8'),
       write: (relative, text) => writeFileSync(join(api, relative), text),
@@ -966,13 +967,13 @@ describe('pipeline', () => {
     withFeed((feed) => {
       const first = feed.run().out;
       expect(first).toContain('TICKERS=all');
-      expect(first).toMatch(/^\[ {11}\] {8}done {6}3 funds: 3 updated, 0 unchanged, 0 kept, 0 skipped, 0 failed in \d+\.\ds$/m);
-      expect(first).toMatch(/^\[ {11}\] {8}done {6}counts: 3 funds \/ [\d,]+ holdings rows \/ [\d,]+ history rows$/m);
-      expect(feed.run().out).toMatch(/^\[ {11}\] {8}done {6}3 funds: 0 updated, 3 unchanged, 0 kept, 0 skipped, 0 failed in /m);
+      expect(first).toMatch(/^ {18}done {6}3 funds: 3 updated, 0 unchanged, 0 kept, 0 skipped, 0 failed in \d+\.\ds$/m);
+      expect(first).toMatch(/^ {18}done {6}counts: 3 funds \/ [\d,]+ holdings rows \/ [\d,]+ history rows$/m);
+      expect(feed.run().out).toMatch(/^ {18}done {6}3 funds: 0 updated, 3 unchanged, 0 kept, 0 skipped, 0 failed in /m);
       const failed = feed.run({ MOCK_FAIL: 'catalog,COWZ:page', VERBOSE: 'true' }).out;
-      expect(failed).toMatch(/^\[ {11}\] {8}catalog {3}product listing: 500\b.*; 500\b.* — keeping the published feed$/m);
-      expect(failed).toMatch(/^\[ {11}\] {8}product {3}COWZ: 500\b/m);
-      expect(failed).not.toMatch(/\] +\[ (catalog|product) /);
+      expect(failed).toMatch(/^ {18}catalog {3}product listing: 500\b.*; 500\b.* — keeping the published feed$/m);
+      expect(failed).toMatch(/^ {18}product {3}COWZ: 500\b/m);
+      expect(failed).not.toMatch(/\[ (catalog|product) /);
     });
   }, 60_000);
 
@@ -1100,7 +1101,7 @@ describe('pipeline 2', () => {
         // the guard would reject COWZ's newer N-PORT-P schedule (no pctVal: no weight at all)
         const closed = feed.run({ TICKERS: 'COWZ', EDGAR_FALLBACK: 'true', MOCK_NPORT: 'nopct', MOCK_NPORT_PERIOD: '2026-07-31' });
         expect(closed.status).toBe(0);
-        expect(closed.out).toMatch(/^\[ {11}\] {8}closed {4}COWZ/m);
+        expect(closed.out).toMatch(/^ {18}closed {4}COWZ/m);
         expect(closed.out).not.toContain('holdings guard');
         expect(closed.out).not.toMatch(/[1-9]\d* failed/);
         expect(feed.calls().slice(seen).filter((url) => /cowz/i.test(url))).toEqual([]);
@@ -1177,7 +1178,7 @@ describe('pipeline 3', () => {
         const result = feed.run(env);
         expect(result.status).toBe(0);
         expect(texts(feed.snapshot())).toEqual(texts(published));
-        expect(result.out.match(/^\[ {11}\] {8}kept {6}/gm)?.length).toBe(3); // one notice per fund
+        expect(result.out.match(/^ {18}kept {6}/gm)?.length).toBe(3); // one notice per fund
       }
       const partial = feed.run({ MOCK_PAGE: 'perf', MOCK_FAIL: 'catalog' }).out;
       expect(partial).toMatch(/COWZ: .*kept the published month-end returns, recent performance \(market price\), recent performance \(NAV\), quarter-end performance, distributions/);
@@ -1337,7 +1338,7 @@ describe('pipeline 4', () => {
       index.funds = index.funds.filter((fund) => fund.ticker === 'COWZ').concat(placeholderRow({ ticker: 'QFHD', name: 'QFHD', category: 'ETF', fundPage: '', cusip: '', isin: '', exchange: '', ter: null }));
       feed.write('index.json', JSON.stringify(index));
       const summary = feed.path('summary.md');
-      const lines = (out: string) => out.split('\n').map((line) => line.replace(/^\[ {11}\] +/, '')).filter((line) => line.startsWith('NEW FUNDS'));
+      const lines = (out: string) => out.split('\n').map((line) => line.replace(/^ +/, '')).filter((line) => line.startsWith('NEW FUNDS'));
       expect(lines(feed.run({ MOCK_FAIL: 'PSFF:chart', GITHUB_STEP_SUMMARY: summary }).out)).toEqual(['NEW FUNDS: QFHD', 'NEW FUNDS (not published yet): PSFF']);
       expect(readFileSync(summary, 'utf8')).toContain('### NEW FUNDS\n\nNEW FUNDS: QFHD\nNEW FUNDS (not published yet): PSFF\n');
       expect(lines(feed.run({ MOCK_FAIL: 'PSFF:chart' }).out)).toEqual([]);
@@ -1372,7 +1373,7 @@ describe('pipeline 5', () => {
       expect(feed.read('funds/COWZ/meta.json')).not.toBe(meta);
       const lastDay = Math.floor(Date.now() / 1000 / 86_400) * 86_400 - 86_400; // the last of the 400 published bars
       expect(feed.calls().some((url) => url.includes('/v8/finance/chart/COWZ?') && url.includes(`period1=${lastDay - 10 * 86_400}&`))).toBe(true);
-      const lines = lone.out.split('\n').filter((line) => /^\[ {11}\] {8}chart {5}COWZ:/.test(line));
+      const lines = lone.out.split('\n').filter((line) => /^ {18}chart {5}COWZ:/.test(line));
       expect(lines).toHaveLength(1);
       expect(lines[0]).toContain('kept the published history');
     });
