@@ -2,7 +2,7 @@
   "ticker": "PEVC",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 469,
+  "totalRows": 468,
   "headers": [
     "Date",
     "Close",
@@ -2817,12 +2817,6 @@
       "Close": "26.493000030517578",
       "Adj Close": "26.49",
       "Volume": "100"
-    },
-    {
-      "Date": "Dec 15 2026",
-      "Close": "26.492599487304688",
-      "Adj Close": "26.49",
-      "Volume": "12"
     }
   ]
 }
