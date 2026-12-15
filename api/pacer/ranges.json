@@ -1,12 +1,12 @@
 {
 "schemaVersion": 1,
-"generatedAt": "2026-12-15T06:16:26Z",
+"generatedAt": "2026-12-15T07:02:09Z",
 "basis": "Close",
 "source": "Yahoo Finance public chart API (split-adjusted daily close)",
 "windows": ["1W","1M","1Q","6M","1Y","2Y","3Y","5Y","10Y"],
 "counts": {"symbols":74},
 "ranges": {
-"AAAP": {"asOf":"2026-12-14","close":25.285,"since":"2026-06-23","low":[25.26,25.22,25.21,null,null,null,null,null,null],"high":[25.285,25.35,25.48,null,null,null,null,null,null]},
+"AAAP": {"asOf":"2026-12-14","close":25.29,"since":"2026-06-23","low":[25.26,25.22,25.21,null,null,null,null,null,null],"high":[25.29,25.35,25.48,null,null,null,null,null,null]},
 "ACBE": {"asOf":"2026-12-14","close":22.43,"since":"2026-10-19","low":[22.43,22.33,null,null,null,null,null,null,null],"high":[23.14,23.7,null,null,null,null,null,null,null]},
 "ACBH": {"asOf":"2026-12-14","close":21.47,"since":"2026-10-14","low":[21.47,21.47,null,null,null,null,null,null,null],"high":[22.47,23.26,null,null,null,null,null,null,null]},
 "ALTL": {"asOf":"2026-12-14","close":37.16,"since":"2020-06-25","low":[37.16,37.16,37.16,37.16,37.16,31.72,31.72,31.16,null],"high":[38.74,39.12,45.597,51.631,51.631,51.631,51.631,51.631,null]},
