@@ -78,6 +78,7 @@ import {
   toTextLines,
   topHoldingRows,
   withoutLabel,
+  cliFlags, CLI_FLAGS_HELP,
 } from './update-data';
 
 // ---------------------------------------------------------------------------
@@ -353,7 +354,9 @@ describe('controls', () => {
     expect(() => parseAumRange('42')).toThrow(/colon is required/);
     expect(parseRanges({ PERFORMANCE_YTD: ':', PERFORMANCE_1Y: ':', TOTAL_RETURN_1Y: ':' }, 'PERFORMANCE')).toEqual({});
   });
+});
 
+describe('controls 2', () => {
   test('config file: keys equal CONTROL_NAMES, defaults, SEC contact fallback, env overrides the file', async () => {
     expect(Object.keys(file()).sort()).toEqual([...CONTROL_NAMES].sort());
     for (const value of Object.values(file())) expect(typeof value).toBe('string');
@@ -406,6 +409,7 @@ describe('controls', () => {
     expect(await (await globalThis.fetch('https://example.invalid/')).text()).toBe('ok');
     expect(restarts).toBe(2);
   });
+  test('cli flags set their env vars', () => { expect(cliFlags(['-l', '3', '-p', '2']).env).toEqual({ MAX_FETCHES: '3', CONCURRENCY: '2' }); expect(CLI_FLAGS_HELP).toContain('--limit'); expect(CLI_FLAGS_HELP).toContain('for tests'); });
 });
 
 describe('parsing', () => {
