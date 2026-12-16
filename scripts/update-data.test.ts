@@ -879,7 +879,7 @@ function withFeed(body: (feed: Feed) => void): void {
     };
     body({
       run: (env = {}) => {
-        const repoColumn = `${basename(root).padEnd(14)}  `;
+        const repoColumn = `${basename(root).padEnd(14)} `;
         const result = spawnSync(process.execPath, ['--preload', join(root, 'preload.ts'), join(root, 'scripts/update-data.ts')], {
           env: { NODE_ENV: 'test', PATH: process.env.PATH ?? '', TZ: 'UTC', MOCK_CALLS: join(root, 'calls.txt'), REQUEST_SLEEP: '0', MAX_RETRIES: '1', CONCURRENCY: '1', EDGAR_FALLBACK: 'false', ...env },
           encoding: 'utf8',
