@@ -2,7 +2,7 @@
   "ticker": "FLRT",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 2973,
+  "totalRows": 2975,
   "headers": [
     "Date",
     "Close",

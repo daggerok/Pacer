@@ -2,7 +2,7 @@
   "ticker": "PSMO",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1305,
+  "totalRows": 1306,
   "headers": [
     "Date",
     "Close",
@@ -1839,6 +1839,12 @@
       "Close": "32.060001373291016",
       "Adj Close": "32.06",
       "Volume": "500"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "31.850000381469727",
+      "Adj Close": "31.85",
+      "Volume": "400"
     }
   ]
 }

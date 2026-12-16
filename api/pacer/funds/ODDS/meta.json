@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/ODDS",
     "officialProductPage": "https://www.paceretfs.com/products/ODDS",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 14 2026",
+    "productPageAsOf": "Dec 15 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926028991/0000894189-26-028991.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/ODDS",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$23.25",
-    "value": 23.25,
-    "asOfDate": "Dec 14 2026"
-  },
-  "marketPrice": {
     "display": "$23.19",
     "value": 23.19,
-    "asOfDate": "Dec 14 2026",
+    "asOfDate": "Dec 15 2026"
+  },
+  "marketPrice": {
+    "display": "$23.09",
+    "value": 23.09,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.24%",
-    "value": -0.24,
-    "asOfDate": "Dec 14 2026",
+    "display": "-0.41%",
+    "value": -0.41,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
     "display": "$3.25 M",
-    "value": 3254408.86,
-    "asOfDate": "Dec 14 2026",
+    "value": 3246301.96,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 140000,
     "publishedTotalHoldings": 47,
-    "medianBidAskSpread": 0.003116
+    "medianBidAskSpread": 0.003112
   },
   "yields": {
     "dividendYield": 0.39,
@@ -233,8 +233,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1174,
-    "asOf": "Dec 14 2026",
+    "totalRows": 1175,
+    "asOf": "Dec 15 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
