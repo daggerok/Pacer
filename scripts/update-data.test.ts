@@ -879,7 +879,7 @@ function withFeed(body: (feed: Feed) => void): void {
     };
     body({
       run: (env = {}) => {
-        const repoColumn = `${basename(root).padEnd(14)}  `;
+        const repoColumn = `${basename(root).padEnd(14)} `;
         const result = spawnSync(process.execPath, ['--preload', join(root, 'preload.ts'), join(root, 'scripts/update-data.ts')], {
           env: { NODE_ENV: 'test', PATH: process.env.PATH ?? '', TZ: 'UTC', MOCK_CALLS: join(root, 'calls.txt'), REQUEST_SLEEP: '0', MAX_RETRIES: '1', CONCURRENCY: '1', EDGAR_FALLBACK: 'false', ...env },
           encoding: 'utf8',
@@ -967,12 +967,12 @@ describe('pipeline', () => {
     withFeed((feed) => {
       const first = feed.run().out;
       expect(first).toContain('TICKERS=all');
-      expect(first).toMatch(/^ {18}done {6}3 funds: 3 updated, 0 unchanged, 0 kept, 0 skipped, 0 failed in \d+\.\ds$/m);
-      expect(first).toMatch(/^ {18}done {6}counts: 3 funds \/ [\d,]+ holdings rows \/ [\d,]+ history rows$/m);
-      expect(feed.run().out).toMatch(/^ {18}done {6}3 funds: 0 updated, 3 unchanged, 0 kept, 0 skipped, 0 failed in /m);
+      expect(first).toMatch(/^ {17}done {6}3 funds: 3 updated, 0 unchanged, 0 kept, 0 skipped, 0 failed in \d+\.\ds$/m);
+      expect(first).toMatch(/^ {17}done {6}counts: 3 funds \/ [\d,]+ holdings rows \/ [\d,]+ history rows$/m);
+      expect(feed.run().out).toMatch(/^ {17}done {6}3 funds: 0 updated, 3 unchanged, 0 kept, 0 skipped, 0 failed in /m);
       const failed = feed.run({ MOCK_FAIL: 'catalog,COWZ:page', VERBOSE: 'true' }).out;
-      expect(failed).toMatch(/^ {18}catalog {3}product listing: 500\b.*; 500\b.* — keeping the published feed$/m);
-      expect(failed).toMatch(/^ {18}product {3}COWZ: 500\b/m);
+      expect(failed).toMatch(/^ {17}catalog {3}product listing: 500\b.*; 500\b.* — keeping the published feed$/m);
+      expect(failed).toMatch(/^ {17}product {3}COWZ: 500\b/m);
       expect(failed).not.toMatch(/\[ (catalog|product) /);
     });
   }, 60_000);
@@ -1101,7 +1101,7 @@ describe('pipeline 2', () => {
         // the guard would reject COWZ's newer N-PORT-P schedule (no pctVal: no weight at all)
         const closed = feed.run({ TICKERS: 'COWZ', EDGAR_FALLBACK: 'true', MOCK_NPORT: 'nopct', MOCK_NPORT_PERIOD: '2026-07-31' });
         expect(closed.status).toBe(0);
-        expect(closed.out).toMatch(/^ {18}closed {4}COWZ/m);
+        expect(closed.out).toMatch(/^ {17}closed {4}COWZ/m);
         expect(closed.out).not.toContain('holdings guard');
         expect(closed.out).not.toMatch(/[1-9]\d* failed/);
         expect(feed.calls().slice(seen).filter((url) => /cowz/i.test(url))).toEqual([]);
@@ -1178,7 +1178,7 @@ describe('pipeline 3', () => {
         const result = feed.run(env);
         expect(result.status).toBe(0);
         expect(texts(feed.snapshot())).toEqual(texts(published));
-        expect(result.out.match(/^ {18}kept {6}/gm)?.length).toBe(3); // one notice per fund
+        expect(result.out.match(/^ {17}kept {6}/gm)?.length).toBe(3); // one notice per fund
       }
       const partial = feed.run({ MOCK_PAGE: 'perf', MOCK_FAIL: 'catalog' }).out;
       expect(partial).toMatch(/COWZ: .*kept the published month-end returns, recent performance \(market price\), recent performance \(NAV\), quarter-end performance, distributions/);
@@ -1373,7 +1373,7 @@ describe('pipeline 5', () => {
       expect(feed.read('funds/COWZ/meta.json')).not.toBe(meta);
       const lastDay = Math.floor(Date.now() / 1000 / 86_400) * 86_400 - 86_400; // the last of the 400 published bars
       expect(feed.calls().some((url) => url.includes('/v8/finance/chart/COWZ?') && url.includes(`period1=${lastDay - 10 * 86_400}&`))).toBe(true);
-      const lines = lone.out.split('\n').filter((line) => /^ {18}chart {5}COWZ:/.test(line));
+      const lines = lone.out.split('\n').filter((line) => /^ {17}chart {5}COWZ:/.test(line));
       expect(lines).toHaveLength(1);
       expect(lines[0]).toContain('kept the published history');
     });
