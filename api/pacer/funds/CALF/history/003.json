@@ -2,7 +2,7 @@
   "ticker": "CALF",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2387,
+  "totalRows": 2386,
   "headers": [
     "Date",
     "Close",
@@ -2325,12 +2325,6 @@
       "Close": "54.560001373291016",
       "Adj Close": "54.56",
       "Volume": "559400"
-    },
-    {
-      "Date": "Dec 15 2026",
-      "Close": "53.45000076293945",
-      "Adj Close": "53.45",
-      "Volume": "985255"
     }
   ]
 }

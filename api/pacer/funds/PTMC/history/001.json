@@ -2,7 +2,7 @@
   "ticker": "PTMC",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 2895,
+  "totalRows": 2894,
   "headers": [
     "Date",
     "Close",

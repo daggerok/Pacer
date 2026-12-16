@@ -2,7 +2,7 @@
   "ticker": "PTLC",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2895,
+  "totalRows": 2894,
   "headers": [
     "Date",
     "Close",
@@ -5373,12 +5373,6 @@
       "Close": "55.69499969482422",
       "Adj Close": "55.69",
       "Volume": "81100"
-    },
-    {
-      "Date": "Dec 15 2026",
-      "Close": "55.310001373291016",
-      "Adj Close": "55.31",
-      "Volume": "125694"
     }
   ]
 }

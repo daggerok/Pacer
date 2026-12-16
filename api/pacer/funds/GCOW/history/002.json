@@ -2,7 +2,7 @@
   "ticker": "GCOW",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 2720,
+  "totalRows": 2719,
   "headers": [
     "Date",
     "Close",

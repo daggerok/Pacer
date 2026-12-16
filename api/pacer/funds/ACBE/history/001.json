@@ -2,7 +2,7 @@
   "ticker": "ACBE",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 41,
+  "totalRows": 40,
   "headers": [
     "Date",
     "Close",
@@ -249,12 +249,6 @@
       "Close": "22.43000030517578",
       "Adj Close": "22.43",
       "Volume": "1300"
-    },
-    {
-      "Date": "Dec 15 2026",
-      "Close": "22.176799774169922",
-      "Adj Close": "22.18",
-      "Volume": "1966"
     }
   ]
 }
