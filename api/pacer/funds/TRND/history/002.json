@@ -2,7 +2,7 @@
   "ticker": "TRND",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1915,
+  "totalRows": 1916,
   "headers": [
     "Date",
     "Close",
@@ -5499,6 +5499,12 @@
       "Close": "34.27000045776367",
       "Adj Close": "34.27",
       "Volume": "20100"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "34.20600128173828",
+      "Adj Close": "34.21",
+      "Volume": "2000"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "INDQ",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 178,
+  "totalRows": 179,
   "headers": [
     "Date",
     "Close",
@@ -1077,6 +1077,12 @@
       "Close": "26.209999084472656",
       "Adj Close": "26.21",
       "Volume": "400"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "26.059999465942383",
+      "Adj Close": "26.06",
+      "Volume": "3100"
     }
   ]
 }

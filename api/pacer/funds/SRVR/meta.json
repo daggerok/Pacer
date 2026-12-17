@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/SRVR",
     "officialProductPage": "https://www.paceretfs.com/products/SRVR",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 15 2026",
+    "productPageAsOf": "Dec 16 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926028996/0000894189-26-028996.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/SRVR",
@@ -33,36 +33,36 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$27.10",
-    "value": 27.1,
-    "asOfDate": "Dec 15 2026"
+    "display": "$27.43",
+    "value": 27.43,
+    "asOfDate": "Dec 16 2026"
   },
   "marketPrice": {
-    "display": "$27.05",
-    "value": 27.05,
-    "asOfDate": "Dec 15 2026",
+    "display": "$27.46",
+    "value": 27.46,
+    "asOfDate": "Dec 16 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.20%",
-    "value": -0.2,
-    "asOfDate": "Dec 15 2026",
+    "display": "0.11%",
+    "value": 0.11,
+    "asOfDate": "Dec 16 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$229.02 M",
-    "value": 229021368.81,
-    "asOfDate": "Dec 15 2026",
+    "display": "$231.79 M",
+    "value": 231785669.31,
+    "asOfDate": "Dec 16 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 8450000,
     "publishedTotalHoldings": 75,
-    "medianBidAskSpread": 0.001849
+    "medianBidAskSpread": 0.001848
   },
   "yields": {
-    "dividendYield": 9.41,
-    "dividendYieldText": "9.41%",
+    "dividendYield": 9.3,
+    "dividendYieldText": "9.30%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV; Pacer publishes no distribution yield)",
     "secYield": null,
