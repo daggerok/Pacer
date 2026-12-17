@@ -2,7 +2,7 @@
   "ticker": "SCOW",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 328,
+  "totalRows": 329,
   "headers": [
     "Date",
     "Close",
@@ -1977,6 +1977,12 @@
       "Close": "21.743999481201172",
       "Adj Close": "21.74",
       "Volume": "100"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "21.95009994506836",
+      "Adj Close": "21.95",
+      "Volume": "1677"
     }
   ]
 }

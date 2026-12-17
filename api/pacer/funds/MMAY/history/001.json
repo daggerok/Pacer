@@ -2,7 +2,7 @@
   "ticker": "MMAY",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 158,
+  "totalRows": 160,
   "headers": [
     "Date",
     "Close",
@@ -957,6 +957,18 @@
       "Close": "31.780000686645508",
       "Adj Close": "31.78",
       "Volume": "100"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "31.950000762939453",
+      "Adj Close": "31.95",
+      "Volume": "400"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "32.380001068115234",
+      "Adj Close": "32.38",
+      "Volume": "106"
     }
   ]
 }
