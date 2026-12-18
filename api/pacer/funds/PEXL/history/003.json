@@ -2,7 +2,7 @@
   "ticker": "PEXL",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2052,
+  "totalRows": 2053,
   "headers": [
     "Date",
     "Close",
@@ -318,9 +318,15 @@
     },
     {
       "Date": "Dec 17 2026",
-      "Close": "68.55000305175781",
-      "Adj Close": "68.55",
-      "Volume": "7046"
+      "Close": "68.83000183105469",
+      "Adj Close": "68.83",
+      "Volume": "7500"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "68.831298828125",
+      "Adj Close": "68.83",
+      "Volume": "36"
     }
   ]
 }

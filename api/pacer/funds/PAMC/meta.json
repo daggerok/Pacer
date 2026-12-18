@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/PAMC",
     "officialProductPage": "https://www.paceretfs.com/products/PAMC",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 16 2026",
+    "productPageAsOf": "Dec 17 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029018/0000894189-26-029018.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/PAMC",
@@ -33,26 +33,26 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$45.95",
-    "value": 45.95,
-    "asOfDate": "Dec 16 2026"
+    "display": "$46.33",
+    "value": 46.33,
+    "asOfDate": "Dec 17 2026"
   },
   "marketPrice": {
-    "display": "$45.97",
-    "value": 45.97,
-    "asOfDate": "Dec 16 2026",
+    "display": "$46.29",
+    "value": 46.29,
+    "asOfDate": "Dec 17 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "0.05%",
-    "value": 0.05,
-    "asOfDate": "Dec 16 2026",
+    "display": "-0.09%",
+    "value": -0.09,
+    "asOfDate": "Dec 17 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$41.35 M",
-    "value": 41354646.13,
-    "asOfDate": "Dec 16 2026",
+    "display": "$41.70 M",
+    "value": 41696955.56,
+    "asOfDate": "Dec 17 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
@@ -61,8 +61,8 @@
     "medianBidAskSpread": null
   },
   "yields": {
-    "dividendYield": 1.37,
-    "dividendYieldText": "1.37%",
+    "dividendYield": 1.36,
+    "dividendYieldText": "1.36%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV; Pacer publishes no distribution yield)",
     "secYield": null,
@@ -269,8 +269,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1629,
-    "asOf": "Dec 17 2026",
+    "totalRows": 1630,
+    "asOf": "Dec 18 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

@@ -2,7 +2,7 @@
   "ticker": "MDCR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 131,
+  "totalRows": 132,
   "headers": [
     "Date",
     "Close",
@@ -792,9 +792,15 @@
     },
     {
       "Date": "Dec 17 2026",
-      "Close": "31.228900909423828",
-      "Adj Close": "31.23",
-      "Volume": "7"
+      "Close": "31.780000686645508",
+      "Adj Close": "31.78",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "31.782400131225586",
+      "Adj Close": "31.78",
+      "Volume": "4"
     }
   ]
 }

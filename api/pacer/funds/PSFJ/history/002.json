@@ -2,7 +2,7 @@
   "ticker": "PSFJ",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1373,
+  "totalRows": 1374,
   "headers": [
     "Date",
     "Close",
@@ -2244,9 +2244,15 @@
     },
     {
       "Date": "Dec 17 2026",
-      "Close": "34.113399505615234",
-      "Adj Close": "34.11",
-      "Volume": "92"
+      "Close": "34.71099853515625",
+      "Adj Close": "34.71",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "34.711299896240234",
+      "Adj Close": "34.71",
+      "Volume": "9"
     }
   ]
 }

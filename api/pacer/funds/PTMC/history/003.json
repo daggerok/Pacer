@@ -2,7 +2,7 @@
   "ticker": "PTMC",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2897,
+  "totalRows": 2898,
   "headers": [
     "Date",
     "Close",
@@ -5388,9 +5388,15 @@
     },
     {
       "Date": "Dec 17 2026",
-      "Close": "38.18899917602539",
-      "Adj Close": "38.19",
-      "Volume": "7640"
+      "Close": "38.17100143432617",
+      "Adj Close": "38.17",
+      "Volume": "16000"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "38.16999816894531",
+      "Adj Close": "38.17",
+      "Volume": "10300"
     }
   ]
 }

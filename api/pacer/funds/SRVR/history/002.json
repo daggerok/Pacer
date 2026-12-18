@@ -2,7 +2,7 @@
   "ticker": "SRVR",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 2160,
+  "totalRows": 2161,
   "headers": [
     "Date",
     "Close",
