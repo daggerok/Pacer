@@ -2,7 +2,7 @@
   "ticker": "PTEU",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 2767,
+  "totalRows": 2766,
   "headers": [
     "Date",
     "Close",
