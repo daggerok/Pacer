@@ -2,7 +2,7 @@
   "ticker": "PSCW",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1437,
+  "totalRows": 1438,
   "headers": [
     "Date",
     "Close",
@@ -2631,6 +2631,12 @@
       "Close": "30.725000381469727",
       "Adj Close": "30.72",
       "Volume": "200"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "30.81999969482422",
+      "Adj Close": "30.82",
+      "Volume": "100"
     }
   ]
 }

@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/PAMC",
     "officialProductPage": "https://www.paceretfs.com/products/PAMC",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 18 2026",
+    "productPageAsOf": "Dec 21 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029018/0000894189-26-029018.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/PAMC",
@@ -35,29 +35,29 @@
   "nav": {
     "display": "$47.02",
     "value": 47.02,
-    "asOfDate": "Dec 18 2026"
+    "asOfDate": "Dec 21 2026"
   },
   "marketPrice": {
-    "display": "$47.04",
-    "value": 47.04,
-    "asOfDate": "Dec 18 2026",
+    "display": "$47.02",
+    "value": 47.02,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "0.06%",
-    "value": 0.06,
-    "asOfDate": "Dec 18 2026",
+    "display": "0.00%",
+    "value": 0,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$42.31 M",
-    "value": 42314238.27,
-    "asOfDate": "Dec 18 2026",
+    "display": "$42.32 M",
+    "value": 42316197.34,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 900000,
-    "publishedTotalHoldings": 139,
+    "publishedTotalHoldings": 138,
     "medianBidAskSpread": null
   },
   "yields": {
@@ -261,7 +261,7 @@
     "asOf": "Jul 31 2026",
     "source": "SEC EDGAR Form N-PORT-P (accession 0000894189-26-029018, report period 2026-07-31)",
     "marketValueBasis": "SEC Form N-PORT-P reported value (valUSD)",
-    "publishedTotalHoldings": 139
+    "publishedTotalHoldings": 138
   },
   "history": {
     "pages": [
