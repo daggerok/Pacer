@@ -2,7 +2,7 @@
   "ticker": "ACBH",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 48,
+  "totalRows": 49,
   "headers": [
     "Date",
     "Close",
@@ -297,6 +297,12 @@
       "Close": "22.8700008392334",
       "Adj Close": "22.87",
       "Volume": "100"
+    },
+    {
+      "Date": "Dec 22 2026",
+      "Close": "22.768699645996094",
+      "Adj Close": "22.77",
+      "Volume": "828"
     }
   ]
 }

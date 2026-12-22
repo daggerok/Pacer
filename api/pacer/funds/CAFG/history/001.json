@@ -2,7 +2,7 @@
   "ticker": "CAFG",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 914,
+  "totalRows": 915,
   "headers": [
     "Date",
     "Close",
@@ -5493,6 +5493,12 @@
       "Close": "33.14799880981445",
       "Adj Close": "33.15",
       "Volume": "13000"
+    },
+    {
+      "Date": "Dec 22 2026",
+      "Close": "33.100101470947266",
+      "Adj Close": "33.1",
+      "Volume": "1287"
     }
   ]
 }
