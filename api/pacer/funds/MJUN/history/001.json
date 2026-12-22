@@ -2,7 +2,7 @@
   "ticker": "MJUN",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 128,
+  "totalRows": 132,
   "headers": [
     "Date",
     "Close",
@@ -777,6 +777,30 @@
       "Close": "31.520000457763672",
       "Adj Close": "31.52",
       "Volume": "300"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "31.309999465942383",
+      "Adj Close": "31.31",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "31.510000228881836",
+      "Adj Close": "31.51",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "32",
+      "Adj Close": "32",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "32.2599983215332",
+      "Adj Close": "32.26",
+      "Volume": "100"
     }
   ]
 }

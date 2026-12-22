@@ -2,7 +2,7 @@
   "ticker": "GCOW",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2719,
+  "totalRows": 2724,
   "headers": [
     "Date",
     "Close",
@@ -4323,6 +4323,36 @@
       "Close": "46.06999969482422",
       "Adj Close": "46.07",
       "Volume": "596300"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "45.435001373291016",
+      "Adj Close": "45.44",
+      "Volume": "724800"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "45",
+      "Adj Close": "45",
+      "Volume": "641700"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "45.38999938964844",
+      "Adj Close": "45.39",
+      "Volume": "686600"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "45.63999938964844",
+      "Adj Close": "45.64",
+      "Volume": "320000"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "45.93000030517578",
+      "Adj Close": "45.93",
+      "Volume": "260453"
     }
   ]
 }

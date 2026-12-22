@@ -2,7 +2,7 @@
   "ticker": "PIEL",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 242,
+  "totalRows": 247,
   "headers": [
     "Date",
     "Close",
@@ -1461,6 +1461,36 @@
       "Close": "26.79400062561035",
       "Adj Close": "26.79",
       "Volume": "100"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "26.53700065612793",
+      "Adj Close": "26.54",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "26.590999603271484",
+      "Adj Close": "26.59",
+      "Volume": "600"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "27.034000396728516",
+      "Adj Close": "27.03",
+      "Volume": "1200"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "27.054000854492188",
+      "Adj Close": "27.05",
+      "Volume": "1400"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "27.19029998779297",
+      "Adj Close": "27.19",
+      "Volume": "997"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "CAFG",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 909,
+  "totalRows": 914,
   "headers": [
     "Date",
     "Close",
@@ -5463,6 +5463,36 @@
       "Close": "32.04100036621094",
       "Adj Close": "32.04",
       "Volume": "4100"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "31.72100067138672",
+      "Adj Close": "31.72",
+      "Volume": "3800"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "31.979000091552734",
+      "Adj Close": "31.98",
+      "Volume": "1900"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "32.51499938964844",
+      "Adj Close": "32.51",
+      "Volume": "7900"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "33.13800048828125",
+      "Adj Close": "33.14",
+      "Volume": "10200"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "33.14830017089844",
+      "Adj Close": "33.15",
+      "Volume": "13010"
     }
   ]
 }

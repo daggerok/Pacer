@@ -2,7 +2,7 @@
   "ticker": "SCOW",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 326,
+  "totalRows": 331,
   "headers": [
     "Date",
     "Close",
@@ -1965,6 +1965,36 @@
       "Close": "21.966999053955078",
       "Adj Close": "21.97",
       "Volume": "100"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "21.499000549316406",
+      "Adj Close": "21.5",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "21.743999481201172",
+      "Adj Close": "21.74",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "21.952999114990234",
+      "Adj Close": "21.95",
+      "Volume": "1700"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "22.270000457763672",
+      "Adj Close": "22.27",
+      "Volume": "1600"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "22.306100845336914",
+      "Adj Close": "22.31",
+      "Volume": "1121"
     }
   ]
 }

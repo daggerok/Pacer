@@ -2,7 +2,7 @@
   "ticker": "PSFD",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1500,
+  "totalRows": 1505,
   "headers": [
     "Date",
     "Close",
@@ -3009,6 +3009,36 @@
       "Close": "38.3849983215332",
       "Adj Close": "38.38",
       "Volume": "18200"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "38.02799987792969",
+      "Adj Close": "38.03",
+      "Volume": "300"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "38.27399826049805",
+      "Adj Close": "38.27",
+      "Volume": "500"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "39.14899826049805",
+      "Adj Close": "39.15",
+      "Volume": "600"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "39.70899963378906",
+      "Adj Close": "39.71",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "39.939998626708984",
+      "Adj Close": "39.94",
+      "Volume": "16934"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "PEVC",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 468,
+  "totalRows": 472,
   "headers": [
     "Date",
     "Close",
@@ -2816,6 +2816,30 @@
       "Date": "Dec 14 2026",
       "Close": "26.493000030517578",
       "Adj Close": "26.49",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "26.22599983215332",
+      "Adj Close": "26.23",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "26.68600082397461",
+      "Adj Close": "26.69",
+      "Volume": "1200"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "27.763999938964844",
+      "Adj Close": "27.76",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "28.437000274658203",
+      "Adj Close": "28.44",
       "Volume": "100"
     }
   ]

@@ -2,7 +2,7 @@
   "ticker": "COWZ",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2507,
+  "totalRows": 2512,
   "headers": [
     "Date",
     "Close",
@@ -3051,6 +3051,36 @@
       "Close": "66.20999908447266",
       "Adj Close": "66.21",
       "Volume": "1208300"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "64.83000183105469",
+      "Adj Close": "64.83",
+      "Volume": "1698500"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "65.02999877929688",
+      "Adj Close": "65.03",
+      "Volume": "1054000"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "66.06999969482422",
+      "Adj Close": "66.07",
+      "Volume": "969500"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "67.22000122070312",
+      "Adj Close": "67.22",
+      "Volume": "652800"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "67.4000015258789",
+      "Adj Close": "67.4",
+      "Volume": "1343613"
     }
   ]
 }

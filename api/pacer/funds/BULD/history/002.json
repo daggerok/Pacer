@@ -2,7 +2,7 @@
   "ticker": "BULD",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1156,
+  "totalRows": 1161,
   "headers": [
     "Date",
     "Close",
@@ -945,6 +945,36 @@
       "Close": "28.038999557495117",
       "Adj Close": "28.04",
       "Volume": "3400"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "27.56800079345703",
+      "Adj Close": "27.57",
+      "Volume": "600"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "28.264999389648438",
+      "Adj Close": "28.26",
+      "Volume": "1000"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "29.20800018310547",
+      "Adj Close": "29.21",
+      "Volume": "500"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "29.479999542236328",
+      "Adj Close": "29.48",
+      "Volume": "700"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "29.396299362182617",
+      "Adj Close": "29.4",
+      "Volume": "9684"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "COWZ",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 2507,
+  "totalRows": 2512,
   "headers": [
     "Date",
     "Close",

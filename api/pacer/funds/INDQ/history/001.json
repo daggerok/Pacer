@@ -2,7 +2,7 @@
   "ticker": "INDQ",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 177,
+  "totalRows": 182,
   "headers": [
     "Date",
     "Close",
@@ -1071,6 +1071,36 @@
       "Close": "26.280000686645508",
       "Adj Close": "26.28",
       "Volume": "300"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "26.209999084472656",
+      "Adj Close": "26.21",
+      "Volume": "400"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "26.059999465942383",
+      "Adj Close": "26.06",
+      "Volume": "3100"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "26.350000381469727",
+      "Adj Close": "26.35",
+      "Volume": "200"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "26.329999923706055",
+      "Adj Close": "26.33",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "26.119600296020508",
+      "Adj Close": "26.12",
+      "Volume": "2271"
     }
   ]
 }

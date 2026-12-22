@@ -2,7 +2,7 @@
   "ticker": "PEXL",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2049,
+  "totalRows": 2054,
   "headers": [
     "Date",
     "Close",
@@ -303,6 +303,36 @@
       "Close": "65.37000274658203",
       "Adj Close": "65.37",
       "Volume": "1300"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "64.69000244140625",
+      "Adj Close": "64.69",
+      "Volume": "600"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "66.55000305175781",
+      "Adj Close": "66.55",
+      "Volume": "900"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "68.83000183105469",
+      "Adj Close": "68.83",
+      "Volume": "7500"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "69.7300033569336",
+      "Adj Close": "69.73",
+      "Volume": "900"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "69.83999633789062",
+      "Adj Close": "69.84",
+      "Volume": "591"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "MNVR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 157,
+  "totalRows": 162,
   "headers": [
     "Date",
     "Close",
@@ -951,6 +951,36 @@
       "Close": "32.18000030517578",
       "Adj Close": "32.18",
       "Volume": "200"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "32",
+      "Adj Close": "32",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "32.209999084472656",
+      "Adj Close": "32.21",
+      "Volume": "1100"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "32.75",
+      "Adj Close": "32.75",
+      "Volume": "600"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "33.04999923706055",
+      "Adj Close": "33.05",
+      "Volume": "500"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "33.17219924926758",
+      "Adj Close": "33.17",
+      "Volume": "514"
     }
   ]
 }

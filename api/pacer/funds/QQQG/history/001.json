@@ -2,7 +2,7 @@
   "ticker": "QQQG",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 581,
+  "totalRows": 586,
   "headers": [
     "Date",
     "Close",
@@ -3495,6 +3495,36 @@
       "Close": "25.965999603271484",
       "Adj Close": "25.97",
       "Volume": "39100"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "25.847000122070312",
+      "Adj Close": "25.85",
+      "Volume": "15400"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "26.55900001525879",
+      "Adj Close": "26.56",
+      "Volume": "22600"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "27.554000854492188",
+      "Adj Close": "27.55",
+      "Volume": "33000"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "27.95599937438965",
+      "Adj Close": "27.96",
+      "Volume": "24100"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "27.94930076599121",
+      "Adj Close": "27.95",
+      "Volume": "13408"
     }
   ]
 }

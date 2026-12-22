@@ -2,7 +2,7 @@
   "ticker": "PSMD",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1500,
+  "totalRows": 1505,
   "headers": [
     "Date",
     "Close",
@@ -3009,6 +3009,36 @@
       "Close": "33.37099838256836",
       "Adj Close": "33.37",
       "Volume": "45300"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "33.05099868774414",
+      "Adj Close": "33.05",
+      "Volume": "700"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "33.2400016784668",
+      "Adj Close": "33.24",
+      "Volume": "15400"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "34.025001525878906",
+      "Adj Close": "34.03",
+      "Volume": "500"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "34.50400161743164",
+      "Adj Close": "34.5",
+      "Volume": "900"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "34.72480010986328",
+      "Adj Close": "34.72",
+      "Volume": "44679"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "QFHD",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 231,
+  "totalRows": 235,
   "headers": [
     "Date",
     "Close",
@@ -1394,6 +1394,30 @@
       "Date": "Dec 14 2026",
       "Close": "27.24799919128418",
       "Adj Close": "27.25",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "26.709999084472656",
+      "Adj Close": "26.71",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "26.65399932861328",
+      "Adj Close": "26.65",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "26.92300033569336",
+      "Adj Close": "26.92",
+      "Volume": "200"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "27.174999237060547",
+      "Adj Close": "27.17",
       "Volume": "100"
     }
   ]

@@ -2,7 +2,7 @@
   "ticker": "BUL",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1914,
+  "totalRows": 1919,
   "headers": [
     "Date",
     "Close",
@@ -5493,6 +5493,36 @@
       "Close": "59.59299850463867",
       "Adj Close": "59.59",
       "Volume": "3100"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "58.42399978637695",
+      "Adj Close": "58.42",
+      "Volume": "7600"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "59.224998474121094",
+      "Adj Close": "59.22",
+      "Volume": "5400"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "60.00299835205078",
+      "Adj Close": "60",
+      "Volume": "3100"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "61.37099838256836",
+      "Adj Close": "61.37",
+      "Volume": "2300"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "61.49089813232422",
+      "Adj Close": "61.49",
+      "Volume": "6802"
     }
   ]
 }

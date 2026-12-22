@@ -2,7 +2,7 @@
   "ticker": "PSMR",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1433,
+  "totalRows": 1438,
   "headers": [
     "Date",
     "Close",
@@ -2607,6 +2607,36 @@
       "Close": "32.209999084472656",
       "Adj Close": "32.21",
       "Volume": "100"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "31.965999603271484",
+      "Adj Close": "31.97",
+      "Volume": "300"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "32.17499923706055",
+      "Adj Close": "32.17",
+      "Volume": "200"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "32.676998138427734",
+      "Adj Close": "32.68",
+      "Volume": "600"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "32.93000030517578",
+      "Adj Close": "32.93",
+      "Volume": "5900"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "33.084999084472656",
+      "Adj Close": "33.08",
+      "Volume": "257"
     }
   ]
 }

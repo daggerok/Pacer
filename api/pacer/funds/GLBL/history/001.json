@@ -2,7 +2,7 @@
   "ticker": "GLBL",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 413,
+  "totalRows": 417,
   "headers": [
     "Date",
     "Close",
@@ -2487,6 +2487,30 @@
       "Close": "25.613000869750977",
       "Adj Close": "25.61",
       "Volume": "500"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "25.360000610351562",
+      "Adj Close": "25.36",
+      "Volume": "2000"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "25.77199935913086",
+      "Adj Close": "25.77",
+      "Volume": "500"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "26.6299991607666",
+      "Adj Close": "26.63",
+      "Volume": "200"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "27.003999710083008",
+      "Adj Close": "27",
+      "Volume": "200"
     }
   ]
 }

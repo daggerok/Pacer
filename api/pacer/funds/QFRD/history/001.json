@@ -2,7 +2,7 @@
   "ticker": "QFRD",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 231,
+  "totalRows": 236,
   "headers": [
     "Date",
     "Close",
@@ -1395,6 +1395,36 @@
       "Close": "28.589000701904297",
       "Adj Close": "28.59",
       "Volume": "300"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "28.292999267578125",
+      "Adj Close": "28.29",
+      "Volume": "300"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "28.783000946044922",
+      "Adj Close": "28.78",
+      "Volume": "500"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "29.52899932861328",
+      "Adj Close": "29.53",
+      "Volume": "200"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "29.893999099731445",
+      "Adj Close": "29.89",
+      "Volume": "200"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "29.891599655151367",
+      "Adj Close": "29.89",
+      "Volume": "182"
     }
   ]
 }

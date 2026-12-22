@@ -2,7 +2,7 @@
   "ticker": "SRVR",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2157,
+  "totalRows": 2162,
   "headers": [
     "Date",
     "Close",
@@ -951,6 +951,36 @@
       "Close": "26.559999465942383",
       "Adj Close": "26.56",
       "Volume": "123300"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "27.049999237060547",
+      "Adj Close": "27.05",
+      "Volume": "180300"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "27.459999084472656",
+      "Adj Close": "27.46",
+      "Volume": "108300"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "27.889999389648438",
+      "Adj Close": "27.89",
+      "Volume": "86200"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "28.350000381469727",
+      "Adj Close": "28.35",
+      "Volume": "115800"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "28.31999969482422",
+      "Adj Close": "28.32",
+      "Volume": "101912"
     }
   ]
 }

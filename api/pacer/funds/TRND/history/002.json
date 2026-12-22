@@ -2,7 +2,7 @@
   "ticker": "TRND",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1914,
+  "totalRows": 1919,
   "headers": [
     "Date",
     "Close",
@@ -5493,6 +5493,36 @@
       "Close": "34.27899932861328",
       "Adj Close": "34.28",
       "Volume": "1100"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "34.27000045776367",
+      "Adj Close": "34.27",
+      "Volume": "20100"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "34.20600128173828",
+      "Adj Close": "34.21",
+      "Volume": "2000"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "34.44499969482422",
+      "Adj Close": "34.44",
+      "Volume": "1700"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "34.55500030517578",
+      "Adj Close": "34.56",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "34.61119842529297",
+      "Adj Close": "34.61",
+      "Volume": "1782"
     }
   ]
 }

@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/PIEL",
     "officialProductPage": "https://www.paceretfs.com/products/PIEL",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 14 2026",
+    "productPageAsOf": "Dec 18 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029032/0000894189-26-029032.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/PIEL",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$26.71",
-    "value": 26.71,
-    "asOfDate": "Dec 14 2026"
+    "display": "$26.77",
+    "value": 26.77,
+    "asOfDate": "Dec 18 2026"
   },
   "marketPrice": {
-    "display": "$26.79",
-    "value": 26.79,
-    "asOfDate": "Dec 14 2026",
+    "display": "$27.05",
+    "value": 27.05,
+    "asOfDate": "Dec 18 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "0.33%",
-    "value": 0.33,
-    "asOfDate": "Dec 14 2026",
+    "display": "1.06%",
+    "value": 1.06,
+    "asOfDate": "Dec 18 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$1.07 M",
-    "value": 1068300.83,
-    "asOfDate": "Dec 14 2026",
+    "display": "$1.61 M",
+    "value": 1606260.33,
+    "asOfDate": "Dec 18 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
-    "sharesOutstanding": 40000,
-    "publishedTotalHoldings": 105,
-    "medianBidAskSpread": 0.002108
+    "sharesOutstanding": 60000,
+    "publishedTotalHoldings": 106,
+    "medianBidAskSpread": 0.001915
   },
   "yields": {
     "dividendYield": null,
@@ -164,15 +164,15 @@
     "asOf": "Jul 31 2026",
     "source": "SEC EDGAR Form N-PORT-P (accession 0000894189-26-029032, report period 2026-07-31)",
     "marketValueBasis": "SEC Form N-PORT-P reported value (valUSD)",
-    "publishedTotalHoldings": 105
+    "publishedTotalHoldings": 106
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 242,
-    "asOf": "Dec 14 2026",
+    "totalRows": 247,
+    "asOf": "Dec 21 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

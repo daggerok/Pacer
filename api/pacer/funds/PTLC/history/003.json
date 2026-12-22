@@ -2,7 +2,7 @@
   "ticker": "PTLC",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2894,
+  "totalRows": 2899,
   "headers": [
     "Date",
     "Close",
@@ -5373,6 +5373,36 @@
       "Close": "55.69499969482422",
       "Adj Close": "55.69",
       "Volume": "81100"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "55.310001373291016",
+      "Adj Close": "55.31",
+      "Volume": "125700"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "55.650001525878906",
+      "Adj Close": "55.65",
+      "Volume": "172500"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "56.5",
+      "Adj Close": "56.5",
+      "Volume": "238900"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "56.939998626708984",
+      "Adj Close": "56.94",
+      "Volume": "121500"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "57.130001068115234",
+      "Adj Close": "57.13",
+      "Volume": "106199"
     }
   ]
 }
