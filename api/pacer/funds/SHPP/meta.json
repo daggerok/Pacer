@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/SHPP",
     "officialProductPage": "https://www.paceretfs.com/products/SHPP",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 21 2026",
+    "productPageAsOf": "Dec 22 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029001/0000894189-26-029001.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/SHPP",
@@ -33,36 +33,36 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$32.93",
-    "value": 32.93,
-    "asOfDate": "Dec 21 2026"
+    "display": "$33.07",
+    "value": 33.07,
+    "asOfDate": "Dec 22 2026"
   },
   "marketPrice": {
-    "display": "$32.78",
-    "value": 32.78,
-    "asOfDate": "Dec 21 2026",
+    "display": "$32.97",
+    "value": 32.97,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.43%",
-    "value": -0.43,
-    "asOfDate": "Dec 21 2026",
+    "display": "-0.28%",
+    "value": -0.28,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
     "display": "$1.98 M",
-    "value": 1975531.6,
-    "asOfDate": "Dec 21 2026",
+    "value": 1983980.85,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 60000,
     "publishedTotalHoldings": 119,
-    "medianBidAskSpread": 0.002436
+    "medianBidAskSpread": 0.002439
   },
   "yields": {
-    "dividendYield": 6.56,
-    "dividendYieldText": "6.56%",
+    "dividendYield": 6.53,
+    "dividendYieldText": "6.53%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV; Pacer publishes no distribution yield)",
     "secYield": null,

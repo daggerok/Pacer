@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/GLBL",
     "officialProductPage": "https://www.paceretfs.com/products/GLBL",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 21 2026",
+    "productPageAsOf": "Dec 22 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029009/0000894189-26-029009.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/GLBL",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$27.18",
-    "value": 27.18,
-    "asOfDate": "Dec 21 2026"
+    "display": "$27.03",
+    "value": 27.03,
+    "asOfDate": "Dec 22 2026"
   },
   "marketPrice": {
-    "display": "$27.21",
-    "value": 27.21,
-    "asOfDate": "Dec 21 2026",
+    "display": "$27.04",
+    "value": 27.04,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
     "display": "0.07%",
     "value": 0.07,
-    "asOfDate": "Dec 21 2026",
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$1.09 M",
-    "value": 1087394.66,
-    "asOfDate": "Dec 21 2026",
+    "display": "$1.08 M",
+    "value": 1081021.64,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 40000,
     "publishedTotalHoldings": 343,
-    "medianBidAskSpread": 0.002639
+    "medianBidAskSpread": 0.002629
   },
   "yields": {
     "dividendYield": 0.13,

@@ -2,7 +2,7 @@
   "ticker": "ICOW",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2392,
+  "totalRows": 2391,
   "headers": [
     "Date",
     "Close",
@@ -2355,12 +2355,6 @@
       "Close": "42.11000061035156",
       "Adj Close": "42.11",
       "Volume": "128600"
-    },
-    {
-      "Date": "Dec 22 2026",
-      "Close": "42.34000015258789",
-      "Adj Close": "42.34",
-      "Volume": "142492"
     }
   ]
 }

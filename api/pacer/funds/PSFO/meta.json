@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/structured-outcome-strategies/PSFO",
     "officialProductPage": "https://www.paceretfs.com/products/structured-outcome-strategies/PSFO",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 21 2026",
+    "productPageAsOf": "Dec 22 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029051/0000894189-26-029051.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/PSFO",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$35.27",
-    "value": 35.27,
-    "asOfDate": "Dec 21 2026"
+    "display": "$35.18",
+    "value": 35.18,
+    "asOfDate": "Dec 22 2026"
   },
   "marketPrice": {
-    "display": "$35.26",
-    "value": 35.26,
-    "asOfDate": "Dec 21 2026",
+    "display": "$35.20",
+    "value": 35.2,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.04%",
-    "value": -0.04,
-    "asOfDate": "Dec 21 2026",
+    "display": "0.05%",
+    "value": 0.05,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$48.50 M",
-    "value": 48497305.26,
-    "asOfDate": "Dec 21 2026",
+    "display": "$48.38 M",
+    "value": 48376791.3,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 1375000,
     "publishedTotalHoldings": 7,
-    "medianBidAskSpread": 0.002018
+    "medianBidAskSpread": 0.002014
   },
   "yields": {
     "dividendYield": null,
@@ -172,8 +172,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1312,
-    "asOf": "Dec 22 2026",
+    "totalRows": 1311,
+    "asOf": "Dec 21 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

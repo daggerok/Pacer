@@ -2,7 +2,7 @@
   "ticker": "PSFF",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1502,
+  "totalRows": 1501,
   "headers": [
     "Date",
     "Close",
@@ -3015,12 +3015,6 @@
       "Close": "34.68000030517578",
       "Adj Close": "34.68",
       "Volume": "99800"
-    },
-    {
-      "Date": "Dec 22 2026",
-      "Close": "34.599998474121094",
-      "Adj Close": "34.6",
-      "Volume": "103478"
     }
   ]
 }

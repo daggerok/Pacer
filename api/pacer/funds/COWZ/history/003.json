@@ -2,7 +2,7 @@
   "ticker": "COWZ",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2513,
+  "totalRows": 2512,
   "headers": [
     "Date",
     "Close",
@@ -3081,12 +3081,6 @@
       "Close": "67.4000015258789",
       "Adj Close": "67.4",
       "Volume": "1344100"
-    },
-    {
-      "Date": "Dec 22 2026",
-      "Close": "67.77999877929688",
-      "Adj Close": "67.78",
-      "Volume": "1018344"
     }
   ]
 }
