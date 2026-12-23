@@ -106,12 +106,12 @@
   "officialMarketPriceReturns": {
     "monthEnd": {
       "asOfDate": "Nov 30 2026",
-      "mo1": -5.61,
-      "mo1Text": "-5.61%",
-      "mo3": null,
-      "mo3Text": "—",
-      "ytd": -3.55,
-      "ytdText": "-3.55%",
+      "mo1": -3.55,
+      "mo1Text": "-3.55%",
+      "mo3": -5.61,
+      "mo3Text": "-5.61%",
+      "ytd": null,
+      "ytdText": "—",
       "yr1": null,
       "yr1Text": "—",
       "yr3": null,
@@ -181,8 +181,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 158,
-    "asOf": "Dec 21 2026",
+    "totalRows": 159,
+    "asOf": "Dec 23 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

@@ -2,7 +2,7 @@
   "ticker": "EAFG",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 690,
+  "totalRows": 691,
   "headers": [
     "Date",
     "Close",
@@ -4149,6 +4149,12 @@
       "Close": "24.740999221801758",
       "Adj Close": "24.74",
       "Volume": "100"
+    },
+    {
+      "Date": "Dec 23 2026",
+      "Close": "24.74169921875",
+      "Adj Close": "24.74",
+      "Volume": "57"
     }
   ]
 }
