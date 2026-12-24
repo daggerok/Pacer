@@ -65,12 +65,12 @@ Each fund carries a derived `metrics` object that powers the catalog columns sha
 - `tr3y` / `tr5y` / `tr10y` - cumulative 3Y/5Y/10Y figures `(1 + CAGR)^n - 1` -> *TR 3Y/5Y/10Y*
 - `siAnn` - since-inception annualized -> *SI Ann.*; `null` while the fund is younger than one year at the returns date (Pacer's figure is cumulative then)
 - A fund younger than one year (calendar anniversary of its inception, inclusive) publishes no 1-year or since-inception return, and no 3, 5 or 10-year one before those anniversaries, official or derived
-- `dividendYield` - indicated yield (latest distribution x payments per year / NAV), an estimate: Pacer publishes no distribution yield
+- `dividendYield` - indicated yield (regular distributions of a year / last close), an estimate: Pacer publishes no distribution yield
 - `dividendYieldBasis` - code of the definition behind `dividendYield`, `null` exactly when `dividendYield` is `null`; the code is stored with the yield in each fund's `meta.json` (`yields.dividendYieldBasis`) so a kept fund never pairs a new yield with an old code:
 
   | Code | Meaning for Pacer |
   | --- | --- |
-  | `indicated` | the only code Pacer funds carry: latest distribution x inferred payments per year / NAV (or market price when NAV is missing); Pacer publishes no yield |
+  | `indicated` | the only code Pacer funds carry: regular distributions of a year / last close; Pacer publishes no yield |
   | `official-trailing-12m`, `official-distribution-rate`, `official-other`, `computed-trailing-12m` | part of the shared vocabulary, not produced for Pacer today (`official-other` would label a yield the fund page published) |
 - `secYield` - 30-day SEC yield when the fund page publishes one; `-` otherwise
 - Swing metrics (shared `swing` block, the formulas of the Stocks feed) from the split-adjusted, not dividend-adjusted daily `Close` column of the published history, with the last close as the price; `null` (never `0`) when the history is too short:
