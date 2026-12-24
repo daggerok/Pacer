@@ -2,7 +2,7 @@
   "ticker": "PTBD",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1801,
+  "totalRows": 1802,
   "headers": [
     "Date",
     "Close",
@@ -4811,10 +4811,16 @@
       "Volume": "6700"
     },
     {
-      "Date": "Dec 23 2026",
-      "Close": "18.16230010986328",
+      "Date": "Dec 22 2026",
+      "Close": "18.155000686645508",
       "Adj Close": "18.16",
-      "Volume": "7384"
+      "Volume": "8900"
+    },
+    {
+      "Date": "Dec 23 2026",
+      "Close": "18.16200065612793",
+      "Adj Close": "18.16",
+      "Volume": "7400"
     }
   ]
 }

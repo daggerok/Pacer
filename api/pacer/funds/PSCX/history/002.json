@@ -2,7 +2,7 @@
   "ticker": "PSCX",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1506,
+  "totalRows": 1507,
   "headers": [
     "Date",
     "Close",
@@ -3041,10 +3041,16 @@
       "Volume": "13500"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "32.99800109863281",
+      "Adj Close": "33",
+      "Volume": "200"
+    },
+    {
       "Date": "Dec 23 2026",
-      "Close": "33.256500244140625",
+      "Close": "33.25699996948242",
       "Adj Close": "33.26",
-      "Volume": "470"
+      "Volume": "500"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "LADM",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 125,
+  "totalRows": 126,
   "headers": [
     "Date",
     "Close",
@@ -755,10 +755,16 @@
       "Volume": "100"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "32.29999923706055",
+      "Adj Close": "32.3",
+      "Volume": "900"
+    },
+    {
       "Date": "Dec 23 2026",
-      "Close": "32.46929931640625",
+      "Close": "32.470001220703125",
       "Adj Close": "32.47",
-      "Volume": "495"
+      "Volume": "500"
     }
   ]
 }

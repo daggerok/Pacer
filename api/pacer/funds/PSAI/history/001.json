@@ -2,7 +2,7 @@
   "ticker": "PSAI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 159,
+  "totalRows": 160,
   "headers": [
     "Date",
     "Close",
@@ -959,10 +959,16 @@
       "Volume": "400"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "27.719999313354492",
+      "Adj Close": "27.72",
+      "Volume": "300"
+    },
+    {
       "Date": "Dec 23 2026",
-      "Close": "27.86039924621582",
+      "Close": "27.860000610351562",
       "Adj Close": "27.86",
-      "Volume": "12957"
+      "Volume": "13000"
     }
   ]
 }

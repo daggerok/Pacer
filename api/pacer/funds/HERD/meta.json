@@ -61,10 +61,10 @@
     "medianBidAskSpread": 0.002423
   },
   "yields": {
-    "dividendYield": 9.44,
-    "dividendYieldText": "9.44%",
+    "dividendYield": 3.44,
+    "dividendYieldText": "3.44%",
     "dividendYieldBasis": "indicated",
-    "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV; Pacer publishes no distribution yield)",
+    "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
     "secYield": null,
     "secYieldText": "—",
     "secYieldKind": "not published on the official fund page for this fund"
@@ -281,7 +281,7 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1919,
+    "totalRows": 1920,
     "asOf": "Dec 23 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }

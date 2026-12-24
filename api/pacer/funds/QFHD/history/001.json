@@ -2,7 +2,7 @@
   "ticker": "QFHD",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 236,
+  "totalRows": 238,
   "headers": [
     "Date",
     "Close",
@@ -1424,6 +1424,18 @@
       "Date": "Dec 21 2026",
       "Close": "27.159000396728516",
       "Adj Close": "27.16",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 22 2026",
+      "Close": "27.32900047302246",
+      "Adj Close": "27.33",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 23 2026",
+      "Close": "27.450000762939453",
+      "Adj Close": "27.45",
       "Volume": "100"
     }
   ]

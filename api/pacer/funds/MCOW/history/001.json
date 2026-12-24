@@ -2,7 +2,7 @@
   "ticker": "MCOW",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 332,
+  "totalRows": 333,
   "headers": [
     "Date",
     "Close",
@@ -1997,10 +1997,16 @@
       "Volume": "1000"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "22.46299934387207",
+      "Adj Close": "22.46",
+      "Volume": "300"
+    },
+    {
       "Date": "Dec 23 2026",
-      "Close": "22.5447998046875",
+      "Close": "22.545000076293945",
       "Adj Close": "22.54",
-      "Volume": "771"
+      "Volume": "800"
     }
   ]
 }

@@ -61,10 +61,10 @@
     "medianBidAskSpread": 0.002629
   },
   "yields": {
-    "dividendYield": 0.13,
-    "dividendYieldText": "0.13%",
+    "dividendYield": 0.77,
+    "dividendYieldText": "0.77%",
     "dividendYieldBasis": "indicated",
-    "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV; Pacer publishes no distribution yield)",
+    "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
     "secYield": null,
     "secYieldText": "—",
     "secYieldKind": "not published on the official fund page for this fund"
