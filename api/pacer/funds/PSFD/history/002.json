@@ -2,7 +2,7 @@
   "ticker": "PSFD",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1507,
+  "totalRows": 1508,
   "headers": [
     "Date",
     "Close",
@@ -3051,6 +3051,12 @@
       "Close": "40.09700012207031",
       "Adj Close": "40.1",
       "Volume": "4000"
+    },
+    {
+      "Date": "Dec 24 2026",
+      "Close": "40.400001525878906",
+      "Adj Close": "40.4",
+      "Volume": "329"
     }
   ]
 }

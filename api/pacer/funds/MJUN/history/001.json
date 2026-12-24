@@ -2,7 +2,7 @@
   "ticker": "MJUN",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 135,
+  "totalRows": 136,
   "headers": [
     "Date",
     "Close",
@@ -819,6 +819,12 @@
       "Close": "32.45000076293945",
       "Adj Close": "32.45",
       "Volume": "100"
+    },
+    {
+      "Date": "Dec 24 2026",
+      "Close": "32.58660125732422",
+      "Adj Close": "32.59",
+      "Volume": "7"
     }
   ]
 }

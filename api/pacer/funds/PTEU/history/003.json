@@ -2,7 +2,7 @@
   "ticker": "PTEU",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2770,
+  "totalRows": 2771,
   "headers": [
     "Date",
     "Close",
@@ -4629,6 +4629,12 @@
       "Close": "31.163999557495117",
       "Adj Close": "31.16",
       "Volume": "300"
+    },
+    {
+      "Date": "Dec 24 2026",
+      "Close": "31.45359992980957",
+      "Adj Close": "31.45",
+      "Volume": "86"
     }
   ]
 }

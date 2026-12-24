@@ -2,7 +2,7 @@
   "ticker": "MILK",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 505,
+  "totalRows": 506,
   "headers": [
     "Date",
     "Close",
@@ -3039,6 +3039,12 @@
       "Close": "23.631999969482422",
       "Adj Close": "23.63",
       "Volume": "700"
+    },
+    {
+      "Date": "Dec 24 2026",
+      "Close": "23.643800735473633",
+      "Adj Close": "23.64",
+      "Volume": "3053"
     }
   ]
 }

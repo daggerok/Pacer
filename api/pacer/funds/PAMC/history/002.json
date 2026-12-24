@@ -2,7 +2,7 @@
   "ticker": "PAMC",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1633,
+  "totalRows": 1634,
   "headers": [
     "Date",
     "Close",
@@ -3807,6 +3807,12 @@
       "Close": "47.11600112915039",
       "Adj Close": "47.12",
       "Volume": "4300"
+    },
+    {
+      "Date": "Dec 24 2026",
+      "Close": "47.40850067138672",
+      "Adj Close": "47.41",
+      "Volume": "9011"
     }
   ]
 }
