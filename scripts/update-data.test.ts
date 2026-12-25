@@ -801,8 +801,9 @@ const shape = (page) => {
 };
 const clockStep = Number(process.env.MOCK_CLOCK_STEP_MS || 0);
 if (clockStep) { const realNow = Date.now; let skew = 0; Date.now = () => realNow() + skew; globalThis.__tick = () => { skew += clockStep; }; }
-globalThis.fetch = (async (input) => {
+globalThis.fetch = (async (input, init) => {
   appendFileSync(process.env.MOCK_CALLS, String(input) + '\\n');
+  appendFileSync(process.env.MOCK_CALLS + '.agents', JSON.stringify([new URL(String(input)).hostname, new Headers(init?.headers).get('User-Agent') ?? '']) + '\\n');
   if (/\\/v8\\/finance\\/chart\\//.test(String(input))) globalThis.__tick?.();
   const fail = (process.env.MOCK_FAIL || '').split(',');
   const url = String(input).replace('https://r.jina.ai/', '');
@@ -859,6 +860,7 @@ type Feed = {
   index: () => { funds: Array<Record<string, any>> };
   snapshot: () => Snapshot;
   calls: () => string[];
+  agents: () => Array<[string, string]>; // host and User-Agent of every request
 };
 
 function withFeed(body: (feed: Feed) => void): void {
@@ -894,6 +896,7 @@ function withFeed(body: (feed: Feed) => void): void {
       index: () => JSON.parse(readFileSync(join(api, 'index.json'), 'utf8')),
       snapshot: () => walk(api, new Map()),
       calls: () => (existsSync(join(root, 'calls.txt')) ? readFileSync(join(root, 'calls.txt'), 'utf8').split('\n').filter(Boolean) : []),
+      agents: () => readFileSync(join(root, 'calls.txt.agents'), 'utf8').split('\n').filter(Boolean).map((line) => JSON.parse(line)),
     });
   } finally {
     rmSync(root, { recursive: true, force: true });
@@ -903,6 +906,18 @@ function withFeed(body: (feed: Feed) => void): void {
 const tickers = (feed: Feed) => feed.index().funds.map((fund) => fund.ticker);
 
 describe('pipeline', () => {
+  test('the SEC_UA contact goes to sec.gov only: the issuer, the proxy and Nasdaq never see it', () => {
+    withFeed((feed) => {
+      const contact = 'Test Agent test@invalid.test';
+      feed.run({ SEC_UA: contact, EDGAR_FALLBACK: 'true', MOCK_NPORT: 'good', MOCK_FAIL: 'PSFF:page' }); // the failed page also asks the proxy
+      const isSec = ([host]: [string, string]) => /(^|\.)sec\.gov$/.test(host);
+      expect(new Set(feed.agents().filter(isSec).map(([, agent]) => agent))).toEqual(new Set([contact]));
+      const others = feed.agents().filter((entry) => !isSec(entry));
+      expect(others.map(([host]) => host)).toEqual(expect.arrayContaining(['www.paceretfs.com', 'r.jina.ai', 'www.nasdaqtrader.com']));
+      expect(others.filter(([, agent]) => agent.includes('@') || !agent)).toEqual([]);
+    });
+  });
+
   test('a full run publishes every fund with one metrics key set, dataFile links, and never prints SEC_UA', () => {
     withFeed((feed) => {
       const result = feed.run({ SEC_UA: 'leakcheck-agent ops@leak.test', VERBOSE: 'true' });
