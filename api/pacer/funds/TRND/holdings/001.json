@@ -2,7 +2,7 @@
   "ticker": "TRND",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 7,
+  "totalRows": 6,
   "headers": [
     "Name",
     "Ticker",
@@ -14,67 +14,58 @@
   ],
   "rows": [
     {
-      "Name": "Pacer Trendpilot US Large Cap",
-      "Ticker": "-",
-      "Identifier": "69374H105",
-      "Weight": "20.4737692726",
-      "Market Value": "12679255.68",
-      "Shares Held": "217707.000000000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "Pacer Trendpilot US Mid Cap ET",
-      "Ticker": "-",
-      "Identifier": "69374H204",
-      "Weight": "19.7975557702",
-      "Market Value": "12260481.6",
-      "Shares Held": "300502.000000000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "Pacer Funds Trust - Pacer Tren",
-      "Ticker": "-",
-      "Identifier": "69374H303",
-      "Weight": "19.51460583",
-      "Market Value": "12085252.77",
-      "Shares Held": "145623.000000000000",
-      "Asset Category": "EC"
-    },
-    {
       "Name": "Pacer Trendpilot US Bond ETF",
-      "Ticker": "-",
-      "Identifier": "69374H642",
-      "Weight": "20.0252531609",
-      "Market Value": "12401492.93",
-      "Shares Held": "652535.000000000000",
-      "Asset Category": "EC"
+      "Ticker": "PTBD",
+      "Identifier": "",
+      "Weight": "20.965976",
+      "Market Value": "12003881.8",
+      "Shares Held": "660923",
+      "Asset Category": ""
     },
     {
-      "Name": "Pacer Trendpilot International",
-      "Ticker": "-",
-      "Identifier": "69374H683",
-      "Weight": "20.1524406622",
-      "Market Value": "12480259.22",
-      "Shares Held": "341096.000000000000",
-      "Asset Category": "EC"
+      "Name": "Pacer Trendpilot US Mid Cap ETF",
+      "Ticker": "PTMC",
+      "Identifier": "",
+      "Weight": "20.624838",
+      "Market Value": "11808565.86",
+      "Shares Held": "308963",
+      "Asset Category": ""
     },
     {
-      "Name": "U.S. Bank Money Market Deposit Account",
-      "Ticker": "-",
-      "Identifier": "8AMMF0A84",
-      "Weight": "0.0487911619",
-      "Market Value": "30216.01",
-      "Shares Held": "30216.010000000000",
-      "Asset Category": "STIV"
+      "Name": "Pacer Trendpilot US Large Cap ETF",
+      "Ticker": "PTLC",
+      "Identifier": "",
+      "Weight": "20.324916",
+      "Market Value": "11636848.5",
+      "Shares Held": "203317",
+      "Asset Category": ""
     },
     {
-      "Name": "Mount Vernon Liquid Assets Portfolio, LLC",
+      "Name": "Pacer Trendpilot International ETF",
+      "Ticker": "PTIN",
+      "Identifier": "",
+      "Weight": "19.477921",
+      "Market Value": "11151909.11",
+      "Shares Held": "329744",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Pacer Trendpilot 100 ETF",
+      "Ticker": "PTNQ",
+      "Identifier": "",
+      "Weight": "18.56814",
+      "Market Value": "10631021.91",
+      "Shares Held": "136839",
+      "Asset Category": ""
+    },
+    {
+      "Name": "U.S. Dollar",
       "Ticker": "-",
-      "Identifier": "990VR1110",
-      "Weight": "0.0922826973",
-      "Market Value": "57150",
-      "Shares Held": "57150.000000000000",
-      "Asset Category": "STIV"
+      "Identifier": "",
+      "Weight": "0.038209",
+      "Market Value": "21876.09",
+      "Shares Held": "21876.09",
+      "Asset Category": ""
     }
   ]
 }

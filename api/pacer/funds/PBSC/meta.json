@@ -38,9 +38,9 @@
     "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$24.67",
-    "value": 24.67,
-    "asOfDate": "Dec 23 2026",
+    "display": "$24.70",
+    "value": 24.695,
+    "asOfDate": "Dec 24 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
@@ -181,12 +181,11 @@
       "holdings/002.json"
     ],
     "pageSize": 250,
-    "totalRows": 265,
-    "asOfDate": "2026-07-31",
-    "asOf": "Jul 31 2026",
-    "source": "SEC EDGAR Form N-PORT-P (accession 0000894189-26-028989, report period 2026-07-31)",
-    "marketValueBasis": "SEC Form N-PORT-P reported value (valUSD)",
-    "publishedTotalHoldings": 294
+    "totalRows": 292,
+    "asOfDate": "2026-12-23",
+    "asOf": "Dec 23 2026",
+    "source": "TradingView",
+    "publishedTotalHoldings": 292
   },
   "history": {
     "pages": [

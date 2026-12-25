@@ -2,7 +2,7 @@
   "ticker": "LADM",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 13,
+  "totalRows": 14,
   "headers": [
     "Name",
     "Ticker",
@@ -14,121 +14,130 @@
   ],
   "rows": [
     {
-      "Name": "Pacer Swan SOS Moderate April",
-      "Ticker": "-",
-      "Identifier": "69374H519",
-      "Weight": "8.2468673679",
-      "Market Value": "133441.85",
-      "Shares Held": "4117.000000000000",
-      "Asset Category": "EC"
+      "Name": "Pacer Swan SOS Moderate (April) ETF",
+      "Ticker": "PSMR",
+      "Identifier": "",
+      "Weight": "8.426045",
+      "Market Value": "205174.36",
+      "Shares Held": "6190",
+      "Asset Category": ""
     },
     {
-      "Name": "Pacer Swan SOS Moderate August ETF",
-      "Ticker": "-",
-      "Identifier": "69374H139",
-      "Weight": "8.2600458572",
-      "Market Value": "133655.09",
-      "Shares Held": "4073.000000000000",
-      "Asset Category": "EC"
+      "Name": "Pacer Swan SOS Moderate (November) ETF",
+      "Ticker": "MNVR",
+      "Identifier": "",
+      "Weight": "8.317042",
+      "Market Value": "202520.14",
+      "Shares Held": "6089",
+      "Asset Category": ""
     },
     {
-      "Name": "Pacer Swan Sos Moderate December Etf",
-      "Ticker": "-",
-      "Identifier": "69374H121",
-      "Weight": "8.2435134164",
-      "Market Value": "133387.58",
-      "Shares Held": "4110.000000000000",
-      "Asset Category": "EC"
+      "Name": "Pacer Swan SOS Moderate (January) ETF",
+      "Ticker": "PSMD",
+      "Identifier": "",
+      "Weight": "8.282871",
+      "Market Value": "201688.07",
+      "Shares Held": "5788",
+      "Asset Category": ""
     },
     {
-      "Name": "Pacer Swan SOS Moderate February ETF",
-      "Ticker": "-",
-      "Identifier": "69374H113",
-      "Weight": "8.2492071616",
-      "Market Value": "133479.71",
-      "Shares Held": "4063.000000000000",
-      "Asset Category": "EC"
+      "Name": "Pacer Swan SOS Moderate (May) ETF",
+      "Ticker": "MMAY",
+      "Identifier": "",
+      "Weight": "8.260537",
+      "Market Value": "201144.23",
+      "Shares Held": "6096",
+      "Asset Category": ""
     },
     {
-      "Name": "Pacer Swan SOS Moderate Januar",
-      "Ticker": "-",
-      "Identifier": "69374H550",
-      "Weight": "8.2644627895",
-      "Market Value": "133726.56",
-      "Shares Held": "3873.000000000000",
-      "Asset Category": "EC"
+      "Name": "Pacer Swan SOS Moderate (October) ETF",
+      "Ticker": "PSMO",
+      "Identifier": "",
+      "Weight": "8.259872",
+      "Market Value": "201128.06",
+      "Shares Held": "6075",
+      "Asset Category": ""
     },
     {
-      "Name": "Pacer Swan SOS Moderate July E",
-      "Ticker": "-",
-      "Identifier": "69374H493",
-      "Weight": "8.1909144093",
-      "Market Value": "132536.48",
-      "Shares Held": "3905.000000000000",
-      "Asset Category": "EC"
+      "Name": "Pacer Swan SOS Moderate (August) ETF",
+      "Ticker": "MAUG",
+      "Identifier": "",
+      "Weight": "8.255004",
+      "Market Value": "201009.52",
+      "Shares Held": "6106",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Pacer Swan SOS Moderate September ETF",
+      "Ticker": "MSEP",
+      "Identifier": "",
+      "Weight": "8.242858",
+      "Market Value": "200713.76",
+      "Shares Held": "6205",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Pacer Swan SOS Moderate (July) ETF",
+      "Ticker": "PSMJ",
+      "Identifier": "",
+      "Weight": "8.233127",
+      "Market Value": "200476.81",
+      "Shares Held": "5906",
+      "Asset Category": ""
     },
     {
       "Name": "Pacer Swan SOS Moderate June ETF",
-      "Ticker": "-",
-      "Identifier": "69384J109",
-      "Weight": "8.2442247483",
-      "Market Value": "133399.09",
-      "Shares Held": "4110.000000000000",
-      "Asset Category": "EC"
+      "Ticker": "MJUN",
+      "Identifier": "",
+      "Weight": "8.231472",
+      "Market Value": "200436.52",
+      "Shares Held": "6176",
+      "Asset Category": ""
     },
     {
-      "Name": "Pacer Swan Sos Moderate March Etf",
-      "Ticker": "-",
-      "Identifier": "69384J208",
-      "Weight": "8.2427007305",
-      "Market Value": "133374.43",
-      "Shares Held": "4110.000000000000",
-      "Asset Category": "EC"
+      "Name": "Pacer Swan SOS Moderate (February) ETF",
+      "Ticker": "MFEB",
+      "Identifier": "",
+      "Weight": "8.22361",
+      "Market Value": "200245.07",
+      "Shares Held": "6096",
+      "Asset Category": ""
     },
     {
-      "Name": "Pacer Swan SOS Moderate May ETF",
-      "Ticker": "-",
-      "Identifier": "69384J307",
-      "Weight": "8.2509147289",
-      "Market Value": "133507.34",
-      "Shares Held": "4063.000000000000",
-      "Asset Category": "EC"
+      "Name": "Pacer Swan SOS Moderate December ETF",
+      "Ticker": "MDCR",
+      "Identifier": "",
+      "Weight": "8.201746",
+      "Market Value": "199712.69",
+      "Shares Held": "6179",
+      "Asset Category": ""
     },
     {
-      "Name": "Pacer Swan SOS Moderate November ETF",
-      "Ticker": "-",
-      "Identifier": "69384J406",
-      "Weight": "8.246821635",
-      "Market Value": "133441.11",
-      "Shares Held": "4063.000000000000",
-      "Asset Category": "EC"
+      "Name": "Pacer Swan SOS Moderate March ETF",
+      "Ticker": "MMAR",
+      "Identifier": "",
+      "Weight": "8.187082",
+      "Market Value": "199355.6",
+      "Shares Held": "6172",
+      "Asset Category": ""
     },
     {
-      "Name": "Pacer Swan SOS Moderate Octobe",
+      "Name": "U.S. Dollar",
       "Ticker": "-",
-      "Identifier": "69374H485",
-      "Weight": "8.275447336",
-      "Market Value": "133904.3",
-      "Shares Held": "4082.000000000000",
-      "Asset Category": "EC"
+      "Identifier": "",
+      "Weight": "0.883424",
+      "Market Value": "21511.39",
+      "Shares Held": "21511.39",
+      "Asset Category": ""
     },
     {
-      "Name": "Pacer Swan Sos Moderate September Etf",
+      "Name": "SHORT POSITIONS",
       "Ticker": "-",
-      "Identifier": "69384J505",
-      "Weight": "8.2220133946",
-      "Market Value": "133039.69",
-      "Shares Held": "4107.000000000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "U.S. Bank Money Market Deposit Account",
-      "Ticker": "-",
-      "Identifier": "8AMMF0A84",
-      "Weight": "1.0690434554",
-      "Market Value": "17298.1",
-      "Shares Held": "17298.100000000000",
-      "Asset Category": "STIV"
+      "Identifier": "",
+      "Weight": "-0.00469",
+      "Market Value": "-114.21",
+      "Shares Held": "-114.21",
+      "Asset Category": ""
     }
   ]
 }

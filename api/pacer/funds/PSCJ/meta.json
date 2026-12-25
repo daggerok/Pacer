@@ -38,9 +38,9 @@
     "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$31.58",
-    "value": 31.58,
-    "asOfDate": "Dec 23 2026",
+    "display": "$31.73",
+    "value": 31.7261,
+    "asOfDate": "Dec 24 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {

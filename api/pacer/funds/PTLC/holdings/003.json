@@ -14,58 +14,58 @@
   ],
   "rows": [
     {
-      "Name": "Freeport-McMoRan Inc",
-      "Ticker": "FCX",
-      "Identifier": "35671D857",
-      "Weight": "0.139692355",
-      "Market Value": "4554453.6",
-      "Shares Held": "72720.000000000000",
+      "Name": "DaVita Inc.",
+      "Ticker": "DVA",
+      "Identifier": "23918K108",
+      "Weight": "0.004349",
+      "Market Value": "135928.94",
+      "Shares Held": "833",
       "Asset Category": "EC"
     },
     {
-      "Name": "Estee Lauder Cos Inc/The",
-      "Ticker": "-",
-      "Identifier": "518439104",
-      "Weight": "0.0321694083",
-      "Market Value": "1048833.9",
-      "Shares Held": "12501.000000000000",
+      "Name": "Hormel Foods Corporation",
+      "Ticker": "HRL",
+      "Identifier": "",
+      "Weight": "0.004256",
+      "Market Value": "133033.5",
+      "Shares Held": "7191",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Brown-Forman Corporation Class B",
+      "Ticker": "BF-B",
+      "Identifier": "115637209",
+      "Weight": "0.003823",
+      "Market Value": "119492.15",
+      "Shares Held": "4369",
       "Asset Category": "EC"
     },
     {
-      "Name": "Eli Lilly & Co",
-      "Ticker": "LLY",
-      "Identifier": "532457108",
-      "Weight": "1.4093997219",
-      "Market Value": "45951302.32",
-      "Shares Held": "39998.000000000000",
-      "Asset Category": "EC"
+      "Name": "Skydance Corporation Class B",
+      "Ticker": "SKYD",
+      "Identifier": "",
+      "Weight": "0.003649",
+      "Market Value": "114047.52",
+      "Shares Held": "13449",
+      "Asset Category": ""
     },
     {
-      "Name": "Everest Group Ltd",
-      "Ticker": "EG",
-      "Identifier": "BMG3223R1088",
-      "Weight": "0.0238237134",
-      "Market Value": "776735.4",
-      "Shares Held": "2076.000000000000",
-      "Asset Category": "EC"
+      "Name": "News Corporation Class B",
+      "Ticker": "NWS",
+      "Identifier": "",
+      "Weight": "0.002833",
+      "Market Value": "88551.32",
+      "Shares Held": "2938",
+      "Asset Category": ""
     },
     {
-      "Name": "Garmin Ltd",
-      "Ticker": "GRMN",
-      "Identifier": "CH0114405324",
-      "Weight": "0.0746086051",
-      "Market Value": "2432498.4",
-      "Shares Held": "8280.000000000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "Flex Ltd",
-      "Ticker": "FLEX",
-      "Identifier": "SG9999000020",
-      "Weight": "0.0648969154",
-      "Market Value": "2115863.75",
-      "Shares Held": "18601.000000000000",
-      "Asset Category": "EC"
+      "Name": "DS Smith PLC Sponsored ADR",
+      "Ticker": "SMDS",
+      "Identifier": "",
+      "Weight": "0.001525",
+      "Market Value": "47652.64",
+      "Shares Held": "4685.60885",
+      "Asset Category": ""
     }
   ]
 }
