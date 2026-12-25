@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/COWG",
     "officialProductPage": "https://www.paceretfs.com/products/COWG",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 23 2026",
+    "productPageAsOf": "Dec 24 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926028995/0000894189-26-028995.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/COWG",
@@ -33,41 +33,41 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$39.43",
-    "value": 39.43,
-    "asOfDate": "Dec 23 2026"
+    "display": "$39.78",
+    "value": 39.78,
+    "asOfDate": "Dec 24 2026"
   },
   "marketPrice": {
-    "display": "$39.44",
-    "value": 39.44,
-    "asOfDate": "Dec 23 2026",
+    "display": "$39.79",
+    "value": 39.79,
+    "asOfDate": "Dec 24 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "0.01%",
-    "value": 0.01,
-    "asOfDate": "Dec 23 2026",
+    "display": "0.03%",
+    "value": 0.03,
+    "asOfDate": "Dec 24 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$2.37 B",
-    "value": 2373948825.92,
-    "asOfDate": "Dec 23 2026",
+    "display": "$2.40 B",
+    "value": 2397692560.71,
+    "asOfDate": "Dec 24 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
-    "sharesOutstanding": 60200000,
+    "sharesOutstanding": 60275000,
     "publishedTotalHoldings": 102,
-    "medianBidAskSpread": 0.000531
+    "medianBidAskSpread": 0.000529
   },
   "yields": {
     "dividendYield": 0.35,
     "dividendYieldText": "0.35%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
-    "secYield": 0.12,
-    "secYieldText": "0.12%",
-    "secYieldKind": "30 Day SEC Yield published on the official fund page as of Dec 23 2026"
+    "secYield": 0.14,
+    "secYieldText": "0.14%",
+    "secYieldKind": "30 Day SEC Yield published on the official fund page as of Dec 24 2026"
   },
   "returns": {
     "derivedFrom": "official Pacer ETFs NAV total returns as of the month end (product listing and fund page); null where Pacer publishes none",

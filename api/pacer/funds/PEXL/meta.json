@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/PEXL",
     "officialProductPage": "https://www.paceretfs.com/products/PEXL",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 23 2026",
+    "productPageAsOf": "Dec 24 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029023/0000894189-26-029023.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/PEXL",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$69.42",
-    "value": 69.42,
-    "asOfDate": "Dec 23 2026"
+    "display": "$69.66",
+    "value": 69.66,
+    "asOfDate": "Dec 24 2026"
   },
   "marketPrice": {
-    "display": "$69.45",
-    "value": 69.45,
-    "asOfDate": "Dec 23 2026",
+    "display": "$69.53",
+    "value": 69.53,
+    "asOfDate": "Dec 24 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "0.04%",
-    "value": 0.04,
-    "asOfDate": "Dec 23 2026",
+    "display": "-0.18%",
+    "value": -0.18,
+    "asOfDate": "Dec 24 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$51.37 M",
-    "value": 51369868.83,
-    "asOfDate": "Dec 23 2026",
+    "display": "$51.55 M",
+    "value": 51546544.1,
+    "asOfDate": "Dec 24 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 740000,
     "publishedTotalHoldings": 102,
-    "medianBidAskSpread": 0.002298
+    "medianBidAskSpread": 0.002296
   },
   "yields": {
     "dividendYield": 0.37,

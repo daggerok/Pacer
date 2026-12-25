@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/ODDS",
     "officialProductPage": "https://www.paceretfs.com/products/ODDS",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 23 2026",
+    "productPageAsOf": "Dec 24 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926028991/0000894189-26-028991.txt",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/ODDS",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$24.02",
-    "value": 24.02,
-    "asOfDate": "Dec 23 2026"
+    "display": "$24.22",
+    "value": 24.22,
+    "asOfDate": "Dec 24 2026"
   },
   "marketPrice": {
-    "display": "$23.98",
-    "value": 23.98,
-    "asOfDate": "Dec 23 2026",
+    "display": "$24.40",
+    "value": 24.4,
+    "asOfDate": "Dec 24 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.20%",
-    "value": -0.2,
-    "asOfDate": "Dec 23 2026",
+    "display": "0.71%",
+    "value": 0.71,
+    "asOfDate": "Dec 24 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$3.36 M",
-    "value": 3363181.22,
-    "asOfDate": "Dec 23 2026",
+    "display": "$3.39 M",
+    "value": 3391078.11,
+    "asOfDate": "Dec 24 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 140000,
     "publishedTotalHoldings": 47,
-    "medianBidAskSpread": 0.002982
+    "medianBidAskSpread": 0.002965
   },
   "yields": {
     "dividendYield": 0.76,
