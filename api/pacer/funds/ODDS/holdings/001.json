@@ -14,391 +14,391 @@
   ],
   "rows": [
     {
+      "Name": "NetEase Inc",
+      "Ticker": "NTES",
+      "Identifier": "64110W102",
+      "Weight": "4.8234704244",
+      "Market Value": "194307.66",
+      "Shares Held": "1458.000000000000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Nintendo Co Ltd",
+      "Ticker": "-",
+      "Identifier": "JP3756600007",
+      "Weight": "4.5469279106",
+      "Market Value": "183167.48",
+      "Shares Held": "3798.000000000000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "ROBLOX Corp",
+      "Ticker": "RBLX",
+      "Identifier": "771049103",
+      "Weight": "2.1598366072",
+      "Market Value": "87006.4",
+      "Shares Held": "2444.000000000000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Rush Street Interactive Inc",
+      "Ticker": "RSI",
+      "Identifier": "782011100",
+      "Weight": "3.2037791481",
+      "Market Value": "129060.36",
+      "Shares Held": "4796.000000000000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Rank Group PLC",
+      "Ticker": "-",
+      "Identifier": "GB00B1L5QH97",
+      "Weight": "0.6436825157",
+      "Market Value": "25929.97",
+      "Shares Held": "19905.000000000000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Nexon Co Ltd",
+      "Ticker": "-",
+      "Identifier": "JP3758190007",
+      "Weight": "1.2531932201",
+      "Market Value": "50483.37",
+      "Shares Held": "3214.000000000000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Playtech Plc",
+      "Ticker": "-",
+      "Identifier": "IM00B7S9G985",
+      "Weight": "2.1955303707",
+      "Market Value": "88444.28",
+      "Shares Held": "17359.000000000000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Pearl Abyss Corp",
+      "Ticker": "-",
+      "Identifier": "KR7263750002",
+      "Weight": "0.8856016718",
+      "Market Value": "35675.39",
+      "Shares Held": "1532.000000000000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Sportradar Group AG",
+      "Ticker": "SRAD",
+      "Identifier": "CH1134239669",
+      "Weight": "2.1342337518",
+      "Market Value": "85975.02",
+      "Shares Held": "5913.000000000000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Square Enix Holdings Co Ltd",
+      "Ticker": "-",
+      "Identifier": "JP3164630000",
+      "Weight": "1.1636939406",
+      "Market Value": "46878",
+      "Shares Held": "2700.000000000000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Take-Two Interactive Software",
+      "Ticker": "TTWO",
+      "Identifier": "874054109",
+      "Weight": "3.2502871875",
+      "Market Value": "130933.88",
+      "Shares Held": "539.000000000000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "U.S. Bank Money Market Deposit Account",
+      "Ticker": "-",
+      "Identifier": "8AMMF0A84",
+      "Weight": "0.0910480415",
+      "Market Value": "3667.76",
+      "Shares Held": "3667.760000000000",
+      "Asset Category": "STIV"
+    },
+    {
+      "Name": "Unity Software Inc",
+      "Ticker": "U",
+      "Identifier": "91332U101",
+      "Weight": "1.8655817571",
+      "Market Value": "75152.7",
+      "Shares Held": "2370.000000000000",
+      "Asset Category": "EC"
+    },
+    {
       "Name": "Tencent Holdings Ltd",
-      "Ticker": "700",
-      "Identifier": "",
-      "Weight": "8.264473",
-      "Market Value": "277949.22",
-      "Shares Held": "6040",
-      "Asset Category": ""
+      "Ticker": "-",
+      "Identifier": "KYG875721634",
+      "Weight": "8.2181231318",
+      "Market Value": "331057.13",
+      "Shares Held": "5463.000000000000",
+      "Asset Category": "EC"
     },
     {
-      "Name": "Evolution AB",
-      "Ticker": "EVO",
-      "Identifier": "",
-      "Weight": "7.974905",
-      "Market Value": "268210.51",
-      "Shares Held": "3104",
-      "Asset Category": ""
+      "Name": "Super Group SGHC Ltd",
+      "Ticker": "SGHC",
+      "Identifier": "GG00BMG42V42",
+      "Weight": "3.5323391137",
+      "Market Value": "142296",
+      "Shares Held": "10164.000000000000",
+      "Asset Category": "EC"
     },
     {
-      "Name": "DraftKings, Inc. Class A",
+      "Name": "Micro-Star International Co Lt",
+      "Ticker": "-",
+      "Identifier": "TW0002377009",
+      "Weight": "1.2359664389",
+      "Market Value": "49789.41",
+      "Shares Held": "11332.000000000000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Konami Group Corp",
+      "Ticker": "-",
+      "Identifier": "JP3300200007",
+      "Weight": "1.8406201026",
+      "Market Value": "74147.15",
+      "Shares Held": "572.000000000000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "DraftKings Inc",
       "Ticker": "DKNG",
       "Identifier": "26142V105",
-      "Weight": "7.758748",
-      "Market Value": "260940.75",
-      "Shares Held": "15127",
+      "Weight": "6.5694685912",
+      "Market Value": "264643.08",
+      "Shares Held": "11271.000000000000",
       "Asset Category": "EC"
     },
     {
-      "Name": "Flutter Entertainment Plc",
-      "Ticker": "FLUT",
-      "Identifier": "IE00BWT6H894",
-      "Weight": "6.953562",
-      "Market Value": "233860.88",
-      "Shares Held": "3223",
+      "Name": "Electronic Arts Inc",
+      "Ticker": "-",
+      "Identifier": "285512109",
+      "Weight": "3.5841634357",
+      "Market Value": "144383.68",
+      "Shares Held": "688.000000000000",
       "Asset Category": "EC"
     },
     {
-      "Name": "Nintendo Co., Ltd.",
-      "Ticker": "7974",
-      "Identifier": "",
-      "Weight": "5.737258",
-      "Market Value": "192954.37",
-      "Shares Held": "3388",
-      "Asset Category": ""
+      "Name": "GameStop Corp",
+      "Ticker": "GME",
+      "Identifier": "36467W109",
+      "Weight": "1.4821912974",
+      "Market Value": "59708.28",
+      "Shares Held": "2749.000000000000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Capcom Co Ltd",
+      "Ticker": "-",
+      "Identifier": "JP3218900003",
+      "Weight": "1.7538986155",
+      "Market Value": "70653.68",
+      "Shares Held": "2838.000000000000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Aristocrat Leisure Ltd",
+      "Ticker": "-",
+      "Identifier": "AU000000ALL7",
+      "Weight": "2.7387811692",
+      "Market Value": "110328.48",
+      "Shares Held": "2451.000000000000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Jumbo Interactive Ltd",
+      "Ticker": "-",
+      "Identifier": "AU000000JIN0",
+      "Weight": "0.8461192875",
+      "Market Value": "34084.89",
+      "Shares Held": "6703.000000000000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "International Games System Co",
+      "Ticker": "-",
+      "Identifier": "TW0003293007",
+      "Weight": "1.4239333699",
+      "Market Value": "57361.43",
+      "Shares Held": "2389.000000000000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "CD Projekt SA",
+      "Ticker": "-",
+      "Identifier": "PLOPTTC00011",
+      "Weight": "1.3704880484",
+      "Market Value": "55208.45",
+      "Shares Held": "827.000000000000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Bandai Namco Holdings Inc",
+      "Ticker": "-",
+      "Identifier": "JP3778630008",
+      "Weight": "2.1348521147",
+      "Market Value": "85999.93",
+      "Shares Held": "2971.000000000000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Evoke PLC",
+      "Ticker": "-",
+      "Identifier": "GI000A0F6407",
+      "Weight": "0.7533345672",
+      "Market Value": "30347.17",
+      "Shares Held": "50732.000000000000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Kingsoft Corp Ltd",
+      "Ticker": "-",
+      "Identifier": "G5264Y108",
+      "Weight": "1.2552804121",
+      "Market Value": "50567.45",
+      "Shares Held": "14818.000000000000",
+      "Asset Category": "EC"
     },
     {
       "Name": "Entain PLC",
-      "Ticker": "ENT",
-      "Identifier": "",
-      "Weight": "4.204769",
-      "Market Value": "141414",
-      "Shares Held": "22858",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Netease Inc Sponsored ADR",
-      "Ticker": "NTES",
-      "Identifier": "64110W102",
-      "Weight": "4.196696",
-      "Market Value": "141142.5",
-      "Shares Held": "1275",
+      "Ticker": "-",
+      "Identifier": "IM00B5VQMV65",
+      "Weight": "3.8945466102",
+      "Market Value": "156887.09",
+      "Shares Held": "21533.000000000000",
       "Asset Category": "EC"
     },
     {
-      "Name": "Roblox Corp. Class A",
-      "Ticker": "RBLX",
-      "Identifier": "771049103",
-      "Weight": "3.847563",
-      "Market Value": "129400.5",
-      "Shares Held": "1686",
+      "Name": "Krafton Inc",
+      "Ticker": "-",
+      "Identifier": "KR7259960003",
+      "Weight": "1.3750901479",
+      "Market Value": "55393.84",
+      "Shares Held": "325.000000000000",
       "Asset Category": "EC"
     },
     {
-      "Name": "Super Group (SGHC) Limited",
-      "Ticker": "SGHC",
-      "Identifier": "GG00BMG42V42",
-      "Weight": "3.692259",
-      "Market Value": "124177.35",
-      "Shares Held": "10659",
+      "Name": "Modern Times Group MTG AB",
+      "Ticker": "-",
+      "Identifier": "W56523231",
+      "Weight": "1.0636747964",
+      "Market Value": "42848.85",
+      "Shares Held": "3130.000000000000",
       "Asset Category": "EC"
     },
     {
-      "Name": "Bandai Namco Holdings Inc.",
-      "Ticker": "7832",
-      "Identifier": "",
-      "Weight": "2.806427",
-      "Market Value": "94385.23",
-      "Shares Held": "2113",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Genius Sports Limited",
-      "Ticker": "GENI",
-      "Identifier": "GG00BMF1JR16",
-      "Weight": "2.5798",
-      "Market Value": "86763.36",
-      "Shares Held": "13008",
+      "Name": "Better Collective A/S",
+      "Ticker": "-",
+      "Identifier": "DK0060952240",
+      "Weight": "0.8936451061",
+      "Market Value": "35999.41",
+      "Shares Held": "2843.000000000000",
       "Asset Category": "EC"
     },
     {
-      "Name": "Take-Two Interactive Software, Inc.",
-      "Ticker": "TTWO",
-      "Identifier": "874054109",
-      "Weight": "2.550793",
-      "Market Value": "85787.8",
-      "Shares Held": "406",
+      "Name": "Evolution AB",
+      "Ticker": "-",
+      "Identifier": "SE0012673267",
+      "Weight": "8.064428797",
+      "Market Value": "324865.74",
+      "Shares Held": "4256.000000000000",
       "Asset Category": "EC"
     },
     {
-      "Name": "Aristocrat Leisure Limited",
-      "Ticker": "ALL",
-      "Identifier": "",
-      "Weight": "2.516699",
-      "Market Value": "84641.14",
-      "Shares Held": "1856",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Sportradar Group AG Class A",
-      "Ticker": "SRAD",
-      "Identifier": "CH1134239669",
-      "Weight": "2.514045",
-      "Market Value": "84551.88",
-      "Shares Held": "6324",
+      "Name": "China Ruyi Holdings Ltd",
+      "Ticker": "-",
+      "Identifier": "BMG4404N1149",
+      "Weight": "1.1100043521",
+      "Market Value": "44715.18",
+      "Shares Held": "243499.000000000000",
       "Asset Category": "EC"
     },
     {
-      "Name": "Playtech PLC",
-      "Ticker": "PTEC",
-      "Identifier": "",
-      "Weight": "2.348134",
-      "Market Value": "78972",
-      "Shares Held": "16604",
-      "Asset Category": ""
-    },
-    {
-      "Name": "KONAMI Group Corporation",
-      "Ticker": "9766",
-      "Identifier": "",
-      "Weight": "2.158334",
-      "Market Value": "72588.67",
-      "Shares Held": "368",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Betsson AB Class B",
-      "Ticker": "BETS_B",
-      "Identifier": "",
-      "Weight": "2.13903",
-      "Market Value": "71939.46",
-      "Shares Held": "7331",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Unity Software, Inc.",
-      "Ticker": "U",
-      "Identifier": "91332U101",
-      "Weight": "2.115893",
-      "Market Value": "71161.3",
-      "Shares Held": "1385",
+      "Name": "Kambi Group PLC",
+      "Ticker": "-",
+      "Identifier": "MT0000780107",
+      "Weight": "0.9988256318",
+      "Market Value": "40236.48",
+      "Shares Held": "2181.000000000000",
       "Asset Category": "EC"
     },
     {
-      "Name": "Rush Street Interactive, Inc. Class A",
-      "Ticker": "RSI",
-      "Identifier": "782011100",
-      "Weight": "1.963099",
-      "Market Value": "66022.58",
-      "Shares Held": "5122",
+      "Name": "Betsson AB",
+      "Ticker": "-",
+      "Identifier": "SE0022726485",
+      "Weight": "1.7906794167",
+      "Market Value": "72135.35",
+      "Shares Held": "7472.000000000000",
       "Asset Category": "EC"
     },
     {
       "Name": "Hacksaw AB",
-      "Ticker": "HACK",
-      "Identifier": "",
-      "Weight": "1.780754",
-      "Market Value": "59890",
-      "Shares Held": "11208",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Ballys Intralot S.A.",
-      "Ticker": "BYLOT",
-      "Identifier": "",
-      "Weight": "1.635422",
-      "Market Value": "55002.21",
-      "Shares Held": "53615",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Capcom Co., Ltd.",
-      "Ticker": "9697",
-      "Identifier": "",
-      "Weight": "1.364557",
-      "Market Value": "45892.54",
-      "Shares Held": "1605",
-      "Asset Category": ""
-    },
-    {
-      "Name": "GameStop Corp. Class A",
-      "Ticker": "GME",
-      "Identifier": "36467W109",
-      "Weight": "1.352779",
-      "Market Value": "45496.4",
-      "Shares Held": "2126",
+      "Ticker": "-",
+      "Identifier": "SE0025138357",
+      "Weight": "2.110572124",
+      "Market Value": "85021.84",
+      "Shares Held": "11043.000000000000",
       "Asset Category": "EC"
     },
     {
-      "Name": "International Games System Co., Ltd.",
-      "Ticker": "3293",
-      "Identifier": "",
-      "Weight": "1.324587",
-      "Market Value": "44548.26",
-      "Shares Held": "1816",
-      "Asset Category": ""
+      "Name": "Flutter Entertainment PLC",
+      "Ticker": "FLUT",
+      "Identifier": "IE00BWT6H894",
+      "Weight": "7.4532906389",
+      "Market Value": "300246.78",
+      "Shares Held": "2874.000000000000",
+      "Asset Category": "EC"
     },
     {
-      "Name": "CD PROJEKT RED Spolka Akcyjna",
-      "Ticker": "CDR",
-      "Identifier": "",
-      "Weight": "1.185501",
-      "Market Value": "39870.54",
-      "Shares Held": "536",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Square Enix Holdings Co., Ltd.",
-      "Ticker": "9684",
-      "Identifier": "",
-      "Weight": "1.119943",
-      "Market Value": "37665.7",
-      "Shares Held": "1697",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Krafton, Inc.",
-      "Ticker": "259960",
-      "Identifier": "",
-      "Weight": "1.044378",
-      "Market Value": "35124.33",
-      "Shares Held": "234",
-      "Asset Category": ""
-    },
-    {
-      "Name": "NEXON Co., Ltd.",
-      "Ticker": "3659",
-      "Identifier": "",
-      "Weight": "1.042198",
-      "Market Value": "35051.02",
-      "Shares Held": "1661",
-      "Asset Category": ""
-    },
-    {
-      "Name": "XD, Inc.",
-      "Ticker": "2400",
-      "Identifier": "",
-      "Weight": "1.013873",
-      "Market Value": "34098.4",
-      "Shares Held": "5791",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Micro-Star International Co., Ltd.",
-      "Ticker": "2377",
-      "Identifier": "",
-      "Weight": "0.979523",
-      "Market Value": "32943.14",
-      "Shares Held": "8486",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Kambi Group plc Class B",
-      "Ticker": "KAMBI",
-      "Identifier": "",
-      "Weight": "0.930881",
-      "Market Value": "31307.23",
-      "Shares Held": "1905",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Kingsoft Corporation Ltd",
-      "Ticker": "3888",
-      "Identifier": "",
-      "Weight": "0.893609",
-      "Market Value": "30053.69",
-      "Shares Held": "11624",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Jumbo Interactive Limited",
-      "Ticker": "JIN",
-      "Identifier": "",
-      "Weight": "0.885326",
-      "Market Value": "29775.13",
-      "Shares Held": "6185",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Koei Tecmo Holdings Co., Ltd.",
-      "Ticker": "3635",
-      "Identifier": "",
-      "Weight": "0.860338",
-      "Market Value": "28934.71",
-      "Shares Held": "2238",
-      "Asset Category": ""
-    },
-    {
-      "Name": "China Ruyi Holdings Limited",
-      "Ticker": "136",
-      "Identifier": "",
-      "Weight": "0.837115",
-      "Market Value": "28153.69",
-      "Shares Held": "189368",
-      "Asset Category": ""
+      "Name": "Genius Sports Ltd",
+      "Ticker": "GENI",
+      "Identifier": "GG00BMF1JR16",
+      "Weight": "2.2565109815",
+      "Market Value": "90900.81",
+      "Shares Held": "13117.000000000000",
+      "Asset Category": "EC"
     },
     {
       "Name": "Vivendi SE",
-      "Ticker": "VIV",
-      "Identifier": "",
-      "Weight": "0.834175",
-      "Market Value": "28054.82",
-      "Shares Held": "15332",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Embracer Group AB Class B",
-      "Ticker": "EMBRAC_B",
-      "Identifier": "",
-      "Weight": "0.833974",
-      "Market Value": "28048.05",
-      "Shares Held": "2715",
-      "Asset Category": ""
-    },
-    {
-      "Name": "NC Corporation",
-      "Ticker": "036570",
-      "Identifier": "",
-      "Weight": "0.808377",
-      "Market Value": "27187.19",
-      "Shares Held": "197",
-      "Asset Category": ""
-    },
-    {
-      "Name": "PearlAbyss Corp.",
-      "Ticker": "263750",
-      "Identifier": "",
-      "Weight": "0.689341",
-      "Market Value": "23183.79",
-      "Shares Held": "1065",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Rank Group Plc",
-      "Ticker": "RNK",
-      "Identifier": "",
-      "Weight": "0.687198",
-      "Market Value": "23111.7",
-      "Shares Held": "22318",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Evoke plc",
-      "Ticker": "EVOK",
-      "Identifier": "",
-      "Weight": "0.680206",
-      "Market Value": "22876.55",
-      "Shares Held": "40818",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Better Collective A/S",
-      "Ticker": "BETCO",
-      "Identifier": "",
-      "Weight": "0.671858",
-      "Market Value": "22595.79",
-      "Shares Held": "4094",
-      "Asset Category": ""
-    },
-    {
-      "Name": "U.S. Dollar",
       "Ticker": "-",
-      "Identifier": "",
-      "Weight": "0.221601",
-      "Market Value": "7452.84",
-      "Shares Held": "7452.84",
-      "Asset Category": ""
+      "Identifier": "FR0000127771",
+      "Weight": "0.7847658219",
+      "Market Value": "31613.34",
+      "Shares Held": "17216.000000000000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "XD Inc",
+      "Ticker": "-",
+      "Identifier": "G9830N109",
+      "Weight": "1.0272839784",
+      "Market Value": "41382.89",
+      "Shares Held": "6826.000000000000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "NC Corp",
+      "Ticker": "-",
+      "Identifier": "KR7036570000",
+      "Weight": "1.0452601925",
+      "Market Value": "42107.04",
+      "Shares Held": "256.000000000000",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Mount Vernon Liquid Assets Portfolio, LLC",
+      "Ticker": "-",
+      "Identifier": "990VR1110",
+      "Weight": "8.1827272549",
+      "Market Value": "329631.25",
+      "Shares Held": "329631.250000000000",
+      "Asset Category": "STIV"
     }
   ]
 }

@@ -288,11 +288,12 @@
       "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 30,
-    "asOfDate": "2026-12-23",
-    "asOf": "Dec 23 2026",
-    "source": "TradingView",
-    "publishedTotalHoldings": 30
+    "totalRows": 32,
+    "asOfDate": "2026-07-31",
+    "asOf": "Jul 31 2026",
+    "source": "SEC EDGAR Form N-PORT-P (accession 0000894189-26-029007, report period 2026-07-31)",
+    "marketValueBasis": "SEC Form N-PORT-P reported value (valUSD)",
+    "publishedTotalHoldings": 37
   },
   "history": {
     "pages": [
