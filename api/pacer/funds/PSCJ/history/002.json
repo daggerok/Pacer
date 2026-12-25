@@ -2,7 +2,7 @@
   "ticker": "PSCJ",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1377,
+  "totalRows": 1378,
   "headers": [
     "Date",
     "Close",
@@ -2270,6 +2270,12 @@
       "Date": "Dec 23 2026",
       "Close": "31.576000213623047",
       "Adj Close": "31.58",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 24 2026",
+      "Close": "31.72599983215332",
+      "Adj Close": "31.73",
       "Volume": "100"
     }
   ]

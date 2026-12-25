@@ -2,7 +2,7 @@
   "ticker": "QSIX",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 565,
+  "totalRows": 566,
   "headers": [
     "Date",
     "Close",
@@ -3399,6 +3399,12 @@
       "Close": "39.65800094604492",
       "Adj Close": "39.66",
       "Volume": "700"
+    },
+    {
+      "Date": "Dec 24 2026",
+      "Close": "39.823001861572266",
+      "Adj Close": "39.82",
+      "Volume": "100"
     }
   ]
 }

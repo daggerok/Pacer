@@ -38,9 +38,9 @@
     "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$27.17",
-    "value": 27.173,
-    "asOfDate": "Dec 24 2026",
+    "display": "$26.95",
+    "value": 26.95,
+    "asOfDate": "Dec 23 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
@@ -61,8 +61,8 @@
     "medianBidAskSpread": 0.001505
   },
   "yields": {
-    "dividendYield": 0.64,
-    "dividendYieldText": "0.64%",
+    "dividendYield": 0.63,
+    "dividendYieldText": "0.63%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
     "secYield": 0.76,
@@ -196,8 +196,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 410,
-    "asOf": "Dec 23 2026",
+    "totalRows": 411,
+    "asOf": "Dec 24 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

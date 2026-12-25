@@ -2,7 +2,7 @@
   "ticker": "GLBL",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 420,
+  "totalRows": 421,
   "headers": [
     "Date",
     "Close",
@@ -2528,6 +2528,12 @@
       "Date": "Dec 23 2026",
       "Close": "27.253999710083008",
       "Adj Close": "27.25",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 24 2026",
+      "Close": "27.405000686645508",
+      "Adj Close": "27.41",
       "Volume": "100"
     }
   ]
