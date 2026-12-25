@@ -49,6 +49,7 @@ import {
   parseCatalogText,
   parseChart,
   parseDistributionsTable,
+  withoutBadDistributionDates,
   parseFundDetails,
   parseFundName,
   parseNportFiling,
@@ -560,6 +561,17 @@ describe('parsing 2', () => {
     const zero = toTextLines(['| Ex Date | Record Date | Pay Date | Total Distributions |', '| --- |', '| 9/3/2026 | 9/3/2026 | 9/8/2026 | $0 |', '| 6/4/2026 | 6/4/2026 | 6/8/2026 | $0.5 |'].join('\n'));
     expect(parseDistributionsTable(zero).map((row) => row.amount)).toEqual([0.5]);
     expect(parseDistributionsTable(toTextLines('nothing'))).toEqual([]);
+  });
+
+  test('a distribution date more than one year ahead is left out and named, also in published rows (USAI 12/22/2922)', () => {
+    const now = Date.UTC(2026, 11, 24), dropped: string[] = [];
+    const lines = toTextLines(['| Ex Date | Record Date | Pay Date | Total Distributions |', '| --- |', '| 12/22/2922 | 12/22/2026 | 12/29/2026 | $0.12 |', '| 1/21/2027 | 1/21/2027 | 1/27/2027 | $0.13 |', '| 11/25/2026 | 11/25/2026 | 12/2/2026 | $0.16 |'].join('\n'));
+    expect(parseDistributionsTable(lines, dropped, now).map((row) => row.amount)).toEqual([0.16, 0.13]);
+    expect(dropped).toEqual(['12/22/2922']);
+    const meta = { ticker: 'USAI', distributions: { frequency: 'Monthly', rows: [['11/25/2026', '0.16'], ['12/22/2922', '0.12']] } };
+    expect(rowFromMeta(withoutBadDistributionDates(meta, now)).distributions).toEqual({ frequency: 'Monthly', exDate: '11/25/2026', dividend: '0.16' });
+    const good = { ticker: 'AAA', distributions: { rows: [['11/25/2026', '0.16']] } };
+    expect(withoutBadDistributionDates(good, now)).toBe(good);
   });
 
   test('Yahoo chart and SEC EDGAR payloads', () => {
