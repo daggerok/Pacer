@@ -464,6 +464,8 @@ export type ProductPageSummary = {
   officialReturns: OfficialReturns;
   topHoldings: TopHoldings;
   distributions: Distribution[];
+  /** Ex-dates more than one year ahead, left out of `distributions`. */
+  droppedDates: string[];
   /** Which sections of the page are present at all (a heading or labelled row), whether or not their values parsed. */
   sections: PageSections;
   /** True only when the Fund Details pricing block AND both performance tables are present: such a page has loaded fully. */
@@ -1241,8 +1243,24 @@ export function parseTopHoldings(lines: TextLine[]): TopHoldings {
   return { asOfDate, rows, total };
 }
 
-/** Distributions table: Ex Date | Record Date | Pay Date | Total Distributions | ... -> ascending {epoch, amount}. */
-export function parseDistributionsTable(lines: TextLine[]): Distribution[] {
+/** False for a distribution date more than one year ahead: a typo of the source (USAI 12/22/2922, review B-29). */
+export function plausibleDistributionDate(value: unknown, now: number = Date.now()): boolean {
+  const epoch = isoToEpoch(toIsoDate(value));
+  return epoch === null || epoch * 1000 <= now + 366 * 86_400_000;
+}
+
+/** A published meta.json without the distribution rows of an impossible date, so an older feed never brings one back. */
+export function withoutBadDistributionDates(meta: JsonRecord, now: number = Date.now()): JsonRecord {
+  const rows = meta?.distributions?.rows;
+  if (!Array.isArray(rows) || rows.every((row) => plausibleDistributionDate(row?.[0], now))) return meta;
+  return { ...meta, distributions: { ...meta.distributions, rows: rows.filter((row: unknown[]) => plausibleDistributionDate(row?.[0], now)) } };
+}
+
+/**
+ * Distributions table: Ex Date | Record Date | Pay Date | Total Distributions | ... -> ascending {epoch, amount}.
+ * A row whose ex-date is more than one year ahead is left out and its date goes to `dropped`.
+ */
+export function parseDistributionsTable(lines: TextLine[], dropped: string[] = [], now: number = Date.now()): Distribution[] {
   const header = lines.findIndex((line) => line.cells.length >= 4 && /^ex[- ]?date$/i.test(line.cells[0]));
   if (header < 0) return [];
   const totalIndex = lines[header].cells.findIndex((cell) => /^total distributions?$/i.test(cell));
@@ -1253,6 +1271,7 @@ export function parseDistributionsTable(lines: TextLine[]): Distribution[] {
     const epoch = isoToEpoch(toIsoDate(line.cells[0]));
     const amount = numberOrNull(line.cells[totalIndex] ?? '');
     if (epoch === null || amount === null || amount <= 0) continue;
+    if (!plausibleDistributionDate(line.cells[0], now)) { dropped.push(line.cells[0]); continue; }
     result.push({ epoch, amount: round(amount, 6) });
   }
   result.sort((a, b) => a.epoch - b.epoch);
@@ -1279,7 +1298,8 @@ export function parseProductPage(text: string, ticker: string): ProductPageSumma
   const monthEnd = parseRecentPerformance(lines);
   const quarterEnd = parseQuarterPerformance(lines);
   const topHoldings = parseTopHoldings(lines);
-  const distributions = parseDistributionsTable(lines);
+  const droppedDates: string[] = [];
+  const distributions = parseDistributionsTable(lines, droppedDates);
   // Page-loaded check: the Fund Details pricing block (NAV, Market Price, Net Assets and its last row, Premium/Discount) and BOTH
   // performance tables (Recent Investment Performance, Performance (%)) must be present. A page missing any of them came
   // back partial (rendering proxy), so what it lacks is unknown, not an honest absence.
@@ -1312,6 +1332,7 @@ export function parseProductPage(text: string, ticker: string): ProductPageSumma
     officialReturns: { monthEnd, quarterEnd },
     topHoldings,
     distributions,
+    droppedDates,
   };
 }
 
@@ -1785,6 +1806,12 @@ export function rowFromMeta(meta: JsonRecord): JsonRecord {
 /** Published index rows plus rows rebuilt from each fund's meta.json for funds the index forgot. */
 async function readKnownFunds(previous: Map<string, JsonRecord>): Promise<Map<string, JsonRecord>> {
   const known = new Map(previous);
+  // an impossible ex-date of a published row goes back to the newest good payment of the fund's meta.json (review B-29)
+  for (const [ticker, row] of known) {
+    if (plausibleDistributionDate(row.distributions?.exDate)) continue;
+    const meta = await readPreviousMeta(ticker);
+    known.set(ticker, { ...row, distributions: meta ? rowFromMeta(meta).distributions : { ...row.distributions, exDate: '—', dividend: '—' } });
+  }
   let dirs: string[] = [];
   try { dirs = await outputReadDir(new URL('funds/', API_ROOT)); } catch { return known; }
   for (const dir of dirs) {
@@ -1798,7 +1825,7 @@ async function readKnownFunds(previous: Map<string, JsonRecord>): Promise<Map<st
 
 async function readPreviousMeta(ticker: string): Promise<JsonRecord | null> {
   try {
-    return JSON.parse(await readFile(new URL(`funds/${ticker}/meta.json`, API_ROOT), 'utf8')) as JsonRecord;
+    return withoutBadDistributionDates(JSON.parse(await readFile(new URL(`funds/${ticker}/meta.json`, API_ROOT), 'utf8')) as JsonRecord);
   } catch {
     return null;
   }
@@ -2086,6 +2113,7 @@ async function processFund(fund: CatalogFund, config: UpdaterConfig, previous: J
         await mkdir(raw, { recursive: true });
         await writeFile(new URL(`${fund.ticker}-fund-page.${page.via === 'proxy' ? 'md' : 'html'}`, raw), page.text, 'utf8');
       }
+      if (summary.droppedDates.length) console.warn(`[ ${'product'.padEnd(9)} ] ${fund.ticker}: distribution date ${summary.droppedDates.join(', ')} is more than one year ahead, left out`);
       if (summary.name) fund.name = summary.name;
       if (summary.cusip) fund.cusip = summary.cusip;
       if (summary.isin) fund.isin = summary.isin;
