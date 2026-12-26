@@ -1,5 +1,6 @@
 // Bun's test runner provides these globals at runtime.
 /// <reference types="bun" />
+import { pathToFileURL } from 'node:url';
 import { afterEach, beforeEach, describe, expect, test } from 'bun:test';
 import { spawnSync } from 'node:child_process';
 import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
@@ -305,8 +306,8 @@ afterEach(() => {
   if (realTz === undefined) delete process.env.TZ; else process.env.TZ = realTz;
 });
 
-const file = (): Record<string, string> => JSON.parse(readFileSync(new URL('./update-data.config.json', import.meta.url), 'utf8'));
-const source = new URL('./update-data.ts', import.meta.url).pathname;
+const file = (): Record<string, string> => JSON.parse(readFileSync(new URL('./update-data.config.json', pathToFileURL(__filename).href), 'utf8'));
+const source = new URL('./update-data.ts', pathToFileURL(__filename).href).pathname;
 const day = 86_400;
 
 // ---------------------------------------------------------------------------
@@ -343,7 +344,7 @@ describe('controls', () => {
     expect(() => resolveControls({}, {}, {}, { MAX_RETRIES: '0' })).toThrow();
     expect(() => resolveControls({}, 'not an object')).toThrow();
     expect(resolveControls(file(), {}, {}, { HISTORY_RANGE: '5Y' }).HISTORY_RANGE).toBe('5Y');
-    expect([...readConfig({ TICKERS: 'aaa, bbb' }).tickers!]).toEqual(['AAA', 'BBB']);
+    expect(Array.from(readConfig({ TICKERS: 'aaa, bbb' }).tickers!)).toEqual(['AAA', 'BBB']);
 
     expect(parseRange('', 'X')).toBeUndefined();
     expect(parseRange('0.1%:0.5%', 'X')).toEqual({ min: 0.1, max: 0.5 });
@@ -879,8 +880,8 @@ function withFeed(body: (feed: Feed) => void): void {
   const root = mkdtempSync(join(tmpdir(), 'pacer-feed-'));
   try {
     mkdirSync(join(root, 'scripts'));
-    copyFileSync(new URL('./update-data.ts', import.meta.url), join(root, 'scripts/update-data.ts'));
-    copyFileSync(new URL('./update-data.config.json', import.meta.url), join(root, 'scripts/update-data.config.json'));
+    copyFileSync(new URL('./update-data.ts', pathToFileURL(__filename).href), join(root, 'scripts/update-data.ts'));
+    copyFileSync(new URL('./update-data.config.json', pathToFileURL(__filename).href), join(root, 'scripts/update-data.config.json'));
     writeFileSync(join(root, 'preload.ts'), MOCK_PRELOAD);
     const api = join(root, 'api/pacer');
     const walk = (dir: string, into: Snapshot): Snapshot => {
@@ -1037,8 +1038,8 @@ describe('pipeline', () => {
       expect(first.size).toBeGreaterThan(6);
       expect(feed.run().status).toBe(0);
       const second = feed.snapshot();
-      expect([...second.keys()]).toEqual([...first.keys()]);
-      for (const [path, content] of first) expect([path, second.get(path)]).toEqual([path, content]);
+      expect(Array.from(second.keys())).toEqual(Array.from(first.keys()));
+      for (const [path, content] of Array.from(first)) expect([path, second.get(path)]).toEqual([path, content]);
     });
     expect(samePublishedContent('{"a":1,"generatedAt":"x"}', { a: 1, generatedAt: 'y' })).toBe(true);
     expect(samePublishedContent('{"cursor":null,"savedAt":"x"}', { cursor: null, savedAt: 'y' })).toBe(true);
@@ -1195,7 +1196,7 @@ describe('pipeline 3', () => {
     withFeed((feed) => {
       expect(feed.run().status).toBe(0);
       const published = feed.snapshot();
-      const texts = (snap: Snapshot) => [...snap].map(([path, content]) => [path, content.text]);
+      const texts = (snap: Snapshot) => Array.from(snap).map(([path, content]) => [path, content.text]);
       const meta = JSON.parse(feed.read('funds/COWZ/meta.json'));
       expect(meta).toMatchObject({ marketPrice: { value: 66.76, source: expect.stringContaining('official fund page Market Price') }, yields: { secYield: 1.63 }, returns: { derivedFrom: expect.stringContaining('official') } });
 
@@ -1313,7 +1314,7 @@ describe('pipeline 4', () => {
       // candles.json follows the same rule: the 400-bar funds keep their candles, QFHD (listed 20 days ago) takes the 2-bar answer
       const candlesAfter = JSON.parse(feed.read('candles.json')).candles;
       expect([candlesAfter.COWZ, candlesAfter.PSFF]).toEqual([candlesFirst.COWZ, candlesFirst.PSFF]);
-      const withoutRanges = (snapshot: ReturnType<Feed['snapshot']>) => new Map([...snapshot].filter(([path]) => path !== '/ranges.json' && path !== '/candles.json'));
+      const withoutRanges = (snapshot: ReturnType<Feed['snapshot']>) => new Map(Array.from(snapshot).filter(([path]) => path !== '/ranges.json' && path !== '/candles.json'));
       expect(withoutRanges(feed.snapshot())).toEqual(withoutRanges(first));
       first = feed.snapshot();
       const lone = feed.run({ MOCK_CHART_LONE: '1' });
