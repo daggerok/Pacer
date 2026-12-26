@@ -4,7 +4,7 @@
 import { readFile as outputReadFile, readdir as outputReadDir } from 'node:fs/promises';
 import { createHash as outputCreateHash } from 'node:crypto';
 import { join as outputJoin } from 'node:path';
-import { fileURLToPath as outputFileURLToPath } from 'node:url';
+import { fileURLToPath as outputFileURLToPath, pathToFileURL } from 'node:url';
 
 // Console presentation; no changes to provider requests or persisted data.
 /** Presentation only: no requests, writes, filtering, or changes to updater state. */
@@ -96,11 +96,11 @@ function outputConfigEntries(config: Record<string, any>): [string, string][] {
     } else if (['AUM', 'TER', 'DIVIDEND_YIELD', 'SEC_YIELD'].includes(name)) {
       values.set(name, range(value));
     } else {
-      values.set(name, value instanceof Set ? [...value].join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
+      values.set(name, value instanceof Set ? Array.from(value).join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
     }
   }
   const first = ['MAX_FETCHES', 'REQUEST_SLEEP', 'CONCURRENCY'];
-  return [...values].sort(([a], [b]) => {
+  return Array.from(values).sort(([a], [b]) => {
     const ai = first.indexOf(a), bi = first.indexOf(b);
     return (ai < 0 ? first.length : ai) - (bi < 0 ? first.length : bi) || a.localeCompare(b);
   });
@@ -283,7 +283,7 @@ function outputCreateReporter(root: URL | string, total: number) {
     /** First [ done ] line: the statuses of every fund line this reporter printed. */
     summary(startedAt: number): string {
       const order = ['updated', 'unchanged', 'kept', 'skipped', 'failed'];
-      const statuses = [...order, ...[...tally.keys()].filter(status => !order.includes(status))];
+      const statuses = [...order, ...Array.from(tally.keys()).filter(status => !order.includes(status))];
       return `[ done      ] ${completed} fund${completed === 1 ? '' : 's'}: ${statuses.map(status => `${tally.get(status) ?? 0} ${status}`).join(', ')} in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`;
     },
   };
@@ -343,7 +343,7 @@ const BROWSER_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 export const FETCH_TIMEOUT_MS = 45_000; // covers headers and body
 const PROXY_SLEEP_SECONDS = 3.2; // r.jina.ai anonymous tier is ~20 requests per minute
 
-const API_ROOT = new URL('../api/pacer/', import.meta.url);
+const API_ROOT = new URL('../api/pacer/', pathToFileURL(__filename).href);
 const INDEX_FILE = new URL('index.json', API_ROOT);
 const STATE_FILE = new URL('update-state.json', API_ROOT);
 
@@ -920,7 +920,7 @@ const THEME_HEADING = /^##\s+\*\*!\[[^\]]*\]\([^)]*\)[ \t]*\r?\n[ \t]*([^*\r\n]+
 export function parseCatalogText(text: string): CatalogFund[] {
   const source = htmlToText(stripProxyPreamble(text));
   const funds = new Map<string, CatalogFund>();
-  const themes = [...source.matchAll(THEME_HEADING)];
+  const themes = Array.from(source.matchAll(THEME_HEADING));
   themes.forEach((theme, index) => {
     const section = source.slice((theme.index ?? 0) + theme[0].length, themes[index + 1]?.index ?? source.length);
     const category = cleanText(theme[1]);
@@ -960,8 +960,8 @@ export function parseCatalogText(text: string): CatalogFund[] {
     }
   });
   // Series listing: `#### [TICKER](url)` followed by the `[Fund name](url)` link.
-  const series = [...source.matchAll(/^##\s+(Pacer[^\n]*?\bSeries)\s*$/gm)];
-  for (const match of source.matchAll(/####\s+\[([A-Z][A-Z0-9.]{0,5})\]\((https?:\/\/[^)\s]+)\)\s*\n+\s*\[([^\]]+)\]\(/g)) {
+  const series = Array.from(source.matchAll(/^##\s+(Pacer[^\n]*?\bSeries)\s*$/gm));
+  for (const match of Array.from(source.matchAll(/####\s+\[([A-Z][A-Z0-9.]{0,5})\]\((https?:\/\/[^)\s]+)\)\s*\n+\s*\[([^\]]+)\]\(/g))) {
     const ticker = sanitizeTicker(match[1]);
     if (!ticker || funds.has(ticker)) continue;
     const heading = [...series].reverse().find((item) => (item.index ?? 0) < (match.index ?? 0));
@@ -969,7 +969,7 @@ export function parseCatalogText(text: string): CatalogFund[] {
     funds.set(ticker, catalogFund(ticker, cleanText(match[3]), label || 'ETF', canonicalFundPage(match[2], ticker)));
   }
   if (!funds.size) throw new Error('Pacer product listing: no ETF rows found');
-  return [...funds.values()].sort((a, b) => a.ticker.localeCompare(b.ticker));
+  return Array.from(funds.values()).sort((a, b) => a.ticker.localeCompare(b.ticker));
 }
 
 // ---------------------------------------------------------------------------
@@ -1807,7 +1807,7 @@ export function rowFromMeta(meta: JsonRecord): JsonRecord {
 async function readKnownFunds(previous: Map<string, JsonRecord>): Promise<Map<string, JsonRecord>> {
   const known = new Map(previous);
   // an impossible ex-date of a published row goes back to the newest good payment of the fund's meta.json (review B-29)
-  for (const [ticker, row] of known) {
+  for (const [ticker, row] of Array.from(known)) {
     if (plausibleDistributionDate(row.distributions?.exDate)) continue;
     const meta = await readPreviousMeta(ticker);
     known.set(ticker, { ...row, distributions: meta ? rowFromMeta(meta).distributions : { ...row.distributions, exDate: '—', dividend: '—' } });
@@ -1900,7 +1900,7 @@ async function writePages(fundDir: URL, ticker: string, kind: 'holdings' | 'hist
     kept.add(name);
     await writeIfChanged(new URL(name, dir), { ticker, page: page + 1, pageSize, totalRows: rows.length, headers, rows: rows.slice(page * pageSize, (page + 1) * pageSize) });
   }
-  return { pages: [...kept].sort().map((name) => `${kind}/${name}`), pageSize, totalRows: rows.length, ...(kind === 'holdings' ? { asOfDate, asOf: asOfDate ? formatDate(asOfDate) : '—', source } : { asOf: asOfDate ? formatDate(asOfDate) : '—', source }) };
+  return { pages: Array.from(kept).sort().map((name) => `${kind}/${name}`), pageSize, totalRows: rows.length, ...(kind === 'holdings' ? { asOfDate, asOf: asOfDate ? formatDate(asOfDate) : '—', source } : { asOf: asOfDate ? formatDate(asOfDate) : '—', source }) };
 }
 
 /** Stale pages go only after the new meta.json is written, so a crash never leaves a manifest pointing at removed pages. */
@@ -2417,7 +2417,7 @@ function configLines(config: UpdaterConfig): string[] {
     `CONCURRENCY=${config.concurrency}`,
     `AUM=${config.aum ? JSON.stringify(config.aum) : '—'}`,
     `TER=${config.ter ? JSON.stringify(config.ter) : '—'}`,
-    `TICKERS=${config.tickers ? [...config.tickers].join(',') : 'all'}`,
+    `TICKERS=${config.tickers ? Array.from(config.tickers).join(',') : 'all'}`,
     `EDGAR_FALLBACK=${config.edgarFallback}`,
     `HISTORY_RANGE=${config.historyRange}`,
   ];
@@ -2475,7 +2475,7 @@ export const CONTROL_NAMES = [
   ...['PERFORMANCE', 'TOTAL_RETURN'].flatMap((prefix) => ['YTD', '1Y', '3Y', '5Y', '10Y'].map((period) => `${prefix}_${period}`)),
 ] as const;
 export type ControlName = (typeof CONTROL_NAMES)[number];
-export const CONFIG_FILE_URL = new URL('./update-data.config.json', import.meta.url);
+export const CONFIG_FILE_URL = new URL('./update-data.config.json', pathToFileURL(__filename).href);
 
 export function resolveControls(
   file: unknown = {},
@@ -2653,7 +2653,7 @@ async function main(): Promise<void> {
   if (!catalog.size) previous.forEach((row, ticker) => catalog.set(ticker, parsePreviousFund(ticker, row)));
   if (live) previous.forEach((row, ticker) => { if (!catalog.has(ticker) && row.dataFile) catalog.set(ticker, parsePreviousFund(ticker, row)); });
 
-  const universe = [...catalog.values()].sort((a, b) => a.ticker.localeCompare(b.ticker));
+  const universe = Array.from(catalog.values()).sort((a, b) => a.ticker.localeCompare(b.ticker));
   if (!universe.length) throw new Error('No catalog rows available. Run this where www.paceretfs.com is reachable (or through the rendering proxy) or seed api/pacer/index.json first.');
   console.log(`[ ${'catalog'.padEnd(9)} ] ${universe.length} Pacer ETFs (${catalogSource})`);
 
@@ -2775,9 +2775,9 @@ async function main(): Promise<void> {
   if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, `### Pacer data update\n\n- updated: ${updated}\n- failed: ${failures}\n- counts: ${counts.funds} funds / ${counts.holdings.toLocaleString('en-US')} holdings rows / ${counts.history.toLocaleString('en-US')} history rows\n`, 'utf8');
 }
 
-if ((import.meta as { main?: boolean }).main) {
+if (require.main === module) {
   if (process.argv.some((arg) => ['-h', '--help', 'help'].includes(arg))) console.log(USAGE.trim());
-  else await main().catch((error) => { console.error(error instanceof Error ? error.stack : String(error)); process.exitCode = 1; });
+  else main().catch((error) => { console.error(error instanceof Error ? error.stack : String(error)); process.exitCode = 1; });
 }
 
 // <holdings-guard> shared block of .claude/tools/etfs/etf-std/holdings-guard.block.ts, applied by apply-holdings-guard.ts: never edit it in one repo
