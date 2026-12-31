@@ -2,7 +2,7 @@
   "ticker": "FOWF",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 509,
+  "totalRows": 510,
   "headers": [
     "Date",
     "Close",
@@ -3063,6 +3063,12 @@
       "Close": "35.12099838256836",
       "Adj Close": "35.12",
       "Volume": "400"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "34.650001525878906",
+      "Adj Close": "34.65",
+      "Volume": "1620"
     }
   ]
 }

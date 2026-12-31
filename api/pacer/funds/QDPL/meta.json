@@ -61,8 +61,8 @@
     "medianBidAskSpread": 0.001809
   },
   "yields": {
-    "dividendYield": 4.71,
-    "dividendYieldText": "4.71%",
+    "dividendYield": 4.78,
+    "dividendYieldText": "4.78%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
     "secYield": 0.91,
@@ -284,6 +284,10 @@
       [
         "11/30/2026",
         "0.2004"
+      ],
+      [
+        "12/31/2026",
+        "0.1984"
       ]
     ]
   },
@@ -307,8 +311,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1364,
-    "asOf": "Dec 30 2026",
+    "totalRows": 1365,
+    "asOf": "Dec 31 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

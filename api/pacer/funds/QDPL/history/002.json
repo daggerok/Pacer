@@ -2,7 +2,7 @@
   "ticker": "QDPL",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1364,
+  "totalRows": 1365,
   "headers": [
     "Date",
     "Close",
@@ -2193,6 +2193,12 @@
       "Close": "43.779998779296875",
       "Adj Close": "43.78",
       "Volume": "114300"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "43.16999816894531",
+      "Adj Close": "43.17",
+      "Volume": "142281"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "INDS",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2168,
+  "totalRows": 2169,
   "headers": [
     "Date",
     "Close",
@@ -1017,6 +1017,12 @@
       "Close": "39.518798828125",
       "Adj Close": "39.52",
       "Volume": "9368"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "39.040000915527344",
+      "Adj Close": "39.04",
+      "Volume": "5878"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "PALC",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1637,
+  "totalRows": 1638,
   "headers": [
     "Date",
     "Close",
@@ -3831,6 +3831,12 @@
       "Close": "51.119998931884766",
       "Adj Close": "51.12",
       "Volume": "7200"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "50.82400131225586",
+      "Adj Close": "50.82",
+      "Volume": "11018"
     }
   ]
 }

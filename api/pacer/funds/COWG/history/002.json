@@ -2,7 +2,7 @@
   "ticker": "COWG",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1003,
+  "totalRows": 1004,
   "headers": [
     "Date",
     "Close",
@@ -27,6 +27,12 @@
       "Close": "39.79999923706055",
       "Adj Close": "39.8",
       "Volume": "336800"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "39.57237243652344",
+      "Adj Close": "39.57",
+      "Volume": "266518"
     }
   ]
 }
