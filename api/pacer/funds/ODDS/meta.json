@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/ODDS",
     "officialProductPage": "https://www.paceretfs.com/products/ODDS",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 29 2026",
+    "productPageAsOf": "Dec 30 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926036022/primary_doc.xml",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/ODDS",
@@ -33,36 +33,36 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$24.23",
-    "value": 24.23,
-    "asOfDate": "Dec 29 2026"
+    "display": "$24.04",
+    "value": 24.04,
+    "asOfDate": "Dec 30 2026"
   },
   "marketPrice": {
-    "display": "$24.16",
-    "value": 24.16,
-    "asOfDate": "Dec 29 2026",
+    "display": "$23.88",
+    "value": 23.88,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.30%",
-    "value": -0.3,
-    "asOfDate": "Dec 29 2026",
+    "display": "-0.66%",
+    "value": -0.66,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$3.39 M",
-    "value": 3391716.03,
-    "asOfDate": "Dec 29 2026",
+    "display": "$3.37 M",
+    "value": 3365545.56,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 140000,
     "publishedTotalHoldings": 48,
-    "medianBidAskSpread": 0.002971
+    "medianBidAskSpread": 0.002986
   },
   "yields": {
-    "dividendYield": 0.77,
-    "dividendYieldText": "0.77%",
+    "dividendYield": 0.88,
+    "dividendYieldText": "0.88%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
     "secYield": null,

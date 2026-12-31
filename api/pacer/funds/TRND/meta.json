@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/TRND",
     "officialProductPage": "https://www.paceretfs.com/products/TRND",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 29 2026",
+    "productPageAsOf": "Dec 30 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926036073/primary_doc.xml",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/TRND",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$34.69",
-    "value": 34.69,
-    "asOfDate": "Dec 29 2026"
+    "display": "$34.64",
+    "value": 34.64,
+    "asOfDate": "Dec 30 2026"
   },
   "marketPrice": {
-    "display": "$34.55",
-    "value": 34.55,
-    "asOfDate": "Dec 29 2026",
+    "display": "$34.75",
+    "value": 34.75,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.39%",
-    "value": -0.39,
-    "asOfDate": "Dec 29 2026",
+    "display": "0.32%",
+    "value": 0.32,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$57.23 M",
-    "value": 57230668.89,
-    "asOfDate": "Dec 29 2026",
+    "display": "$57.15 M",
+    "value": 57148498.07,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 1650000,
     "publishedTotalHoldings": 7,
-    "medianBidAskSpread": 0.002894
+    "medianBidAskSpread": 0.002906
   },
   "yields": {
     "dividendYield": 2.24,

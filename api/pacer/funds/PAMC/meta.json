@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/PAMC",
     "officialProductPage": "https://www.paceretfs.com/products/PAMC",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 29 2026",
+    "productPageAsOf": "Dec 30 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926036069/primary_doc.xml",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/PAMC",
@@ -33,26 +33,26 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$47.27",
-    "value": 47.27,
-    "asOfDate": "Dec 29 2026"
+    "display": "$46.94",
+    "value": 46.94,
+    "asOfDate": "Dec 30 2026"
   },
   "marketPrice": {
-    "display": "$47.24",
-    "value": 47.24,
-    "asOfDate": "Dec 29 2026",
+    "display": "$46.92",
+    "value": 46.92,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.06%",
-    "value": -0.06,
-    "asOfDate": "Dec 29 2026",
+    "display": "-0.04%",
+    "value": -0.04,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$42.54 M",
-    "value": 42540880.23,
-    "asOfDate": "Dec 29 2026",
+    "display": "$42.25 M",
+    "value": 42247911.43,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
@@ -61,8 +61,8 @@
     "medianBidAskSpread": null
   },
   "yields": {
-    "dividendYield": 0.81,
-    "dividendYieldText": "0.81%",
+    "dividendYield": 0.78,
+    "dividendYieldText": "0.78%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
     "secYield": null,

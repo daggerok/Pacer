@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/PIEL",
     "officialProductPage": "https://www.paceretfs.com/products/PIEL",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 29 2026",
+    "productPageAsOf": "Dec 30 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926036058/primary_doc.xml",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/PIEL",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$27.11",
-    "value": 27.11,
-    "asOfDate": "Dec 29 2026"
+    "display": "$23.92",
+    "value": 23.92,
+    "asOfDate": "Dec 30 2026"
   },
   "marketPrice": {
-    "display": "$27.18",
-    "value": 27.18,
-    "asOfDate": "Dec 29 2026",
+    "display": "$23.98",
+    "value": 23.98,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "0.25%",
-    "value": 0.25,
-    "asOfDate": "Dec 29 2026",
+    "display": "0.24%",
+    "value": 0.24,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$1.08 M",
-    "value": 1084521.1,
-    "asOfDate": "Dec 29 2026",
+    "display": "$956.82 K",
+    "value": 956820.97,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 40000,
     "publishedTotalHoldings": 105,
-    "medianBidAskSpread": 0.001893
+    "medianBidAskSpread": 0.001894
   },
   "yields": {
     "dividendYield": null,
@@ -176,8 +176,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 252,
-    "asOf": "Dec 29 2026",
+    "totalRows": 253,
+    "asOf": "Dec 30 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

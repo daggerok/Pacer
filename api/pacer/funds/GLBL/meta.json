@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/GLBL",
     "officialProductPage": "https://www.paceretfs.com/products/GLBL",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 29 2026",
+    "productPageAsOf": "Dec 30 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926036042/primary_doc.xml",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/GLBL",
@@ -33,36 +33,36 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$27.20",
-    "value": 27.2,
-    "asOfDate": "Dec 29 2026"
+    "display": "$26.94",
+    "value": 26.94,
+    "asOfDate": "Dec 30 2026"
   },
   "marketPrice": {
-    "display": "$27.22",
-    "value": 27.22,
-    "asOfDate": "Dec 29 2026",
+    "display": "$26.94",
+    "value": 26.94,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "0.08%",
-    "value": 0.08,
-    "asOfDate": "Dec 29 2026",
+    "display": "0.01%",
+    "value": 0.01,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$1.09 M",
-    "value": 1088006.7,
-    "asOfDate": "Dec 29 2026",
+    "display": "$1.08 M",
+    "value": 1077452.31,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 40000,
     "publishedTotalHoldings": 343,
-    "medianBidAskSpread": 0.002606
+    "medianBidAskSpread": 0.002608
   },
   "yields": {
-    "dividendYield": 0.77,
-    "dividendYieldText": "0.77%",
+    "dividendYield": 0.37,
+    "dividendYieldText": "0.37%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
     "secYield": null,
@@ -201,8 +201,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 423,
-    "asOf": "Dec 29 2026",
+    "totalRows": 424,
+    "asOf": "Dec 30 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
