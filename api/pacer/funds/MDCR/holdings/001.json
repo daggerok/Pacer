@@ -14,49 +14,49 @@
   ],
   "rows": [
     {
-      "Name": "N/A",
+      "Name": "State Street SPDR S&P 500 ETF Trust (2SPY 11 C8.19)",
       "Ticker": "-",
-      "Identifier": "US78462F1030",
-      "Weight": "2.4757040212",
-      "Market Value": "40127.64",
-      "Shares Held": "21.000000000000",
+      "Identifier": "BBG022YT2TF0",
+      "Weight": "95.58541202",
+      "Market Value": "1571914.89",
+      "Shares Held": "21",
+      "Asset Category": "DE"
+    },
+    {
+      "Name": "State Street SPDR S&P 500 ETF Trust (2SPY 11 C784.46)",
+      "Ticker": "-",
+      "Identifier": "BBG022YT31Y9",
+      "Weight": "-0.33861506",
+      "Market Value": "-5568.57",
+      "Shares Held": "-21",
+      "Asset Category": "DE"
+    },
+    {
+      "Name": "State Street SPDR S&P 500 ETF Trust (2SPY 11 P627.1)",
+      "Ticker": "-",
+      "Identifier": "BBG022YT3222",
+      "Weight": "-0.10681883",
+      "Market Value": "-1756.65",
+      "Shares Held": "-21",
+      "Asset Category": "DE"
+    },
+    {
+      "Name": "State Street SPDR S&P 500 ETF Trust (2SPY 11 P737.83)",
+      "Ticker": "-",
+      "Identifier": "BBG022YT2NZ1",
+      "Weight": "0.88937373",
+      "Market Value": "14625.87",
+      "Shares Held": "21",
       "Asset Category": "DE"
     },
     {
       "Name": "U.S. Bank Money Market Deposit Account",
       "Ticker": "-",
       "Identifier": "8AMMF0A84",
-      "Weight": "3.80924981",
-      "Market Value": "61742.52",
-      "Shares Held": "61742.520000000000",
+      "Weight": "3.6561168",
+      "Market Value": "60125.33",
+      "Shares Held": "60125.33",
       "Asset Category": "STIV"
-    },
-    {
-      "Name": "N/A",
-      "Ticker": "-",
-      "Identifier": "US78462F1030",
-      "Weight": "95.4601536805",
-      "Market Value": "1547273.28",
-      "Shares Held": "21.000000000000",
-      "Asset Category": "DE"
-    },
-    {
-      "Name": "N/A",
-      "Ticker": "-",
-      "Identifier": "US78462F1030",
-      "Weight": "-1.4502543662",
-      "Market Value": "-23506.56",
-      "Shares Held": "-21.000000000000",
-      "Asset Category": "DE"
-    },
-    {
-      "Name": "N/A",
-      "Ticker": "-",
-      "Identifier": "US78462F1030",
-      "Weight": "-0.6147541401",
-      "Market Value": "-9964.29",
-      "Shares Held": "-21.000000000000",
-      "Asset Category": "DE"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "INDQ",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 29,
+  "totalRows": 28,
   "headers": [
     "Name",
     "Ticker",
@@ -14,264 +14,255 @@
   ],
   "rows": [
     {
-      "Name": "Timken India Ltd",
+      "Name": "Vijaya Diagnostic Centre Ltd",
       "Ticker": "-",
-      "Identifier": "INE325A01013",
-      "Weight": "2.1663183673",
-      "Market Value": "22845.07",
-      "Shares Held": "693.000000000000",
+      "Identifier": "INE043W01024",
+      "Weight": "2.97811322",
+      "Market Value": "73011.11",
+      "Shares Held": "4795",
       "Asset Category": "EC"
     },
     {
-      "Name": "National Aluminium Co Ltd",
+      "Name": "Tata Technologies Ltd",
       "Ticker": "-",
-      "Identifier": "INE139A01034",
-      "Weight": "4.0237071218",
-      "Market Value": "42432.3",
-      "Shares Held": "11566.000000000000",
+      "Identifier": "INE142M01025",
+      "Weight": "2.71078461",
+      "Market Value": "66457.31",
+      "Shares Held": "9751",
       "Asset Category": "EC"
     },
     {
-      "Name": "Hero MotoCorp Ltd",
+      "Name": "Solar Industries India Ltd",
       "Ticker": "-",
-      "Identifier": "INE158A01026",
-      "Weight": "4.8603254273",
-      "Market Value": "51254.92",
-      "Shares Held": "908.000000000000",
+      "Identifier": "INE343H01029",
+      "Weight": "2.80260422",
+      "Market Value": "68708.35",
+      "Shares Held": "347",
       "Asset Category": "EC"
     },
     {
-      "Name": "Bank of Maharashtra",
+      "Name": "Oracle Financial Services Soft",
       "Ticker": "-",
-      "Identifier": "INE457A01014",
-      "Weight": "3.4688345121",
-      "Market Value": "36580.85",
-      "Shares Held": "43998.000000000000",
+      "Identifier": "INE881D01027",
+      "Weight": "2.76959951",
+      "Market Value": "67899.21",
+      "Shares Held": "645",
       "Asset Category": "EC"
     },
     {
-      "Name": "Hindustan Copper Ltd",
+      "Name": "U.S. Bank Money Market Deposit Account",
       "Ticker": "-",
-      "Identifier": "INE531E01026",
-      "Weight": "2.7926550833",
-      "Market Value": "29450.15",
-      "Shares Held": "5716.000000000000",
+      "Identifier": "8AMMF0A84",
+      "Weight": "19.68858595",
+      "Market Value": "482683.3",
+      "Shares Held": "482683.3",
+      "Asset Category": "STIV"
+    },
+    {
+      "Name": "Action Construction Equipment",
+      "Ticker": "-",
+      "Identifier": "INE731H01025",
+      "Weight": "3.32166054",
+      "Market Value": "81433.48",
+      "Shares Held": "7773",
       "Asset Category": "EC"
     },
     {
-      "Name": "Marico Ltd",
+      "Name": "ZF Commercial Vehicle Control",
       "Ticker": "-",
-      "Identifier": "INE196A01026",
-      "Weight": "3.2413390653",
-      "Market Value": "34181.78",
-      "Shares Held": "3746.000000000000",
+      "Identifier": "INE342J01019",
+      "Weight": "2.65882118",
+      "Market Value": "65183.38",
+      "Shares Held": "2945",
       "Asset Category": "EC"
     },
     {
-      "Name": "Bajaj Auto Ltd",
+      "Name": "Saregama India Ltd",
       "Ticker": "-",
-      "Identifier": "INE917I01010",
-      "Weight": "3.5722267059",
-      "Market Value": "37671.18",
-      "Shares Held": "312.000000000000",
+      "Identifier": "INE979A01025",
+      "Weight": "3.20960263",
+      "Market Value": "78686.28",
+      "Shares Held": "13617",
       "Asset Category": "EC"
     },
     {
-      "Name": "Polycab India Ltd",
+      "Name": "Ajanta Pharma Ltd",
       "Ticker": "-",
-      "Identifier": "INE455K01017",
-      "Weight": "3.5748818483",
-      "Market Value": "37699.18",
-      "Shares Held": "395.000000000000",
+      "Identifier": "INE031B01049",
+      "Weight": "2.86861201",
+      "Market Value": "70326.59",
+      "Shares Held": "1903",
       "Asset Category": "EC"
     },
     {
-      "Name": "NMDC Ltd",
+      "Name": "Caplin Point Laboratories Ltd",
       "Ticker": "-",
-      "Identifier": "INE584A01023",
-      "Weight": "3.0235424745",
-      "Market Value": "31884.99",
-      "Shares Held": "35775.000000000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "Cummins India Ltd",
-      "Ticker": "-",
-      "Identifier": "INE298A01020",
-      "Weight": "3.351311271",
-      "Market Value": "35341.5",
-      "Shares Held": "611.000000000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "AU Small Finance Bank Ltd",
-      "Ticker": "-",
-      "Identifier": "INE949L01017",
-      "Weight": "3.3806505947",
-      "Market Value": "35650.9",
-      "Shares Held": "3248.000000000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "Britannia Industries Ltd",
-      "Ticker": "-",
-      "Identifier": "INE216A01030",
-      "Weight": "2.7507607291",
-      "Market Value": "29008.35",
-      "Shares Held": "511.000000000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "Astral Ltd",
-      "Ticker": "-",
-      "Identifier": "INE006I01046",
-      "Weight": "4.193746235",
-      "Market Value": "44225.46",
-      "Shares Held": "2913.000000000000",
+      "Identifier": "INE475E01026",
+      "Weight": "2.53571859",
+      "Market Value": "62165.41",
+      "Shares Held": "2538",
       "Asset Category": "EC"
     },
     {
       "Name": "Dr Lal PathLabs Ltd",
       "Ticker": "-",
       "Identifier": "INE600L01024",
-      "Weight": "4.0160062605",
-      "Market Value": "42351.09",
-      "Shares Held": "2121.000000000000",
+      "Weight": "2.90666161",
+      "Market Value": "71259.41",
+      "Shares Held": "3549",
       "Asset Category": "EC"
     },
     {
-      "Name": "Titan Co Ltd",
+      "Name": "JSW Steel Ltd",
       "Ticker": "-",
-      "Identifier": "INE280A01028",
-      "Weight": "5.557365741",
-      "Market Value": "58605.61",
-      "Shares Held": "1147.000000000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "Maruti Suzuki India Ltd",
-      "Ticker": "-",
-      "Identifier": "INE585B01010",
-      "Weight": "3.1546050453",
-      "Market Value": "33267.12",
-      "Shares Held": "223.000000000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "Eicher Motors Ltd",
-      "Ticker": "-",
-      "Identifier": "INE066A01021",
-      "Weight": "5.3639926674",
-      "Market Value": "56566.38",
-      "Shares Held": "689.000000000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "APL Apollo Tubes Ltd",
-      "Ticker": "-",
-      "Identifier": "INE702C01027",
-      "Weight": "2.5623300134",
-      "Market Value": "27021.24",
-      "Shares Held": "1417.000000000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "Nestle India Ltd",
-      "Ticker": "-",
-      "Identifier": "INE239A01024",
-      "Weight": "3.5751890862",
-      "Market Value": "37702.42",
-      "Shares Held": "2383.000000000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "Canara Bank",
-      "Ticker": "-",
-      "Identifier": "INE476A01022",
-      "Weight": "2.750363406",
-      "Market Value": "29004.16",
-      "Shares Held": "22143.000000000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "Avenue Supermarts Ltd",
-      "Ticker": "-",
-      "Identifier": "INE192R01011",
-      "Weight": "2.5485185315",
-      "Market Value": "26875.59",
-      "Shares Held": "654.000000000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "Nippon Life India Asset Manage",
-      "Ticker": "-",
-      "Identifier": "INE298J01013",
-      "Weight": "3.9001661901",
-      "Market Value": "41129.49",
-      "Shares Held": "3379.000000000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "Dr Reddy's Laboratories Ltd",
-      "Ticker": "RDY",
-      "Identifier": "INE089A01031",
-      "Weight": "4.2731160278",
-      "Market Value": "45062.46",
-      "Shares Held": "3745.000000000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "Torrent Pharmaceuticals Ltd",
-      "Ticker": "-",
-      "Identifier": "INE685A01028",
-      "Weight": "3.5779968993",
-      "Market Value": "37732.03",
-      "Shares Held": "702.780000000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "Alkem Laboratories Ltd",
-      "Ticker": "-",
-      "Identifier": "INE540L01014",
-      "Weight": "2.5321998366",
-      "Market Value": "26703.5",
-      "Shares Held": "443.000000000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "Coal India Ltd",
-      "Ticker": "-",
-      "Identifier": "INE522F01014",
-      "Weight": "2.5716495633",
-      "Market Value": "27119.52",
-      "Shares Held": "6248.000000000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "Indus Towers Ltd",
-      "Ticker": "-",
-      "Identifier": "INE121J01017",
-      "Weight": "4.268181256",
-      "Market Value": "45010.42",
-      "Shares Held": "10981.000000000000",
-      "Asset Category": "EC"
-    },
-    {
-      "Name": "Zen Technologies Ltd",
-      "Ticker": "-",
-      "Identifier": "INE251B01027",
-      "Weight": "3.4091535485",
-      "Market Value": "35951.48",
-      "Shares Held": "2112.000000000000",
+      "Identifier": "INE019A01038",
+      "Weight": "2.94518845",
+      "Market Value": "72203.93",
+      "Shares Held": "5502",
       "Asset Category": "EC"
     },
     {
       "Name": "Natco Pharma Ltd",
       "Ticker": "-",
       "Identifier": "INE987B01026",
-      "Weight": "2.5754587444",
-      "Market Value": "27159.69",
-      "Shares Held": "2826.000000000000",
+      "Weight": "2.95623598",
+      "Market Value": "72474.77",
+      "Shares Held": "8795",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "National Aluminium Co Ltd",
+      "Ticker": "-",
+      "Identifier": "INE139A01034",
+      "Weight": "2.79591917",
+      "Market Value": "68544.46",
+      "Shares Held": "20690",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "ABB India Ltd",
+      "Ticker": "-",
+      "Identifier": "INE117A01022",
+      "Weight": "2.79366064",
+      "Market Value": "68489.09",
+      "Shares Held": "1014",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Bajaj Auto Ltd",
+      "Ticker": "-",
+      "Identifier": "INE917I01010",
+      "Weight": "2.86796916",
+      "Market Value": "70310.83",
+      "Shares Held": "645",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Kajaria Ceramics Ltd",
+      "Ticker": "-",
+      "Identifier": "INE217B01036",
+      "Weight": "2.66043075",
+      "Market Value": "65222.84",
+      "Shares Held": "5583",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Netweb Technologies India Ltd",
+      "Ticker": "-",
+      "Identifier": "INE0NT901020",
+      "Weight": "2.71398253",
+      "Market Value": "66535.71",
+      "Shares Held": "1514",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Coforge Ltd",
+      "Ticker": "-",
+      "Identifier": "INE591G01025",
+      "Weight": "4.81007532",
+      "Market Value": "117923.3",
+      "Shares Held": "5475",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Chennai Petroleum Corp Ltd",
+      "Ticker": "-",
+      "Identifier": "INE178A01016",
+      "Weight": "3.11625747",
+      "Market Value": "76397.84",
+      "Shares Held": "4799",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Navin Fluorine International L",
+      "Ticker": "-",
+      "Identifier": "INE048G01026",
+      "Weight": "3.10626966",
+      "Market Value": "76152.98",
+      "Shares Held": "833",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "CG Power & Industrial Solution",
+      "Ticker": "-",
+      "Identifier": "INE067A01029",
+      "Weight": "2.78915744",
+      "Market Value": "68378.69",
+      "Shares Held": "8075",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Gland Pharma Ltd",
+      "Ticker": "-",
+      "Identifier": "INE068V01023",
+      "Weight": "3.16281094",
+      "Market Value": "77539.14",
+      "Shares Held": "2378",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Sona Blw Precision Forgings Lt",
+      "Ticker": "-",
+      "Identifier": "INE073K01018",
+      "Weight": "3.17875529",
+      "Market Value": "77930.03",
+      "Shares Held": "8309",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Anand Rathi Wealth Ltd",
+      "Ticker": "-",
+      "Identifier": "INE463V01026",
+      "Weight": "3.14721861",
+      "Market Value": "77156.88",
+      "Shares Held": "3253",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Lloyds Metals & Energy Ltd",
+      "Ticker": "-",
+      "Identifier": "INE281B01032",
+      "Weight": "2.86848393",
+      "Market Value": "70323.45",
+      "Shares Held": "3658",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Nestle India Ltd",
+      "Ticker": "-",
+      "Identifier": "INE239A01024",
+      "Weight": "2.6922758",
+      "Market Value": "66003.55",
+      "Shares Held": "5370",
+      "Asset Category": "EC"
+    },
+    {
+      "Name": "Inventurus Knowledge Solutions",
+      "Ticker": "-",
+      "Identifier": "INE115Q01022",
+      "Weight": "2.88835227",
+      "Market Value": "70810.54",
+      "Shares Held": "3946",
       "Asset Category": "EC"
     }
   ]

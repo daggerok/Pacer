@@ -2,7 +2,7 @@
   "ticker": "TRFK",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1140,
+  "totalRows": 1143,
   "headers": [
     "Date",
     "Close",
@@ -849,6 +849,24 @@
       "Close": "81.61000061035156",
       "Adj Close": "81.61",
       "Volume": "38700"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "81.20999908447266",
+      "Adj Close": "81.21",
+      "Volume": "103900"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "80.30999755859375",
+      "Adj Close": "80.31",
+      "Volume": "97600"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "79.95999908447266",
+      "Adj Close": "79.96",
+      "Volume": "126816"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "ACBH",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 3,
+  "totalRows": 2,
   "headers": [
     "Name",
     "Ticker",
@@ -14,31 +14,22 @@
   ],
   "rows": [
     {
+      "Name": "U.S. Bank Money Market Deposit Account",
+      "Ticker": "-",
+      "Identifier": "8AMMF0A84",
+      "Weight": "92.48030477",
+      "Market Value": "3417014.7",
+      "Shares Held": "3417014.7",
+      "Asset Category": "STIV"
+    },
+    {
       "Name": "METACBH-SWAP-MSCS-L",
       "Ticker": "-",
       "Identifier": "METACBH-TRS-09102029MS",
-      "Weight": "103.32",
-      "Market Value": "3584261.85",
-      "Shares Held": "-",
-      "Asset Category": "-"
-    },
-    {
-      "Name": "U.S. Bank Money Market Deposit Account 06/01/2031",
-      "Ticker": "-",
-      "Identifier": "USBFS03",
-      "Weight": "81.86",
-      "Market Value": "2839795.54",
-      "Shares Held": "-",
-      "Asset Category": "-"
-    },
-    {
-      "Name": "Cash & Other",
-      "Ticker": "-",
-      "Identifier": "CASH&OTHER",
-      "Weight": "-85.23",
-      "Market Value": "-2956703.8",
-      "Shares Held": "-",
-      "Asset Category": "-"
+      "Weight": "-1.29298927",
+      "Market Value": "-47774.1",
+      "Shares Held": "1",
+      "Asset Category": "DE"
     }
   ]
 }

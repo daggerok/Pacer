@@ -2,7 +2,7 @@
   "ticker": "HERD",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1921,
+  "totalRows": 1924,
   "headers": [
     "Date",
     "Close",
@@ -5535,6 +5535,24 @@
       "Close": "50.560001373291016",
       "Adj Close": "50.56",
       "Volume": "5400"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "50.327999114990234",
+      "Adj Close": "50.33",
+      "Volume": "8400"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "50.263999938964844",
+      "Adj Close": "50.26",
+      "Volume": "9400"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "49.86640167236328",
+      "Adj Close": "49.87",
+      "Volume": "9073"
     }
   ]
 }

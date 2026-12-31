@@ -2,7 +2,7 @@
   "ticker": "MILK",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 506,
+  "totalRows": 509,
   "headers": [
     "Date",
     "Close",
@@ -3045,6 +3045,24 @@
       "Close": "23.643999099731445",
       "Adj Close": "23.64",
       "Volume": "3100"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "23.59000015258789",
+      "Adj Close": "23.59",
+      "Volume": "3400"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "23.584999084472656",
+      "Adj Close": "23.59",
+      "Volume": "900"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "23.3351993560791",
+      "Adj Close": "23.34",
+      "Volume": "668"
     }
   ]
 }

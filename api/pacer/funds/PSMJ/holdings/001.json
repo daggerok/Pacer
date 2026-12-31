@@ -14,49 +14,49 @@
   ],
   "rows": [
     {
-      "Name": "N/A",
+      "Name": "State Street SPDR S&P 500 ETF Trust (2SPY 6 P746.84)",
       "Ticker": "-",
-      "Identifier": "US78462F1030",
-      "Weight": "97.9664394901",
-      "Market Value": "92217211.96",
-      "Shares Held": "1258.000000000000",
-      "Asset Category": "DE"
-    },
-    {
-      "Name": "N/A",
-      "Ticker": "-",
-      "Identifier": "US78462F1030",
-      "Weight": "-1.8712548938",
-      "Market Value": "-1761439.02",
-      "Shares Held": "-1258.000000000000",
-      "Asset Category": "DE"
-    },
-    {
-      "Name": "N/A",
-      "Ticker": "-",
-      "Identifier": "US78462F1030",
-      "Weight": "-2.1358678884",
-      "Market Value": "-2010523.02",
-      "Shares Held": "-1258.000000000000",
-      "Asset Category": "DE"
-    },
-    {
-      "Name": "N/A",
-      "Ticker": "-",
-      "Identifier": "US78462F1030",
-      "Weight": "5.1175885877",
-      "Market Value": "4817259.4",
-      "Shares Held": "1258.000000000000",
+      "Identifier": "BBG023DM21F7",
+      "Weight": "4.02955048",
+      "Market Value": "4335896.4",
+      "Shares Held": "1419",
       "Asset Category": "DE"
     },
     {
       "Name": "U.S. Bank Money Market Deposit Account",
       "Ticker": "-",
       "Identifier": "8AMMF0A84",
-      "Weight": "0.9569835653",
-      "Market Value": "900822.33",
-      "Shares Held": "900822.330000000000",
+      "Weight": "0.66107398",
+      "Market Value": "711332.02",
+      "Shares Held": "711332.02",
       "Asset Category": "STIV"
+    },
+    {
+      "Name": "State Street SPDR S&P 500 ETF Trust (2SPY 6 C8.29)",
+      "Ticker": "-",
+      "Identifier": "BBG023DM2T02",
+      "Weight": "98.13646037",
+      "Market Value": "105597268.92",
+      "Shares Held": "1419",
+      "Asset Category": "DE"
+    },
+    {
+      "Name": "State Street SPDR S&P 500 ETF Trust (2SPY 6 C851.02)",
+      "Ticker": "-",
+      "Identifier": "BBG023DM21Y6",
+      "Weight": "-1.26657333",
+      "Market Value": "-1362864.36",
+      "Shares Held": "-1419",
+      "Asset Category": "DE"
+    },
+    {
+      "Name": "State Street SPDR S&P 500 ETF Trust (2SPY 6 P634.75)",
+      "Ticker": "-",
+      "Identifier": "BBG023DM1S87",
+      "Weight": "-1.49716869",
+      "Market Value": "-1610990.7",
+      "Shares Held": "-1419",
+      "Asset Category": "DE"
     }
   ]
 }

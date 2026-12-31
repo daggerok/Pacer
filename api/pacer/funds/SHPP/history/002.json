@@ -2,7 +2,7 @@
   "ticker": "SHPP",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1140,
+  "totalRows": 1143,
   "headers": [
     "Date",
     "Close",
@@ -849,6 +849,24 @@
       "Close": "33.54100036621094",
       "Adj Close": "33.54",
       "Volume": "100"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "33.606998443603516",
+      "Adj Close": "33.61",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "33.67499923706055",
+      "Adj Close": "33.67",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "33.37770080566406",
+      "Adj Close": "33.38",
+      "Volume": "634"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "PATN",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 571,
+  "totalRows": 574,
   "headers": [
     "Date",
     "Close",
@@ -3435,6 +3435,24 @@
       "Close": "31.573999404907227",
       "Adj Close": "31.57",
       "Volume": "42000"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "31.40999984741211",
+      "Adj Close": "31.41",
+      "Volume": "60000"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "31.26099967956543",
+      "Adj Close": "31.26",
+      "Volume": "69100"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "31.024999618530273",
+      "Adj Close": "31.02",
+      "Volume": "84955"
     }
   ]
 }

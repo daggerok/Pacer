@@ -7,14 +7,14 @@
     "fundPage": "https://www.paceretfs.com/products/PAMC",
     "officialProductPage": "https://www.paceretfs.com/products/PAMC",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 24 2026",
+    "productPageAsOf": "Dec 29 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
-    "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029018/0000894189-26-029018.txt",
+    "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926036069/primary_doc.xml",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/PAMC",
     "officialHoldingsDownloadNote": "protected Daily Holdings download (Cloudflare challenge; not readable by the updater)",
     "distributionsDownload": "https://www.paceretfs.com/products/PAMC",
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/PAMC",
-    "holdingsSource": "SEC EDGAR Form N-PORT-P (accession 0000894189-26-029018, report period 2026-07-31)",
+    "holdingsSource": "SEC EDGAR Form N-PORT-P (accession 0000894189-26-036069, report period 2026-10-31)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "paceretfs.com fund page Distributions table (Total Distributions per share, via read-only rendering proxy)",
     "provider": "Pacer ETFs product listing + official fund pages (read-only rendering proxy) + SEC EDGAR Form N-PORT-P full holdings + Yahoo Finance public chart API"
@@ -33,31 +33,31 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$47.43",
-    "value": 47.43,
-    "asOfDate": "Dec 24 2026"
+    "display": "$47.27",
+    "value": 47.27,
+    "asOfDate": "Dec 29 2026"
   },
   "marketPrice": {
-    "display": "$47.41",
-    "value": 47.41,
-    "asOfDate": "Dec 24 2026",
+    "display": "$47.24",
+    "value": 47.24,
+    "asOfDate": "Dec 29 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.04%",
-    "value": -0.04,
-    "asOfDate": "Dec 24 2026",
+    "display": "-0.06%",
+    "value": -0.06,
+    "asOfDate": "Dec 29 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$42.68 M",
-    "value": 42683411.89,
-    "asOfDate": "Dec 24 2026",
+    "display": "$42.54 M",
+    "value": 42540880.23,
+    "asOfDate": "Dec 29 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 900000,
-    "publishedTotalHoldings": 138,
+    "publishedTotalHoldings": 137,
     "medianBidAskSpread": null
   },
   "yields": {
@@ -248,6 +248,10 @@
       [
         "09/03/2026",
         "0.157839"
+      ],
+      [
+        "12/30/2026",
+        "0.067834"
       ]
     ]
   },
@@ -256,12 +260,12 @@
       "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 151,
-    "asOfDate": "2026-07-31",
-    "asOf": "Jul 31 2026",
-    "source": "SEC EDGAR Form N-PORT-P (accession 0000894189-26-029018, report period 2026-07-31)",
+    "totalRows": 116,
+    "asOfDate": "2026-10-31",
+    "asOf": "Oct 31 2026",
+    "source": "SEC EDGAR Form N-PORT-P (accession 0000894189-26-036069, report period 2026-10-31)",
     "marketValueBasis": "SEC Form N-PORT-P reported value (valUSD)",
-    "publishedTotalHoldings": 138
+    "publishedTotalHoldings": 137
   },
   "history": {
     "pages": [
@@ -269,8 +273,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1634,
-    "asOf": "Dec 24 2026",
+    "totalRows": 1637,
+    "asOf": "Dec 30 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

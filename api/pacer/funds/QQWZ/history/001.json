@@ -2,7 +2,7 @@
   "ticker": "QQWZ",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 411,
+  "totalRows": 414,
   "headers": [
     "Date",
     "Close",
@@ -2475,6 +2475,24 @@
       "Close": "24.7189998626709",
       "Adj Close": "24.72",
       "Volume": "1200"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "24.697999954223633",
+      "Adj Close": "24.7",
+      "Volume": "3800"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "24.71500015258789",
+      "Adj Close": "24.72",
+      "Volume": "3100"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "24.355499267578125",
+      "Adj Close": "24.36",
+      "Volume": "7973"
     }
   ]
 }

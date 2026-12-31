@@ -2,7 +2,7 @@
   "ticker": "ECOW",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1922,
+  "totalRows": 1925,
   "headers": [
     "Date",
     "Close",
@@ -5541,6 +5541,24 @@
       "Close": "25.304000854492188",
       "Adj Close": "25.3",
       "Volume": "30100"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "25.030000686645508",
+      "Adj Close": "25.03",
+      "Volume": "12600"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "24.985000610351562",
+      "Adj Close": "24.99",
+      "Volume": "71000"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "24.782699584960938",
+      "Adj Close": "24.78",
+      "Volume": "56709"
     }
   ]
 }

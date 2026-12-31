@@ -7,14 +7,14 @@
     "fundPage": "https://www.paceretfs.com/products/structured-outcome-strategies/MFEB",
     "officialProductPage": "https://www.paceretfs.com/products/structured-outcome-strategies/MFEB",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 24 2026",
+    "productPageAsOf": "Dec 29 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
-    "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029008/0000894189-26-029008.txt",
+    "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926036075/primary_doc.xml",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/MFEB",
     "officialHoldingsDownloadNote": "protected Daily Holdings download (Cloudflare challenge; not readable by the updater)",
     "distributionsDownload": "https://www.paceretfs.com/products/structured-outcome-strategies/MFEB",
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/MFEB",
-    "holdingsSource": "SEC EDGAR Form N-PORT-P (accession 0000894189-26-029008, report period 2026-07-31)",
+    "holdingsSource": "SEC EDGAR Form N-PORT-P (accession 0000894189-26-036075, report period 2026-10-31)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "not available",
     "provider": "Pacer ETFs product listing + official fund pages (read-only rendering proxy) + SEC EDGAR Form N-PORT-P full holdings + Yahoo Finance public chart API"
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$33.00",
-    "value": 33,
-    "asOfDate": "Dec 24 2026"
+    "display": "$32.86",
+    "value": 32.86,
+    "asOfDate": "Dec 29 2026"
   },
   "marketPrice": {
-    "display": "$33.02",
-    "value": 33.02,
-    "asOfDate": "Dec 24 2026",
+    "display": "$32.88",
+    "value": 32.88,
+    "asOfDate": "Dec 29 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
     "display": "0.05%",
     "value": 0.05,
-    "asOfDate": "Dec 24 2026",
+    "asOfDate": "Dec 29 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$1.65 M",
-    "value": 1650124.71,
-    "asOfDate": "Dec 24 2026",
+    "display": "$1.64 M",
+    "value": 1643191.72,
+    "asOfDate": "Dec 29 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 50000,
     "publishedTotalHoldings": 6,
-    "medianBidAskSpread": 0.002725
+    "medianBidAskSpread": 0.002509
   },
   "yields": {
     "dividendYield": null,
@@ -160,9 +160,9 @@
     ],
     "pageSize": 250,
     "totalRows": 5,
-    "asOfDate": "2026-07-31",
-    "asOf": "Jul 31 2026",
-    "source": "SEC EDGAR Form N-PORT-P (accession 0000894189-26-029008, report period 2026-07-31)",
+    "asOfDate": "2026-10-31",
+    "asOf": "Oct 31 2026",
+    "source": "SEC EDGAR Form N-PORT-P (accession 0000894189-26-036075, report period 2026-10-31)",
     "marketValueBasis": "SEC Form N-PORT-P reported value (valUSD)",
     "publishedTotalHoldings": 6
   },
@@ -171,8 +171,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 165,
-    "asOf": "Dec 24 2026",
+    "totalRows": 168,
+    "asOf": "Dec 30 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

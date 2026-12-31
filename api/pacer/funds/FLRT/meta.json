@@ -7,14 +7,14 @@
     "fundPage": "https://www.paceretfs.com/products/FLRT",
     "officialProductPage": "https://www.paceretfs.com/products/FLRT",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 24 2026",
+    "productPageAsOf": "Dec 29 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
-    "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926028988/0000894189-26-028988.txt",
+    "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926036016/primary_doc.xml",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/FLRT",
     "officialHoldingsDownloadNote": "protected Daily Holdings download (Cloudflare challenge; not readable by the updater)",
     "distributionsDownload": "https://www.paceretfs.com/products/FLRT",
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/FLRT",
-    "holdingsSource": "SEC EDGAR Form N-PORT-P (accession 0000894189-26-028988, report period 2026-07-31)",
+    "holdingsSource": "SEC EDGAR Form N-PORT-P (accession 0000894189-26-036016, report period 2026-10-31)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "paceretfs.com fund page Distributions table (Total Distributions per share, via read-only rendering proxy)",
     "provider": "Pacer ETFs product listing + official fund pages (read-only rendering proxy) + SEC EDGAR Form N-PORT-P full holdings + Yahoo Finance public chart API"
@@ -33,41 +33,41 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$46.48",
-    "value": 46.48,
-    "asOfDate": "Dec 24 2026"
+    "display": "$46.49",
+    "value": 46.49,
+    "asOfDate": "Dec 29 2026"
   },
   "marketPrice": {
-    "display": "$46.50",
-    "value": 46.5,
-    "asOfDate": "Dec 24 2026",
+    "display": "$46.54",
+    "value": 46.54,
+    "asOfDate": "Dec 29 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "0.03%",
-    "value": 0.03,
-    "asOfDate": "Dec 24 2026",
+    "display": "0.10%",
+    "value": 0.1,
+    "asOfDate": "Dec 29 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
     "display": "$1.20 B",
-    "value": 1202474966.26,
-    "asOfDate": "Dec 24 2026",
+    "value": 1204659523.04,
+    "asOfDate": "Dec 29 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
-    "sharesOutstanding": 25870000,
-    "publishedTotalHoldings": 418,
+    "sharesOutstanding": 25910000,
+    "publishedTotalHoldings": 417,
     "medianBidAskSpread": 0.000432
   },
   "yields": {
-    "dividendYield": 5.67,
-    "dividendYieldText": "5.67%",
+    "dividendYield": 5.71,
+    "dividendYieldText": "5.71%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
     "secYield": 7.03,
     "secYieldText": "7.03%",
-    "secYieldKind": "30 Day SEC Yield published on the official fund page as of Dec 24 2026"
+    "secYieldKind": "30 Day SEC Yield published on the official fund page as of Dec 29 2026"
   },
   "returns": {
     "derivedFrom": "official Pacer ETFs NAV total returns as of the month end (product listing and fund page); null where Pacer publishes none",
@@ -696,6 +696,10 @@
       [
         "11/25/2026",
         "0.276203"
+      ],
+      [
+        "12/30/2026",
+        "0.339739"
       ]
     ]
   },
@@ -705,12 +709,12 @@
       "holdings/002.json"
     ],
     "pageSize": 250,
-    "totalRows": 320,
-    "asOfDate": "2026-07-31",
-    "asOf": "Jul 31 2026",
-    "source": "SEC EDGAR Form N-PORT-P (accession 0000894189-26-028988, report period 2026-07-31)",
+    "totalRows": 394,
+    "asOfDate": "2026-10-31",
+    "asOf": "Oct 31 2026",
+    "source": "SEC EDGAR Form N-PORT-P (accession 0000894189-26-036016, report period 2026-10-31)",
     "marketValueBasis": "SEC Form N-PORT-P reported value (valUSD)",
-    "publishedTotalHoldings": 418
+    "publishedTotalHoldings": 417
   },
   "history": {
     "pages": [
@@ -719,8 +723,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2981,
-    "asOf": "Dec 24 2026",
+    "totalRows": 2984,
+    "asOf": "Dec 30 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

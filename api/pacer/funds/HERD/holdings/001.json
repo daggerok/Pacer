@@ -2,7 +2,7 @@
   "ticker": "HERD",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 6,
+  "totalRows": 7,
   "headers": [
     "Name",
     "Ticker",
@@ -15,56 +15,65 @@
   "rows": [
     {
       "Name": "Pacer US Cash Cows Growth ETF",
-      "Ticker": "-",
+      "Ticker": "BUL",
       "Identifier": "69374H667",
-      "Weight": "19.461501436",
-      "Market Value": "19442377.07",
-      "Shares Held": "317823.000000000000",
+      "Weight": "19.09213072",
+      "Market Value": "20023163.93",
+      "Shares Held": "330273",
       "Asset Category": "EC"
     },
     {
       "Name": "Pacer Global Cash Cows Dividen",
-      "Ticker": "-",
+      "Ticker": "GCOW",
       "Identifier": "69374H709",
-      "Weight": "20.2062830456",
-      "Market Value": "20186426.8",
-      "Shares Held": "434584.000000000000",
+      "Weight": "20.15071226",
+      "Market Value": "21133367.5",
+      "Shares Held": "444913",
       "Asset Category": "EC"
     },
     {
       "Name": "Pacer US Small Cap Cash Cows E",
-      "Ticker": "-",
+      "Ticker": "CALF",
       "Identifier": "69374H857",
-      "Weight": "20.2480237632",
-      "Market Value": "20228126.5",
-      "Shares Held": "373075.000000000000",
+      "Weight": "20.97518654",
+      "Market Value": "21998047.5",
+      "Shares Held": "376035",
       "Asset Category": "EC"
     },
     {
       "Name": "Pacer Developed Markets Intern",
-      "Ticker": "-",
+      "Ticker": "ICOW",
       "Identifier": "69374H873",
-      "Weight": "19.9173622298",
-      "Market Value": "19897789.9",
-      "Shares Held": "455327.000000000000",
+      "Weight": "19.27561188",
+      "Market Value": "20215592.6",
+      "Shares Held": "472990",
       "Asset Category": "EC"
     },
     {
       "Name": "Pacer US Cash Cows 100 ETF",
-      "Ticker": "-",
+      "Ticker": "COWZ",
       "Identifier": "69374H881",
-      "Weight": "20.1053361274",
-      "Market Value": "20085579.08",
-      "Shares Held": "300188.000000000000",
+      "Weight": "20.43027067",
+      "Market Value": "21426558.66",
+      "Shares Held": "300218",
       "Asset Category": "EC"
     },
     {
       "Name": "U.S. Bank Money Market Deposit Account",
       "Ticker": "-",
       "Identifier": "8AMMF0A84",
-      "Weight": "0.0737329957",
-      "Market Value": "73660.54",
-      "Shares Held": "73660.540000000000",
+      "Weight": "0.08215429",
+      "Market Value": "86160.57",
+      "Shares Held": "86160.57",
+      "Asset Category": "STIV"
+    },
+    {
+      "Name": "Mount Vernon Liquid Assets Portfolio, LLC",
+      "Ticker": "-",
+      "Identifier": "990VR1110",
+      "Weight": "20.70232949",
+      "Market Value": "21711884.5",
+      "Shares Held": "21711884.5",
       "Asset Category": "STIV"
     }
   ]

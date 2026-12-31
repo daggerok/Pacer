@@ -2,7 +2,7 @@
   "ticker": "PTLC",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 2902,
+  "totalRows": 2905,
   "headers": [
     "Date",
     "Close",

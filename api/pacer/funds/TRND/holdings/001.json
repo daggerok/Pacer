@@ -2,7 +2,7 @@
   "ticker": "TRND",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 7,
+  "totalRows": 6,
   "headers": [
     "Name",
     "Ticker",
@@ -15,65 +15,56 @@
   "rows": [
     {
       "Name": "Pacer Trendpilot US Large Cap",
-      "Ticker": "-",
+      "Ticker": "PTLC",
       "Identifier": "69374H105",
-      "Weight": "20.4737692726",
-      "Market Value": "12679255.68",
-      "Shares Held": "217707.000000000000",
+      "Weight": "20.14431913",
+      "Market Value": "12354018.31",
+      "Shares Held": "209266",
       "Asset Category": "EC"
     },
     {
       "Name": "Pacer Trendpilot US Mid Cap ET",
-      "Ticker": "-",
+      "Ticker": "PTMC",
       "Identifier": "69374H204",
-      "Weight": "19.7975557702",
-      "Market Value": "12260481.6",
-      "Shares Held": "300502.000000000000",
+      "Weight": "20.60646198",
+      "Market Value": "12637439.22",
+      "Shares Held": "318003",
       "Asset Category": "EC"
     },
     {
       "Name": "Pacer Funds Trust - Pacer Tren",
-      "Ticker": "-",
+      "Ticker": "PTNQ",
       "Identifier": "69374H303",
-      "Weight": "19.51460583",
-      "Market Value": "12085252.77",
-      "Shares Held": "145623.000000000000",
+      "Weight": "19.09584098",
+      "Market Value": "11711012.3",
+      "Shares Held": "140842",
       "Asset Category": "EC"
     },
     {
       "Name": "Pacer Trendpilot US Bond ETF",
-      "Ticker": "-",
+      "Ticker": "PTBD",
       "Identifier": "69374H642",
-      "Weight": "20.0252531609",
-      "Market Value": "12401492.93",
-      "Shares Held": "652535.000000000000",
+      "Weight": "20.37644625",
+      "Market Value": "12496376.2",
+      "Shares Held": "680260",
       "Asset Category": "EC"
     },
     {
       "Name": "Pacer Trendpilot International",
-      "Ticker": "-",
+      "Ticker": "PTIN",
       "Identifier": "69374H683",
-      "Weight": "20.1524406622",
-      "Market Value": "12480259.22",
-      "Shares Held": "341096.000000000000",
+      "Weight": "19.73997633",
+      "Market Value": "12106044.76",
+      "Shares Held": "339392",
       "Asset Category": "EC"
     },
     {
       "Name": "U.S. Bank Money Market Deposit Account",
       "Ticker": "-",
       "Identifier": "8AMMF0A84",
-      "Weight": "0.0487911619",
-      "Market Value": "30216.01",
-      "Shares Held": "30216.010000000000",
-      "Asset Category": "STIV"
-    },
-    {
-      "Name": "Mount Vernon Liquid Assets Portfolio, LLC",
-      "Ticker": "-",
-      "Identifier": "990VR1110",
-      "Weight": "0.0922826973",
-      "Market Value": "57150",
-      "Shares Held": "57150.000000000000",
+      "Weight": "0.04971674",
+      "Market Value": "30490.06",
+      "Shares Held": "30490.06",
       "Asset Category": "STIV"
     }
   ]

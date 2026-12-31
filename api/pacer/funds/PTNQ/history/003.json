@@ -2,7 +2,7 @@
   "ticker": "PTNQ",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2902,
+  "totalRows": 2905,
   "headers": [
     "Date",
     "Close",
@@ -5421,6 +5421,24 @@
       "Close": "77.85700225830078",
       "Adj Close": "77.86",
       "Volume": "17400"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "77.78800201416016",
+      "Adj Close": "77.79",
+      "Volume": "23600"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "77.53199768066406",
+      "Adj Close": "77.53",
+      "Volume": "35500"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "76.98999786376953",
+      "Adj Close": "76.99",
+      "Volume": "47495"
     }
   ]
 }

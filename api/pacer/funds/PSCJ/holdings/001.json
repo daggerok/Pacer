@@ -14,48 +14,48 @@
   ],
   "rows": [
     {
-      "Name": "N/A",
+      "Name": "State Street SPDR S&P 500 ETF Trust (2SPY 6 C8.21)",
       "Ticker": "-",
-      "Identifier": "US78462F1030",
-      "Weight": "97.6891755172",
-      "Market Value": "40321759.5",
-      "Shares Held": "550.000000000000",
+      "Identifier": "BBG023DM2TP5",
+      "Weight": "98.28628238",
+      "Market Value": "41082285.36",
+      "Shares Held": "552",
       "Asset Category": "DE"
     },
     {
-      "Name": "N/A",
+      "Name": "State Street SPDR S&P 500 ETF Trust (2SPY 6 C852.48)",
       "Ticker": "-",
-      "Identifier": "US78462F1030",
-      "Weight": "-1.8168473122",
-      "Market Value": "-749914",
-      "Shares Held": "-550.000000000000",
+      "Identifier": "BBG023DM3BJ0",
+      "Weight": "-1.227647",
+      "Market Value": "-513139.2",
+      "Shares Held": "-552",
       "Asset Category": "DE"
     },
     {
-      "Name": "N/A",
+      "Name": "State Street SPDR S&P 500 ETF Trust (2SPY 6 P522.74)",
       "Ticker": "-",
-      "Identifier": "US78462F1030",
-      "Weight": "-0.9104757176",
-      "Market Value": "-375804",
-      "Shares Held": "-550.000000000000",
+      "Identifier": "BBG023DM21R4",
+      "Weight": "-0.62541853",
+      "Market Value": "-261416.16",
+      "Shares Held": "-552",
       "Asset Category": "DE"
     },
     {
-      "Name": "N/A",
+      "Name": "State Street SPDR S&P 500 ETF Trust (2SPY 6 P709.43)",
       "Ticker": "-",
-      "Identifier": "US78462F1030",
-      "Weight": "3.8127703059",
-      "Market Value": "1573742.5",
-      "Shares Held": "550.000000000000",
+      "Identifier": "BBG023DM2SR5",
+      "Weight": "2.86745904",
+      "Market Value": "1198557.6",
+      "Shares Held": "552",
       "Asset Category": "DE"
     },
     {
       "Name": "U.S. Bank Money Market Deposit Account",
       "Ticker": "-",
       "Identifier": "8AMMF0A84",
-      "Weight": "1.2524324146",
-      "Market Value": "516948.56",
-      "Shares Held": "516948.560000000000",
+      "Weight": "0.75580253",
+      "Market Value": "315914.84",
+      "Shares Held": "315914.84",
       "Asset Category": "STIV"
     }
   ]

@@ -14,48 +14,48 @@
   ],
   "rows": [
     {
-      "Name": "N/A",
+      "Name": "State Street SPDR S&P 500 ETF Trust (2SPY 10 C7.98)",
       "Ticker": "-",
-      "Identifier": "US78462F1030",
-      "Weight": "98.8432570942",
-      "Market Value": "1621383.72",
-      "Shares Held": "22.000000000000",
+      "Identifier": "BBG02217GDY3",
+      "Weight": "98.07085687",
+      "Market Value": "1645028",
+      "Shares Held": "22",
       "Asset Category": "DE"
     },
     {
-      "Name": "N/A",
+      "Name": "State Street SPDR S&P 500 ETF Trust (2SPY 10 C762.21)",
       "Ticker": "-",
-      "Identifier": "US78462F1030",
-      "Weight": "-2.1721191487",
-      "Market Value": "-35630.54",
-      "Shares Held": "-22.000000000000",
+      "Identifier": "BBG02217GCN7",
+      "Weight": "-0.01311564",
+      "Market Value": "-220",
+      "Shares Held": "-22",
       "Asset Category": "DE"
     },
     {
-      "Name": "N/A",
+      "Name": "State Street SPDR S&P 500 ETF Trust (2SPY 10 P610.86)",
       "Ticker": "-",
-      "Identifier": "US78462F1030",
-      "Weight": "-0.3584679922",
-      "Market Value": "-5880.16",
-      "Shares Held": "-22.000000000000",
+      "Identifier": "BBG02217H132",
+      "Weight": "0",
+      "Market Value": "0",
+      "Shares Held": "-22",
       "Asset Category": "DE"
     },
     {
-      "Name": "N/A",
+      "Name": "State Street SPDR S&P 500 ETF Trust (2SPY 10 P718.73)",
       "Ticker": "-",
-      "Identifier": "US78462F1030",
-      "Weight": "1.5703092211",
-      "Market Value": "25758.7",
-      "Shares Held": "22.000000000000",
+      "Identifier": "BBG02217H7Q4",
+      "Weight": "0",
+      "Market Value": "0",
+      "Shares Held": "22",
       "Asset Category": "DE"
     },
     {
       "Name": "U.S. Bank Money Market Deposit Account",
       "Ticker": "-",
       "Identifier": "8AMMF0A84",
-      "Weight": "1.8205807395",
-      "Market Value": "29864.05",
-      "Shares Held": "29864.050000000000",
+      "Weight": "1.67770328",
+      "Market Value": "28141.58",
+      "Shares Held": "28141.58",
       "Asset Category": "STIV"
     }
   ]

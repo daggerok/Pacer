@@ -2,7 +2,7 @@
   "ticker": "USAI",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2270,
+  "totalRows": 2273,
   "headers": [
     "Date",
     "Close",
@@ -1629,6 +1629,24 @@
       "Close": "46.645999908447266",
       "Adj Close": "46.65",
       "Volume": "3500"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "46.40299987792969",
+      "Adj Close": "46.4",
+      "Volume": "6000"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "46.82500076293945",
+      "Adj Close": "46.83",
+      "Volume": "5400"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "46.36750030517578",
+      "Adj Close": "46.37",
+      "Volume": "4702"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "FOWF",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 506,
+  "totalRows": 509,
   "headers": [
     "Date",
     "Close",
@@ -3045,6 +3045,24 @@
       "Close": "35.400001525878906",
       "Adj Close": "35.4",
       "Volume": "2300"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "35.30799865722656",
+      "Adj Close": "35.31",
+      "Volume": "1700"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "35.24399948120117",
+      "Adj Close": "35.24",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "35.12120056152344",
+      "Adj Close": "35.12",
+      "Volume": "430"
     }
   ]
 }

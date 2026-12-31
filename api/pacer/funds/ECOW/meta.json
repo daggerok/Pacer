@@ -7,14 +7,14 @@
     "fundPage": "https://www.paceretfs.com/products/ECOW",
     "officialProductPage": "https://www.paceretfs.com/products/ECOW",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 24 2026",
+    "productPageAsOf": "Dec 29 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
-    "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926029029/0000894189-26-029029.txt",
+    "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926036063/primary_doc.xml",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/ECOW",
     "officialHoldingsDownloadNote": "protected Daily Holdings download (Cloudflare challenge; not readable by the updater)",
     "distributionsDownload": "https://www.paceretfs.com/products/ECOW",
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/ECOW",
-    "holdingsSource": "SEC EDGAR Form N-PORT-P (accession 0000894189-26-029029, report period 2026-07-31)",
+    "holdingsSource": "SEC EDGAR Form N-PORT-P (accession 0000894189-26-036063, report period 2026-10-31)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "paceretfs.com fund page Distributions table (Total Distributions per share, via read-only rendering proxy)",
     "provider": "Pacer ETFs product listing + official fund pages (read-only rendering proxy) + SEC EDGAR Form N-PORT-P full holdings + Yahoo Finance public chart API"
@@ -33,36 +33,36 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$25.22",
-    "value": 25.22,
-    "asOfDate": "Dec 24 2026"
+    "display": "$25.15",
+    "value": 25.15,
+    "asOfDate": "Dec 29 2026"
   },
   "marketPrice": {
-    "display": "$25.30",
-    "value": 25.3,
-    "asOfDate": "Dec 24 2026",
+    "display": "$24.99",
+    "value": 24.99,
+    "asOfDate": "Dec 29 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "0.33%",
-    "value": 0.33,
-    "asOfDate": "Dec 24 2026",
+    "display": "-0.65%",
+    "value": -0.65,
+    "asOfDate": "Dec 29 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$185.38 M",
-    "value": 185375093.6,
-    "asOfDate": "Dec 24 2026",
+    "display": "$184.84 M",
+    "value": 184841676.67,
+    "asOfDate": "Dec 29 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 7350000,
-    "publishedTotalHoldings": 125,
+    "publishedTotalHoldings": 120,
     "medianBidAskSpread": 0.001999
   },
   "yields": {
-    "dividendYield": 3.55,
-    "dividendYieldText": "3.55%",
+    "dividendYield": 3.63,
+    "dividendYieldText": "3.63%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
     "secYield": null,
@@ -264,6 +264,10 @@
       [
         "09/03/2026",
         "0.559101"
+      ],
+      [
+        "12/30/2026",
+        "0.147624"
       ]
     ]
   },
@@ -273,11 +277,11 @@
     ],
     "pageSize": 250,
     "totalRows": 111,
-    "asOfDate": "2026-07-31",
-    "asOf": "Jul 31 2026",
-    "source": "SEC EDGAR Form N-PORT-P (accession 0000894189-26-029029, report period 2026-07-31)",
+    "asOfDate": "2026-10-31",
+    "asOf": "Oct 31 2026",
+    "source": "SEC EDGAR Form N-PORT-P (accession 0000894189-26-036063, report period 2026-10-31)",
     "marketValueBasis": "SEC Form N-PORT-P reported value (valUSD)",
-    "publishedTotalHoldings": 125
+    "publishedTotalHoldings": 120
   },
   "history": {
     "pages": [
@@ -285,8 +289,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1922,
-    "asOf": "Dec 24 2026",
+    "totalRows": 1925,
+    "asOf": "Dec 30 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

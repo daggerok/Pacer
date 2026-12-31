@@ -2,7 +2,7 @@
   "ticker": "PSMJ",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1377,
+  "totalRows": 1380,
   "headers": [
     "Date",
     "Close",
@@ -2271,6 +2271,24 @@
       "Close": "34.08700180053711",
       "Adj Close": "34.09",
       "Volume": "100"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "34.05400085449219",
+      "Adj Close": "34.05",
+      "Volume": "1900"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "33.99599838256836",
+      "Adj Close": "34",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "33.82640075683594",
+      "Adj Close": "33.83",
+      "Volume": "17433"
     }
   ]
 }
