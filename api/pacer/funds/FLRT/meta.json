@@ -61,8 +61,8 @@
     "medianBidAskSpread": 0.000432
   },
   "yields": {
-    "dividendYield": 6.44,
-    "dividendYieldText": "6.44%",
+    "dividendYield": 6.45,
+    "dividendYieldText": "6.45%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
     "secYield": 7.09,

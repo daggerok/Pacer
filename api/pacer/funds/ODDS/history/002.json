@@ -2,7 +2,7 @@
   "ticker": "ODDS",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1185,
+  "totalRows": 1186,
   "headers": [
     "Date",
     "Close",
@@ -1119,6 +1119,12 @@
       "Close": "23.881999969482422",
       "Adj Close": "23.88",
       "Volume": "900"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "23.86199951171875",
+      "Adj Close": "23.86",
+      "Volume": "131"
     }
   ]
 }
