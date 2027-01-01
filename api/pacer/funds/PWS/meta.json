@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/PWS",
     "officialProductPage": "https://www.paceretfs.com/products/PWS",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 30 2026",
+    "productPageAsOf": "Dec 31 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926036086/primary_doc.xml",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/PWS",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$30.35",
-    "value": 30.35,
-    "asOfDate": "Dec 30 2026"
+    "display": "$29.88",
+    "value": 29.88,
+    "asOfDate": "Dec 31 2026"
   },
   "marketPrice": {
-    "display": "$30.27",
-    "value": 30.27,
-    "asOfDate": "Dec 30 2026",
+    "display": "$29.76",
+    "value": 29.76,
+    "asOfDate": "Dec 31 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.29%",
-    "value": -0.29,
-    "asOfDate": "Dec 30 2026",
+    "display": "-0.39%",
+    "value": -0.39,
+    "asOfDate": "Dec 31 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$13.66 M",
-    "value": 13658960.79,
-    "asOfDate": "Dec 30 2026",
+    "display": "$13.45 M",
+    "value": 13446339.78,
+    "asOfDate": "Dec 31 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 450000,
-    "publishedTotalHoldings": 45,
-    "medianBidAskSpread": 0.002921
+    "publishedTotalHoldings": 202,
+    "medianBidAskSpread": 0.002922
   },
   "yields": {
     "dividendYield": 1.42,
@@ -71,27 +71,27 @@
   },
   "returns": {
     "derivedFrom": "official Pacer ETFs NAV total returns as of the month end (product listing and fund page); null where Pacer publishes none",
-    "performanceAsOf": "2026-09-30",
+    "performanceAsOf": "2026-11-30",
     "monthEnd": {
-      "asOfDate": "Sep 30 2026",
-      "mo1": null,
-      "mo1Text": "—",
-      "mo3": null,
-      "mo3Text": "—",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -1.71,
+      "mo1Text": "-1.71%",
+      "mo3": -5.14,
+      "mo3Text": "-5.14%",
       "qtd": null,
       "qtdText": "—",
-      "ytd": 0.24,
-      "ytdText": "0.24%",
-      "yr1": 2.11,
-      "yr1Text": "2.11%",
-      "yr3": 8.66,
-      "yr3Text": "8.66%",
-      "yr5": 1.85,
-      "yr5Text": "1.85%",
+      "ytd": -2.65,
+      "ytdText": "-2.65%",
+      "yr1": -4.74,
+      "yr1Text": "-4.74%",
+      "yr3": 8.15,
+      "yr3Text": "8.15%",
+      "yr5": 0.05,
+      "yr5Text": "0.05%",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 4.35,
-      "sinceInceptionText": "4.35%"
+      "sinceInception": 3.93,
+      "sinceInceptionText": "3.93%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -306,7 +306,7 @@
     "asOf": "Oct 31 2026",
     "source": "SEC EDGAR Form N-PORT-P (accession 0000894189-26-036086, report period 2026-10-31)",
     "marketValueBasis": "SEC Form N-PORT-P reported value (valUSD)",
-    "publishedTotalHoldings": 45
+    "publishedTotalHoldings": 202
   },
   "history": {
     "pages": [

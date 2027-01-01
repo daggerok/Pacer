@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/SRVR",
     "officialProductPage": "https://www.paceretfs.com/products/SRVR",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 30 2026",
+    "productPageAsOf": "Dec 31 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926036030/primary_doc.xml",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/SRVR",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$28.12",
-    "value": 28.12,
-    "asOfDate": "Dec 30 2026"
+    "display": "$27.87",
+    "value": 27.87,
+    "asOfDate": "Dec 31 2026"
   },
   "marketPrice": {
-    "display": "$27.98",
-    "value": 27.98,
-    "asOfDate": "Dec 30 2026",
+    "display": "$27.72",
+    "value": 27.72,
+    "asOfDate": "Dec 31 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.49%",
-    "value": -0.49,
-    "asOfDate": "Dec 30 2026",
+    "display": "-0.52%",
+    "value": -0.52,
+    "asOfDate": "Dec 31 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$227.75 M",
-    "value": 227745463.69,
-    "asOfDate": "Dec 30 2026",
+    "display": "$225.71 M",
+    "value": 225711056.46,
+    "asOfDate": "Dec 31 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 8100000,
     "publishedTotalHoldings": 75,
-    "medianBidAskSpread": 0.001491
+    "medianBidAskSpread": 0.001481
   },
   "yields": {
     "dividendYield": 2.03,
@@ -71,27 +71,27 @@
   },
   "returns": {
     "derivedFrom": "official Pacer ETFs NAV total returns as of the month end (product listing and fund page); null where Pacer publishes none",
-    "performanceAsOf": "2026-09-30",
+    "performanceAsOf": "2026-11-30",
     "monthEnd": {
-      "asOfDate": "Sep 30 2026",
-      "mo1": null,
-      "mo1Text": "—",
-      "mo3": null,
-      "mo3Text": "—",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -5.65,
+      "mo1Text": "-5.65%",
+      "mo3": -13,
+      "mo3Text": "-13.00%",
       "qtd": null,
       "qtdText": "—",
-      "ytd": 1.74,
-      "ytdText": "1.74%",
-      "yr1": -6.62,
-      "yr1Text": "-6.62%",
-      "yr3": 5.66,
-      "yr3Text": "5.66%",
-      "yr5": -3.61,
-      "yr5Text": "-3.61%",
+      "ytd": -4.45,
+      "ytdText": "-4.45%",
+      "yr1": -5.04,
+      "yr1Text": "-5.04%",
+      "yr3": -0.35,
+      "yr3Text": "-0.35%",
+      "yr5": -5.51,
+      "yr5Text": "-5.51%",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 4.12,
-      "sinceInceptionText": "4.12%"
+      "sinceInception": 3.27,
+      "sinceInceptionText": "3.27%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",

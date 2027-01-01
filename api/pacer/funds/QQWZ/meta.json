@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/QQWZ",
     "officialProductPage": "https://www.paceretfs.com/products/QQWZ",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 30 2026",
+    "productPageAsOf": "Dec 31 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926036029/primary_doc.xml",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/QQWZ",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$24.37",
-    "value": 24.37,
-    "asOfDate": "Dec 30 2026"
+    "display": "$24.29",
+    "value": 24.29,
+    "asOfDate": "Dec 31 2026"
   },
   "marketPrice": {
-    "display": "$24.36",
-    "value": 24.36,
-    "asOfDate": "Dec 30 2026",
+    "display": "$24.26",
+    "value": 24.26,
+    "asOfDate": "Dec 31 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.04%",
-    "value": -0.04,
-    "asOfDate": "Dec 30 2026",
+    "display": "-0.09%",
+    "value": -0.09,
+    "asOfDate": "Dec 31 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$22.54 M",
-    "value": 22537789.43,
-    "asOfDate": "Dec 30 2026",
+    "display": "$22.47 M",
+    "value": 22465783.1,
+    "asOfDate": "Dec 31 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 925000,
     "publishedTotalHoldings": 103,
-    "medianBidAskSpread": 0.001198
+    "medianBidAskSpread": 0.001197
   },
   "yields": {
     "dividendYield": 0.75,
@@ -67,31 +67,31 @@
     "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
     "secYield": 1.81,
     "secYieldText": "1.81%",
-    "secYieldKind": "30 Day SEC Yield published on the official fund page as of Dec 30 2026"
+    "secYieldKind": "30 Day SEC Yield published on the official fund page as of Dec 31 2026"
   },
   "returns": {
     "derivedFrom": "official Pacer ETFs NAV total returns as of the month end (product listing and fund page); null where Pacer publishes none",
-    "performanceAsOf": "2026-09-30",
+    "performanceAsOf": "2026-11-30",
     "monthEnd": {
-      "asOfDate": "Sep 30 2026",
-      "mo1": -6.84,
-      "mo1Text": "-6.84%",
-      "mo3": -6.25,
-      "mo3Text": "-6.25%",
-      "qtd": -6.25,
-      "qtdText": "-6.25%",
-      "ytd": 9.51,
-      "ytdText": "9.51%",
-      "yr1": 12.09,
-      "yr1Text": "12.09%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -3.27,
+      "mo1Text": "-3.27%",
+      "mo3": -15.9,
+      "mo3Text": "-15.90%",
+      "qtd": null,
+      "qtdText": "—",
+      "ytd": -1.14,
+      "ytdText": "-1.14%",
+      "yr1": -1.83,
+      "yr1Text": "-1.83%",
       "yr3": null,
       "yr3Text": "—",
       "yr5": null,
       "yr5Text": "—",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 27.07,
-      "sinceInceptionText": "27.07%"
+      "sinceInception": 16.06,
+      "sinceInceptionText": "16.06%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",

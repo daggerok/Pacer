@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/structured-outcome-strategies/LADM",
     "officialProductPage": "https://www.paceretfs.com/products/structured-outcome-strategies/LADM",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 30 2026",
+    "productPageAsOf": "Dec 31 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926036018/primary_doc.xml",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/LADM",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$32.36",
-    "value": 32.36,
-    "asOfDate": "Dec 30 2026"
+    "display": "$32.15",
+    "value": 32.15,
+    "asOfDate": "Dec 31 2026"
   },
   "marketPrice": {
-    "display": "$32.32",
-    "value": 32.32,
-    "asOfDate": "Dec 30 2026",
+    "display": "$32.14",
+    "value": 32.14,
+    "asOfDate": "Dec 31 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.14%",
-    "value": -0.14,
-    "asOfDate": "Dec 30 2026",
+    "display": "0.00%",
+    "value": 0,
+    "asOfDate": "Dec 31 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$2.43 M",
-    "value": 2426937.66,
-    "asOfDate": "Dec 30 2026",
+    "display": "$2.41 M",
+    "value": 2410906.46,
+    "asOfDate": "Dec 31 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 75000,
     "publishedTotalHoldings": 14,
-    "medianBidAskSpread": 0.005552
+    "medianBidAskSpread": 0.005599
   },
   "yields": {
     "dividendYield": null,
@@ -71,13 +71,13 @@
   },
   "returns": {
     "derivedFrom": "official Pacer ETFs NAV total returns as of the month end (product listing and fund page); null where Pacer publishes none",
-    "performanceAsOf": "2026-09-30",
+    "performanceAsOf": "2026-11-30",
     "monthEnd": {
-      "asOfDate": "Sep 30 2026",
-      "mo1": null,
-      "mo1Text": "—",
-      "mo3": null,
-      "mo3Text": "—",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -1.42,
+      "mo1Text": "-1.42%",
+      "mo3": -1.34,
+      "mo3Text": "-1.34%",
       "qtd": null,
       "qtdText": "—",
       "ytd": null,
@@ -171,8 +171,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 130,
-    "asOf": "Dec 30 2026",
+    "totalRows": 131,
+    "asOf": "Dec 31 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

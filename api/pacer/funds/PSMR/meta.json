@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/structured-outcome-strategies/PSMR",
     "officialProductPage": "https://www.paceretfs.com/products/structured-outcome-strategies/PSMR",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 30 2026",
+    "productPageAsOf": "Dec 31 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926036062/primary_doc.xml",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/PSMR",
@@ -33,32 +33,32 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$33.12",
-    "value": 33.12,
-    "asOfDate": "Dec 30 2026"
+    "display": "$32.98",
+    "value": 32.98,
+    "asOfDate": "Dec 31 2026"
   },
   "marketPrice": {
-    "display": "$33.14",
-    "value": 33.14,
-    "asOfDate": "Dec 30 2026",
+    "display": "$32.98",
+    "value": 32.98,
+    "asOfDate": "Dec 31 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "0.07%",
-    "value": 0.07,
-    "asOfDate": "Dec 30 2026",
+    "display": "0.00%",
+    "value": 0,
+    "asOfDate": "Dec 31 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$91.07 M",
-    "value": 91068216.72,
-    "asOfDate": "Dec 30 2026",
+    "display": "$90.70 M",
+    "value": 90701263.44,
+    "asOfDate": "Dec 31 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 2750000,
     "publishedTotalHoldings": 6,
-    "medianBidAskSpread": 0.002415
+    "medianBidAskSpread": 0.00242
   },
   "yields": {
     "dividendYield": null,
@@ -71,27 +71,27 @@
   },
   "returns": {
     "derivedFrom": "official Pacer ETFs NAV total returns as of the month end (product listing and fund page); null where Pacer publishes none",
-    "performanceAsOf": "2026-09-30",
+    "performanceAsOf": "2026-11-30",
     "monthEnd": {
-      "asOfDate": "Sep 30 2026",
-      "mo1": null,
-      "mo1Text": "—",
-      "mo3": null,
-      "mo3Text": "—",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -0.61,
+      "mo1Text": "-0.61%",
+      "mo3": -0.06,
+      "mo3Text": "-0.06%",
       "qtd": null,
       "qtdText": "—",
-      "ytd": 10.3,
-      "ytdText": "10.30%",
-      "yr1": 12.55,
-      "yr1Text": "12.55%",
-      "yr3": 12.28,
-      "yr3Text": "12.28%",
-      "yr5": 8.92,
-      "yr5Text": "8.92%",
+      "ytd": 9.87,
+      "ytdText": "9.87%",
+      "yr1": 10.74,
+      "yr1Text": "10.74%",
+      "yr3": 10.5,
+      "yr3Text": "10.50%",
+      "yr5": 8.47,
+      "yr5Text": "8.47%",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 8.89,
-      "sinceInceptionText": "8.89%"
+      "sinceInception": 8.54,
+      "sinceInceptionText": "8.54%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",

@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/PTIN",
     "officialProductPage": "https://www.paceretfs.com/products/PTIN",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 30 2026",
+    "productPageAsOf": "Dec 31 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926036064/primary_doc.xml",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/PTIN",
@@ -33,26 +33,26 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$33.17",
-    "value": 33.17,
-    "asOfDate": "Dec 30 2026"
+    "display": "$33.10",
+    "value": 33.1,
+    "asOfDate": "Dec 31 2026"
   },
   "marketPrice": {
-    "display": "$33.03",
-    "value": 33.03,
-    "asOfDate": "Dec 30 2026",
+    "display": "$33.06",
+    "value": 33.06,
+    "asOfDate": "Dec 31 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
-    "display": "-0.42%",
-    "value": -0.42,
-    "asOfDate": "Dec 30 2026",
+    "display": "-0.12%",
+    "value": -0.12,
+    "asOfDate": "Dec 31 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
-    "display": "$162.55 M",
-    "value": 162552283.3,
-    "asOfDate": "Dec 30 2026",
+    "display": "$162.19 M",
+    "value": 162194193.25,
+    "asOfDate": "Dec 31 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
@@ -71,27 +71,27 @@
   },
   "returns": {
     "derivedFrom": "official Pacer ETFs NAV total returns as of the month end (product listing and fund page); null where Pacer publishes none",
-    "performanceAsOf": "2026-09-30",
+    "performanceAsOf": "2026-11-30",
     "monthEnd": {
-      "asOfDate": "Sep 30 2026",
-      "mo1": null,
-      "mo1Text": "—",
-      "mo3": null,
-      "mo3Text": "—",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -5.62,
+      "mo1Text": "-5.62%",
+      "mo3": -10.13,
+      "mo3Text": "-10.13%",
       "qtd": null,
       "qtdText": "—",
-      "ytd": 15.72,
-      "ytdText": "15.72%",
-      "yr1": 23.04,
-      "yr1Text": "23.04%",
-      "yr3": 15.02,
-      "yr3Text": "15.02%",
-      "yr5": 7.25,
-      "yr5Text": "7.25%",
+      "ytd": 6.82,
+      "ytdText": "6.82%",
+      "yr1": 10.67,
+      "yr1Text": "10.67%",
+      "yr3": 11.13,
+      "yr3Text": "11.13%",
+      "yr5": 5.84,
+      "yr5Text": "5.84%",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 7.07,
-      "sinceInceptionText": "7.07%"
+      "sinceInception": 5.78,
+      "sinceInceptionText": "5.78%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",

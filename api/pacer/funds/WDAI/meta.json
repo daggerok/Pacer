@@ -7,7 +7,7 @@
     "fundPage": "https://www.paceretfs.com/products/WDAI",
     "officialProductPage": "https://www.paceretfs.com/products/WDAI",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
-    "productPageAsOf": "Dec 30 2026",
+    "productPageAsOf": "Dec 31 2026",
     "catalogListing": "https://www.paceretfs.com/products/",
     "holdingsDownload": "https://www.sec.gov/Archives/edgar/data/1616668/000089418926036034/primary_doc.xml",
     "officialHoldingsDownload": "https://www.paceretfs.com/products/holdings_download/WDAI",
@@ -33,26 +33,26 @@
     "kind": "Total Expenses published on the official fund page (product listing for funds without a page value)"
   },
   "nav": {
-    "display": "$27.33",
-    "value": 27.33,
-    "asOfDate": "Dec 30 2026"
+    "display": "$27.19",
+    "value": 27.19,
+    "asOfDate": "Dec 31 2026"
   },
   "marketPrice": {
-    "display": "$27.11",
-    "value": 27.11,
-    "asOfDate": "Dec 30 2026",
+    "display": "$26.97",
+    "value": 26.97,
+    "asOfDate": "Dec 31 2026",
     "source": "official fund page Market Price (closing price as of the Fund Details date)"
   },
   "premiumDiscount": {
     "display": "-0.80%",
     "value": -0.8,
-    "asOfDate": "Dec 30 2026",
+    "asOfDate": "Dec 31 2026",
     "source": "official fund page Fund Details Premium/Discount"
   },
   "aum": {
     "display": "$1.09 M",
-    "value": 1093248.6,
-    "asOfDate": "Dec 30 2026",
+    "value": 1087536.51,
+    "asOfDate": "Dec 31 2026",
     "source": "official fund page Net Assets"
   },
   "fundFacts": {
@@ -67,19 +67,19 @@
     "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
     "secYield": 2.25,
     "secYieldText": "2.25%",
-    "secYieldKind": "30 Day SEC Yield published on the official fund page as of Dec 30 2026"
+    "secYieldKind": "30 Day SEC Yield published on the official fund page as of Dec 31 2026"
   },
   "returns": {
     "derivedFrom": "official Pacer ETFs NAV total returns as of the month end (product listing and fund page); null where Pacer publishes none",
-    "performanceAsOf": "2026-09-30",
+    "performanceAsOf": "2026-11-30",
     "monthEnd": {
-      "asOfDate": "Sep 30 2026",
-      "mo1": -3.34,
-      "mo1Text": "-3.34%",
-      "mo3": 2.45,
-      "mo3Text": "2.45%",
-      "qtd": 2.45,
-      "qtdText": "2.45%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -3.71,
+      "mo1Text": "-3.71%",
+      "mo3": -5.73,
+      "mo3Text": "-5.73%",
+      "qtd": null,
+      "qtdText": "—",
       "ytd": null,
       "ytdText": "—",
       "yr1": null,
